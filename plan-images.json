@@ -1,0 +1,555 @@
+[
+ {
+  "source": "recu/lann-vraz-2.jpg",
+  "nom": "ouverture",
+  "role": "section-fond",
+  "alt": "Deux femmes en costume d'époque à contre-jour devant une fenêtre, dans une pièce sombre",
+  "beaute": 5,
+  "mobile": "9:16",
+  "zone_texte": "bas",
+  "cadrage": [
+   42,
+   45
+  ]
+ },
+ {
+  "source": "recu/lann-vraz-3.jpg",
+  "nom": "veillee",
+  "role": "section-fond",
+  "alt": "Une veillée dans un salon à lustre, éclairée à la bougie, des hommes debout au premier plan",
+  "beaute": 4,
+  "mobile": "4:5",
+  "cadrage": [
+   55,
+   50
+  ]
+ },
+ {
+  "source": "recu/lann-vraz.jpg",
+  "nom": "pins",
+  "role": "section-fond",
+  "alt": "Une rangée de pins et son reflet parfait dans un étang, à l'aube",
+  "beaute": 5,
+  "mobile": "9:16",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-3.jpg",
+  "nom": "metier-lande",
+  "role": "section-fond",
+  "alt": "Un opérateur et sa caméra sur trépied, seul sur une grande étendue de sable au crépuscule",
+  "beaute": 5,
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "cadrage": [
+   47,
+   46
+  ]
+ },
+ {
+  "source": "recu/claude-debussy.jpg",
+  "nom": "cd-abbaye",
+  "role": "section-fond",
+  "alt": "Une silhouette en blanc dans les ruines d'une abbaye baignées de lumière violette",
+  "beaute": 5,
+  "mobile": "4:5",
+  "cadrage": [
+   61,
+   60
+  ]
+ },
+ {
+  "source": "recu/claude-debussy-14.jpg",
+  "nom": "cd-verger",
+  "role": "galerie",
+  "alt": "Tournage dans un verger : réflecteurs, fumée et une comédienne en armure",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   55
+  ],
+  "largeurs": [
+   640,
+   1024
+  ]
+ },
+ {
+  "source": "recu/hector-berlioz-5.jpg",
+  "nom": "cd-loge",
+  "role": "galerie",
+  "alt": "Une femme en robe rouge dans une loge éclairée, entourée de projecteurs et d'une caméra",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   55
+  ]
+ },
+ {
+  "source": "recu/vous-juger-2.jpg",
+  "nom": "afghanistan-epave",
+  "role": "section-fond",
+  "alt": "Tournage au pied d'une épave d'hélicoptère dans une vallée d'Afghanistan",
+  "beaute": 4,
+  "mobile": "4:5",
+  "cadrage": [
+   62,
+   58
+  ]
+ },
+ {
+  "source": "recu/vous-juger.jpg",
+  "nom": "afghanistan-toit",
+  "role": "galerie",
+  "alt": "Interview d'un médecin sur un toit de Kaboul, caméra sur trépied",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   55
+  ]
+ },
+ {
+  "source": "recu/vous-juger-3.jpg",
+  "nom": "afghanistan-kaboul",
+  "role": "galerie",
+  "alt": "L'équipe filme sur une terrasse face aux collines de Kaboul",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   55
+  ]
+ },
+ {
+  "source": "recu/avdj1.jpg",
+  "nom": "avdj1",
+  "role": "section-fond",
+  "alt": "La cour d'assises dans la Grand-Chambre du Parlement de Bretagne",
+  "beaute": 4,
+  "mobile": "4:5",
+  "cadrage": [
+   50,
+   62
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-17.jpg",
+  "nom": "kgb-place-rouge",
+  "role": "galerie",
+  "alt": "La caméra sur trépied place Rouge, à Moscou",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   52,
+   45
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-18.jpg",
+  "nom": "kgb-neige",
+  "role": "galerie",
+  "alt": "Tournage dans la neige, en Russie",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-19.jpg",
+  "nom": "kgb-entretien",
+  "role": "galerie",
+  "alt": "Un entretien filmé dans un intérieur, l'image sur le moniteur au premier plan",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   50
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-20.jpg",
+  "nom": "plantes-lotus",
+  "role": "galerie",
+  "alt": "Une caméra au bout d'une grue au-dessus d'un bassin de lotus",
+  "beaute": 5,
+  "ratio": "4:5",
+  "cadrage": [
+   60,
+   30
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-21.jpg",
+  "nom": "plantes-mur",
+  "role": "galerie",
+  "alt": "La caméra sur trépied devant un mur de pierres sèches",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   45,
+   40
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-22.jpg",
+  "nom": "plantes-japon",
+  "role": "galerie",
+  "alt": "La caméra parmi les feuilles de lotus, au Japon",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   40
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-23.jpg",
+  "nom": "plantes-pilier",
+  "role": "galerie",
+  "alt": "Une caméra sur grue devant un pilier de pierre sculpté",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   55,
+   45
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-9.jpg",
+  "nom": "lann-vraz-megaphone",
+  "role": "galerie",
+  "alt": "Une comédienne au porte-voix, foulard bleu, sur un port",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   35
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-12.jpg",
+  "nom": "lann-vraz-affiche",
+  "role": "vignette",
+  "alt": "Affiche de Lann Vraz",
+  "beaute": 3,
+  "ratio": "3:4",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-10.jpg",
+  "nom": "lann-vraz-tournage",
+  "role": "vignette",
+  "alt": "Tournage parmi les tables à huîtres, en cirés jaunes",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   55,
+   50
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-11.jpg",
+  "nom": "lann-vraz-equipe",
+  "role": "vignette",
+  "alt": "L'équipe et la caméra sur trépied au bord de la mer",
+  "beaute": 3,
+  "ratio": "1:1",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/strange-world.jpg",
+  "nom": "mzg-abysses",
+  "role": "section-fond",
+  "alt": "Une méduse lumineuse dans le noir des grands fonds",
+  "beaute": 4,
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "cadrage": [
+   57,
+   45
+  ]
+ },
+ {
+  "source": "recu/tubes-hydrophones.jpg",
+  "nom": "mzg-hydrophones",
+  "role": "galerie",
+  "alt": "Un anneau bleu lumineux : les tubes des hydrophones vus de l'intérieur",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   50
+  ],
+  "largeurs": [
+   800,
+   1168
+  ]
+ },
+ {
+  "source": "recu/krismen.jpg",
+  "nom": "mzg-krismen",
+  "role": "vignette",
+  "alt": "Un comédien au casque, visage dans la pénombre",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   45
+  ]
+ },
+ {
+  "source": "recu/https-video-wixstatic-com.jpg",
+  "nom": "mzg-entretien",
+  "role": "vignette",
+  "alt": "Jennifer Qatuwas Brown, souriante, devant la forêt",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   40
+  ]
+ },
+ {
+  "source": "recu/ar-mor-atav.jpg",
+  "nom": "mzg-affiche",
+  "role": "vignette",
+  "alt": "Affiche de Me 'zo ganet e kreiz ar mor",
+  "beaute": 4,
+  "ratio": "2:3",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/avel-o-blev.jpg",
+  "nom": "ama-affiche",
+  "role": "vignette",
+  "alt": "Affiche d'Ar mor atav",
+  "beaute": 4,
+  "ratio": "2:3",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-8.jpg",
+  "nom": "avel-affiche",
+  "role": "vignette",
+  "alt": "Affiche d'Avel en o blev",
+  "beaute": 3,
+  "ratio": "2:3",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/tony.jpg",
+  "nom": "ama-tony",
+  "role": "vignette",
+  "alt": "Ar mor atav : un comédien en chemise dans un bureau",
+  "beaute": 3,
+  "ratio": "3:4",
+  "cadrage": [
+   50,
+   40
+  ]
+ },
+ {
+  "source": "recu/tifenn-hermann.jpg",
+  "nom": "ama-tifenn",
+  "role": "vignette",
+  "alt": "Ar mor atav : Tifenn et Hermann, en blouses blanches",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   40
+  ]
+ },
+ {
+  "source": "recu/camion.jpg",
+  "nom": "ama-camion",
+  "role": "vignette",
+  "alt": "Ar mor atav : un camion et une fumée noire, l'équipe à distance",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   60,
+   50
+  ]
+ },
+ {
+  "source": "recu/avel-o-blev-2.jpg",
+  "nom": "avel-portraits",
+  "role": "vignette",
+  "alt": "Avel en o blev : quatre portraits des chanteuses",
+  "beaute": 3,
+  "ratio": "16:9",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/babel5.jpg",
+  "nom": "babel5",
+  "role": "vignette",
+  "alt": "Les Rumeurs de Babel : une habitante dans sa cuisine",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   55,
+   40
+  ]
+ },
+ {
+  "source": "recu/amoureux-marianne-2.jpg",
+  "nom": "amoureux-marianne",
+  "role": "vignette",
+  "alt": "Amoureux de Marianne : une famille sur une terrasse",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/quand-france-sauve-boat.jpg",
+  "nom": "aviation-biplan",
+  "role": "vignette",
+  "alt": "Un biplan de la Grande Guerre en vol",
+  "beaute": 3,
+  "ratio": "16:9",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/peau-premier-cameraman-guerre.jpg",
+  "nom": "origami-grue",
+  "role": "vignette",
+  "alt": "Deux mains et une grue en papier plié",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   58,
+   50
+  ]
+ },
+ {
+  "source": "recu/valrhona-singular-story-7.jpg",
+  "nom": "valrhona-tablette",
+  "role": "vignette",
+  "alt": "Une tablette de chocolat marquée Valrhona",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   50
+  ]
+ },
+ {
+  "source": "recu/valrhona-singular-story.jpg",
+  "nom": "colas-camion",
+  "role": "vignette",
+  "alt": "Un opérateur caméra à l'épaule devant un camion de chantier",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   45,
+   40
+  ]
+ },
+ {
+  "source": "recu/printemps-sous-surveillance-3.jpg",
+  "nom": "serre",
+  "role": "galerie",
+  "alt": "Une caméra sur rail devant des nénuphars géants, dans une serre",
+  "beaute": 4,
+  "ratio": "4:5",
+  "cadrage": [
+   60,
+   55
+  ]
+ },
+ {
+  "source": "recu/emmanuel-roy-4.jpg",
+  "nom": "camera-35",
+  "role": "vignette",
+  "alt": "Un opérateur à l'œilleton d'une caméra 35 mm, en noir et blanc",
+  "beaute": 3,
+  "ratio": "4:3",
+  "cadrage": [
+   40,
+   45
+  ]
+ },
+ {
+  "source": "recu/grok/g-faisceau.png",
+  "nom": "grok/g-faisceau",
+  "role": "section-fond",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "contact",
+  "emplacement": "Appel final de chaque page (« Parler d'un tournage ») et ouverture de la page Contact",
+  "priorite": "Indispensable",
+  "alt": "Un faisceau de lumière chaude traverse la brume dans le noir",
+  "consigne_scene": "A single wide beam of warm tungsten light coming from a film projector lamp at the top right, crossing light haze in an otherwise completely dark space, fine particles glowing inside the beam, the light fading softly towards the lower left, abstract and calm, no objects except the faint edge of the lamp",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1280,
+   1600
+  ]
+ },
+ {
+  "source": "recu/grok/g-ecriture.jpg",
+  "nom": "grok/g-ecriture",
+  "role": "carte-service",
+  "ratio": "16:10",
+  "page": "realisation",
+  "emplacement": "Section « En écriture » de la page Réalisation (Am Rhein, Glas evel ar marv)",
+  "priorite": "Indispensable",
+  "alt": "Un carnet ouvert et une lampe sur un bureau, la nuit, devant une fenêtre mouillée",
+  "consigne_scene": "A writing desk at night in a stone house near the sea: an open notebook with blank pages, a pencil, a cup of tea, a small warm desk lamp, rain drops on the dark window behind with faint cold reflections, deep shadows around, quiet and intimate, nobody",
+  "mobile": "4:5",
+  "zone_texte": null,
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/g-404.jpg",
+  "nom": "grok/g-404",
+  "role": "section-fond",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "404",
+  "emplacement": "Page introuvable",
+  "priorite": "Conseillée",
+  "alt": "Un trépied sans caméra et une lampe de chantier sur un plateau vide",
+  "consigne_scene": "An empty film set after the shoot has wrapped: a lone tripod with no camera on it, a single small work lamp left on the floor casting a warm pool of light, cables coiled on dark wooden boards, everything else in darkness, a gentle touch of humour and melancholy, nobody",
+  "beaute": 4,
+  "largeurs": [
+   640,
+   1280,
+   1600
+  ]
+ }
+]

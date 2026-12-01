@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Films · Filmoù : la filmographie d’Emmanuel Roy</title>
+<meta name="description" content="Documentaires, fictions, films d’entreprise et captations : la filmographie complète d’Emmanuel Roy, chef-opérateur, de 1993 à aujourd’hui.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://warwel-maquette.vercel.app/films">
+<style>:root{--fond:#0F1314;--texte:#EDE8DF;--voile-fond:#0F1314;--ouverture-fond:#0F1314;--menu-fond:#0F1314}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0F1314">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emmanuel Roy">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Films · Filmoù : la filmographie d’Emmanuel Roy">
+<meta property="og:description" content="Documentaires, fictions, films d’entreprise et captations : la filmographie complète d’Emmanuel Roy, chef-opérateur, de 1993 à aujourd’hui.">
+<meta property="og:url" content="https://warwel-maquette.vercel.app/films">
+<meta property="og:image" content="https://warwel-maquette.vercel.app/assets/partage/films-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Filmographie d’Emmanuel Roy">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Roy","jobTitle":"Chef-opérateur de prise de vues","telephone":"+33684528472","email":"roy.emmanuel@kmel.bzh","knowsLanguage":["br","fr","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"École nationale supérieure Louis-Lumière"},"workLocation":[{"@type":"Place","name":"Rennes"},{"@type":"Place","name":"Paris"}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Films</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Emmanuel Roy</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne" lang="br">rener ar skeudenniñ</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Emmanuel Roy, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="32" height="32"><span class="entete-nom">Emmanuel Roy<small>Chef-opérateur de prise de vues</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/films" data-libelle="Films" aria-current="page">Films</a></li><li><a href="/realisation" data-libelle="Réalisation">Réalisation</a></li><li><a href="/metier" data-libelle="Le métier">Le métier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Parler d’un tournage</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/films" class="menu-lien" data-libelle="Films" aria-current="page">Films</a></li><li style="--i:2"><a href="/realisation" class="menu-lien" data-libelle="Réalisation">Réalisation</a></li><li style="--i:3"><a href="/metier" class="menu-lien" data-libelle="Le métier">Le métier</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33684528472">Appeler 06 84 52 84 72</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete-films" id="debut">
+  <div class="conteneur tete-films-texte">
+    <p class="sur" lang="br">Filmoù</p>
+    <h1 class="tete-films-titre" data-iris-centre><span class="ligne-masque"><span class="tete-ligne">Films</span></span></h1>
+    <div class="tete-films-bas">
+      <p class="tete-p masque-ecran-tres-bas">Documentaires, fictions, films d’entreprise, captations : toute la filmographie, de son premier court métrage en 1993 à aujourd’hui.</p>
+      <p class="tete-actions"><a href="/contact" class="bouton" data-libelle="Contact" data-action-principale>Parler d’un tournage</a><span class="tete-info" data-info-cle>83 films, de 1993 à 2020</span></p>
+    </div>
+  </div>
+  <div class="bandeau" aria-label="Images de ses tournages" role="group">
+    <ul class="bandeau-piste" data-effet="bandeau">
+      <li><figure class="media bandeau-media" style="--cadrage:45% 55%">
+  <picture>
+    <img src="/assets/images/cd-verger-1024.webp" srcset="/assets/images/cd-verger-640.webp 640w, /assets/images/cd-verger-1024.webp 1024w" sizes="(max-width: 760px) 46vw, 22vw" alt="Tournage dans un verger : réflecteurs, fumée et une comédienne en armure" width="1024" height="1281" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li><li><figure class="media bandeau-media" style="--cadrage:60% 55%">
+  <picture>
+    <img src="/assets/images/serre-1600.webp" srcset="/assets/images/serre-1024.webp 1024w, /assets/images/serre-1168.webp 1168w, /assets/images/serre-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 22vw" alt="Une caméra sur rail devant des nénuphars géants, dans une serre" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li><li><figure class="media bandeau-media" style="--cadrage:45% 50%">
+  <picture>
+    <img src="/assets/images/kgb-entretien-1600.webp" srcset="/assets/images/kgb-entretien-1024.webp 1024w, /assets/images/kgb-entretien-1168.webp 1168w, /assets/images/kgb-entretien-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 22vw" alt="Un entretien filmé dans un intérieur, l’image sur le moniteur" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li><li><figure class="media bandeau-media" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/afghanistan-kaboul-1600.webp" srcset="/assets/images/afghanistan-kaboul-1024.webp 1024w, /assets/images/afghanistan-kaboul-1168.webp 1168w, /assets/images/afghanistan-kaboul-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 22vw" alt="L’équipe filme sur une terrasse face aux collines de Kaboul" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li><li><figure class="media bandeau-media" style="--cadrage:45% 55%">
+  <picture>
+    <img src="/assets/images/cd-loge-1600.webp" srcset="/assets/images/cd-loge-1024.webp 1024w, /assets/images/cd-loge-1168.webp 1168w, /assets/images/cd-loge-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 22vw" alt="Une femme en robe rouge dans une loge, entourée de projecteurs" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li><li><figure class="media bandeau-media" style="--cadrage:45% 40%">
+  <picture>
+    <img src="/assets/images/plantes-mur-1600.webp" srcset="/assets/images/plantes-mur-1024.webp 1024w, /assets/images/plantes-mur-1168.webp 1168w, /assets/images/plantes-mur-1600.webp 1600w" sizes="(max-width: 760px) 46vw, 22vw" alt="La caméra sur trépied devant un mur de pierres sèches" width="1600" height="2000" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure></li>
+    </ul>
+  </div>
+</section>
+<section class="avoir theme-papier" id="avoir">
+  <div class="conteneur">
+    <div class="avoir-tete">
+      <h2 data-anime="lignes">À voir</h2>
+      <p data-anime>Quelques films dont un extrait est en ligne.</p>
+    </div>
+    <ul class="avoir-grille" data-anime="cascade">
+      <li class="avoir-carte">
+        <figure class="media avoir-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/amoureux-marianne-800.webp" srcset="/assets/images/amoureux-marianne-640.webp 640w, /assets/images/amoureux-marianne-800.webp 800w" sizes="(max-width: 760px) 90vw, 25vw" alt="Amoureux de Marianne" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="avoir-genre">Documentaire · 2020</p>
+        <h3 class="avoir-titre">Amoureux de Marianne</h3>
+        <p class="avoir-real">Negar Zoka · France 3 Bretagne</p>
+        <a class="lien-video" href="https://vimeo.com/498640684" target="_blank" rel="noopener">Voir le film<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      </li><li class="avoir-carte">
+        <figure class="media avoir-media" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/avdj1-mobile-640.webp 640w, /assets/images/avdj1-mobile-1080.webp 1080w" sizes="(max-width: 760px) 90vw, 25vw">
+    <img src="/assets/images/avdj1-1280.webp" srcset="/assets/images/avdj1-640.webp 640w, /assets/images/avdj1-1280.webp 1280w, /assets/images/avdj1-1920.webp 1920w, /assets/images/avdj1-2560.webp 2560w" sizes="(max-width: 760px) 90vw, 25vw" alt="À vous de juger" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="avoir-genre">Documentaire · 2019</p>
+        <h3 class="avoir-titre">À vous de juger</h3>
+        <p class="avoir-real">Brigitte Chevet · France 3</p>
+        <a class="lien-video" href="https://vimeo.com/ondemand/avousdejuger" target="_blank" rel="noopener">Voir le film<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      </li><li class="avoir-carte">
+        <figure class="media avoir-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/babel5-800.webp" srcset="/assets/images/babel5-640.webp 640w, /assets/images/babel5-800.webp 800w" sizes="(max-width: 760px) 90vw, 25vw" alt="Les Rumeurs de Babel" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="avoir-genre">Documentaire · 2017</p>
+        <h3 class="avoir-titre">Les Rumeurs de Babel</h3>
+        <p class="avoir-real">Brigitte Chevet · France 3 Bretagne</p>
+        <a class="lien-video" href="https://www.youtube.com/watch?v=lI7Bdx9kgTg" target="_blank" rel="noopener">Voir le film<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      </li><li class="avoir-carte">
+        <figure class="media avoir-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/aviation-biplan-800.webp" srcset="/assets/images/aviation-biplan-640.webp 640w, /assets/images/aviation-biplan-800.webp 800w" sizes="(max-width: 760px) 90vw, 25vw" alt="Aviation, l’héritage de 14-18" width="800" height="450" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="avoir-genre">Documentaire · 2017</p>
+        <h3 class="avoir-titre">Aviation, l’héritage de 14-18</h3>
+        <p class="avoir-real">Jean-Baptiste Lucchini et Nicolas Jallot · RMC Découverte</p>
+        <a class="lien-video" href="https://vimeo.com/224441680" target="_blank" rel="noopener">Voir le film<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      </li><li class="avoir-carte">
+        <figure class="media avoir-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/origami-grue-800.webp" srcset="/assets/images/origami-grue-640.webp 640w, /assets/images/origami-grue-800.webp 800w" sizes="(max-width: 760px) 90vw, 25vw" alt="Un monde en plis, le code origami" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="avoir-genre">Documentaire · 2015</p>
+        <h3 class="avoir-titre">Un monde en plis, le code origami</h3>
+        <p class="avoir-real">François-Xavier Vives · France 5</p>
+        <a class="lien-video" href="https://vimeo.com/139180850" target="_blank" rel="noopener">Voir le film<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      </li><li class="avoir-carte">
+        <figure class="media avoir-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/lann-vraz-affiche-800.webp" srcset="/assets/images/lann-vraz-affiche-640.webp 640w, /assets/images/lann-vraz-affiche-800.webp 800w" sizes="(max-width: 760px) 90vw, 25vw" alt="Lann Vraz" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="avoir-genre">Fiction · 2012</p>
+        <h3 class="avoir-titre">Lann Vraz</h3>
+        <p class="avoir-real">Soazig Daniellou · Kalanna</p>
+        <a class="lien-video" href="https://vimeo.com/66495236" target="_blank" rel="noopener">Voir le film<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      </li><li class="avoir-carte">
+        <figure class="media avoir-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/plantes-lotus-1600.webp" srcset="/assets/images/plantes-lotus-1024.webp 1024w, /assets/images/plantes-lotus-1168.webp 1168w, /assets/images/plantes-lotus-1600.webp 1600w" sizes="(max-width: 760px) 90vw, 25vw" alt="Secrets de plantes : L’ortie, Le lotus" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="avoir-genre">Documentaire · 2008</p>
+        <h3 class="avoir-titre">Secrets de plantes : L’ortie, Le lotus</h3>
+        <p class="avoir-real">François-Xavier Vives · ARTE</p>
+        <a class="lien-video" href="https://vimeo.com/23544829" target="_blank" rel="noopener">Voir le film<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      </li><li class="avoir-carte">
+        <figure class="media avoir-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/valrhona-tablette-800.webp" srcset="/assets/images/valrhona-tablette-640.webp 640w, /assets/images/valrhona-tablette-800.webp 800w" sizes="(max-width: 760px) 90vw, 25vw" alt="Valrhona, a singular story" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <p class="avoir-genre">Corporate et publicité</p>
+        <h3 class="avoir-titre">Valrhona, a singular story</h3>
+        <p class="avoir-real">Romain Dussaulx · Grand Angle</p>
+        <a class="lien-video" href="https://vimeo.com/168015556" target="_blank" rel="noopener">Voir le film<span class="visuellement-cache"> (nouvel onglet)</span></a>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="index" id="index" data-filmographie>
+  <div class="conteneur">
+    <div class="index-tete">
+      <h2 data-anime="lignes">Toute la filmographie</h2>
+      <div class="index-outils" data-anime>
+        <div class="filtres" role="group" aria-label="Filtrer par genre">
+          <button type="button" class="filtre" data-filtre="tous" aria-pressed="true">Tous <span>83</span></button>
+          <button type="button" class="filtre" data-filtre="documentaire" aria-pressed="false">Documentaire <span>51</span></button><button type="button" class="filtre" data-filtre="fiction" aria-pressed="false">Fiction <span>13</span></button><button type="button" class="filtre" data-filtre="corporate" aria-pressed="false">Corporate et publicité <span>7</span></button><button type="button" class="filtre" data-filtre="captation" aria-pressed="false">Captations et scène <span>6</span></button><button type="button" class="filtre" data-filtre="reportage" aria-pressed="false">Reportages et magazines <span>6</span></button>
+        </div>
+        <label class="recherche"><span class="visuellement-cache">Chercher un titre, un réalisateur, une chaîne</span><input type="search" data-recherche placeholder="Chercher un titre, un réalisateur, une chaîne" autocomplete="off"></label>
+        <p class="index-compte" role="status" data-compte data-modele="{n} films">83 films</p>
+      </div>
+    </div>
+    <ol class="liste-films" data-liste>
+      <li class="ligne-film" id="f-noz" data-genre="fiction" data-cherche="Noz Soazig Daniellou Kalanna · France Télévisions · Tébéo · TVR · TébéSud · Brezhoweb 2020 Fiction longue en breton, tournée à Brest pendant l’été 2019">
+        <span class="lf-annee">2020</span>
+        <span class="lf-titre"><strong>Noz</strong><small>Fiction longue en breton, tournée à Brest pendant l’été 2019</small></span>
+        <span class="lf-real">Soazig Daniellou</span>
+        <span class="lf-diff">Kalanna · France Télévisions · Tébéo · TVR · TébéSud · Brezhoweb</span>
+        <span class="lf-role"><small>95 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-amoureux-de-marianne" data-genre="documentaire" data-cherche="Amoureux de Marianne Negar Zoka France 3 Bretagne · 13 Productions 2020 ">
+        <span class="lf-annee">2020</span>
+        <span class="lf-titre"><strong>Amoureux de Marianne</strong></span>
+        <span class="lf-real">Negar Zoka</span>
+        <span class="lf-diff">France 3 Bretagne · 13 Productions</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/498640684" target="_blank" rel="noopener" aria-label="Voir le film : Amoureux de Marianne (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-polig-monjarret-l-enfant-du-diable" data-genre="documentaire" data-cherche="Polig Monjarret, l’enfant du diable P. Guilloux TVR · Tébéo 2020 ">
+        <span class="lf-annee">2020</span>
+        <span class="lf-titre"><strong>Polig Monjarret, l’enfant du diable</strong></span>
+        <span class="lf-real">P. Guilloux</span>
+        <span class="lf-diff">TVR · Tébéo</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-le-tombeau-de-l-urss" data-genre="documentaire" data-cherche="Le Tombeau de l’URSS Nicolas Jallot Toute l’Histoire 2019 ">
+        <span class="lf-annee">2019</span>
+        <span class="lf-titre"><strong>Le Tombeau de l’URSS</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">Toute l’Histoire</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-a-vous-de-juger" data-genre="documentaire" data-cherche="À vous de juger Brigitte Chevet France 3 · 13 Productions 2019 Au Parlement de Bretagne, à Rennes">
+        <span class="lf-annee">2019</span>
+        <span class="lf-titre"><strong>À vous de juger</strong><small>Au Parlement de Bretagne, à Rennes</small></span>
+        <span class="lf-real">Brigitte Chevet</span>
+        <span class="lf-diff">France 3 · 13 Productions</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/ondemand/avousdejuger" target="_blank" rel="noopener" aria-label="Voir le film : À vous de juger (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-afghanistan-l-heritage-des-french-doctors" data-genre="documentaire" data-cherche="Afghanistan, l’héritage des French Doctors Nicolas Jallot France 2 · Interscoop 2018 Kaboul et vallée du Panjshir">
+        <span class="lf-annee">2018</span>
+        <span class="lf-titre"><strong>Afghanistan, l’héritage des French Doctors</strong><small>Kaboul et vallée du Panjshir</small></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">France 2 · Interscoop</span>
+        <span class="lf-role">Chef-opérateur<small>68 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-les-sous-marins-de-la-resistance" data-genre="documentaire" data-cherche="Les Sous-marins de la Résistance A. Schwarz RMC Découverte 2018 ">
+        <span class="lf-annee">2018</span>
+        <span class="lf-titre"><strong>Les Sous-marins de la Résistance</strong></span>
+        <span class="lf-real">A. Schwarz</span>
+        <span class="lf-diff">RMC Découverte</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-le-troisieme-reich-n-aura-pas-la-bombe" data-genre="documentaire" data-cherche="Le Troisième Reich n’aura pas la bombe Nicolas Jallot France 5 2018 ">
+        <span class="lf-annee">2018</span>
+        <span class="lf-titre"><strong>Le Troisième Reich n’aura pas la bombe</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">France 5</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-un-jour-en-fete-la-foire-de-bourail" data-genre="documentaire" data-cherche="Un jour en fête, la foire de Bourail Laurent Buchemeyer France Ô 2017 ">
+        <span class="lf-annee">2017</span>
+        <span class="lf-titre"><strong>Un jour en fête, la foire de Bourail</strong></span>
+        <span class="lf-real">Laurent Buchemeyer</span>
+        <span class="lf-diff">France Ô</span>
+        <span class="lf-role">Chef-opérateur<small>90 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-les-rumeurs-de-babel" data-genre="documentaire" data-cherche="Les Rumeurs de Babel Brigitte Chevet France 3 Bretagne · Aligal 2017 ">
+        <span class="lf-annee">2017</span>
+        <span class="lf-titre"><strong>Les Rumeurs de Babel</strong></span>
+        <span class="lf-real">Brigitte Chevet</span>
+        <span class="lf-diff">France 3 Bretagne · Aligal</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://www.youtube.com/watch?v=lI7Bdx9kgTg" target="_blank" rel="noopener" aria-label="Voir le film : Les Rumeurs de Babel (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-l-ile-de-lumiere-quand-la-france-sauvait-les-boa" data-genre="documentaire" data-cherche="L’Île de Lumière, quand la France sauvait les boat people Nicolas Jallot France 2 · Transparences Productions 2017 ">
+        <span class="lf-annee">2017</span>
+        <span class="lf-titre"><strong>L’Île de Lumière, quand la France sauvait les boat people</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">France 2 · Transparences Productions</span>
+        <span class="lf-role">Chef-opérateur<small>65 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/232827503" target="_blank" rel="noopener" aria-label="Voir le film : L’Île de Lumière, quand la France sauvait les boat people (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-aviation-l-heritage-de-14-18" data-genre="documentaire" data-cherche="Aviation, l’héritage de 14-18 Jean-Baptiste Lucchini et Nicolas Jallot RMC Découverte · Gédéon 2017 Prises de vues aériennes avec l’ECPAD">
+        <span class="lf-annee">2017</span>
+        <span class="lf-titre"><strong>Aviation, l’héritage de 14-18</strong><small>Prises de vues aériennes avec l’ECPAD</small></span>
+        <span class="lf-real">Jean-Baptiste Lucchini et Nicolas Jallot</span>
+        <span class="lf-diff">RMC Découverte · Gédéon</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/224441680" target="_blank" rel="noopener" aria-label="Voir le film : Aviation, l’héritage de 14-18 (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-dans-la-peau-du-premier-cameraman-de-guerre" data-genre="documentaire" data-cherche="Dans la peau du premier cameraman de guerre Nicolas Jallot RMC Découverte · MC4 2016 ">
+        <span class="lf-annee">2016</span>
+        <span class="lf-titre"><strong>Dans la peau du premier cameraman de guerre</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">RMC Découverte · MC4</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-les-voleurs-de-feu" data-genre="documentaire" data-cherche="Les Voleurs de feu Brigitte Chevet France 3 2016 ">
+        <span class="lf-annee">2016</span>
+        <span class="lf-titre"><strong>Les Voleurs de feu</strong></span>
+        <span class="lf-real">Brigitte Chevet</span>
+        <span class="lf-diff">France 3</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-un-monde-en-plis-le-code-origami" data-genre="documentaire" data-cherche="Un monde en plis, le code origami François-Xavier Vives France 5 2015 De Boston à Tokyo">
+        <span class="lf-annee">2015</span>
+        <span class="lf-titre"><strong>Un monde en plis, le code origami</strong><small>De Boston à Tokyo</small></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">France 5</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/139180850" target="_blank" rel="noopener" aria-label="Voir le film : Un monde en plis, le code origami (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-de-rouen-a-hiroshima-la-guerre-en-plein-ciel" data-genre="documentaire" data-cherche="De Rouen à Hiroshima, la guerre en plein ciel Nicolas Jallot France 5 · MC4 2015 ">
+        <span class="lf-annee">2015</span>
+        <span class="lf-titre"><strong>De Rouen à Hiroshima, la guerre en plein ciel</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">France 5 · MC4</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-botou-koad-tredan" data-genre="documentaire" data-cherche="Botoù-koad tredan Soazig Daniellou France 3 2015 ">
+        <span class="lf-annee">2015</span>
+        <span class="lf-titre"><strong>Botoù-koad tredan</strong></span>
+        <span class="lf-real">Soazig Daniellou</span>
+        <span class="lf-diff">France 3</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-west-coast" data-genre="fiction" data-cherche="West Coast Benjamin Weill Jerico 2014 ">
+        <span class="lf-annee">2014</span>
+        <span class="lf-titre"><strong>West Coast</strong></span>
+        <span class="lf-real">Benjamin Weill</span>
+        <span class="lf-diff">Jerico</span>
+        <span class="lf-role">Cadreur (une semaine en remplacement)<small>long-métrage</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-genocide-armenien-le-spectre-de-1915" data-genre="documentaire" data-cherche="Génocide arménien, le spectre de 1915 Nicolas Jallot France 5 · Transparences Productions 2014 ">
+        <span class="lf-annee">2014</span>
+        <span class="lf-titre"><strong>Génocide arménien, le spectre de 1915</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">France 5 · Transparences Productions</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/164091484" target="_blank" rel="noopener" aria-label="Voir le film : Génocide arménien, le spectre de 1915 (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-ar-gwim" data-genre="documentaire" data-cherche="Ar Gwim Soazig Daniellou France 3 2014 ">
+        <span class="lf-annee">2014</span>
+        <span class="lf-titre"><strong>Ar Gwim</strong></span>
+        <span class="lf-real">Soazig Daniellou</span>
+        <span class="lf-diff">France 3</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-le-proces-de-l-impossible" data-genre="documentaire" data-cherche="Le Procès de l’impossible Antoine Laura France 3 · Grand Angle 2014 ">
+        <span class="lf-annee">2014</span>
+        <span class="lf-titre"><strong>Le Procès de l’impossible</strong></span>
+        <span class="lf-real">Antoine Laura</span>
+        <span class="lf-diff">France 3 · Grand Angle</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-bizarre" data-genre="documentaire" data-cherche="Bizarre ? S. Olijnyk Festival Combat, Josselin 2013 ">
+        <span class="lf-annee">2013</span>
+        <span class="lf-titre"><strong>Bizarre ?</strong></span>
+        <span class="lf-real">S. Olijnyk</span>
+        <span class="lf-diff">Festival Combat, Josselin</span>
+        <span class="lf-role">Chef-opérateur<small>60 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-medicaments-et-enfants-des-protocoles-therapeuti" data-genre="documentaire" data-cherche="Médicaments et enfants : des protocoles thérapeutiques au banc d’essai S. Mary France 5 2013 ">
+        <span class="lf-annee">2013</span>
+        <span class="lf-titre"><strong>Médicaments et enfants : des protocoles thérapeutiques au banc d’essai</strong></span>
+        <span class="lf-real">S. Mary</span>
+        <span class="lf-diff">France 5</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-le-dernier-secret-de-yalta" data-genre="documentaire" data-cherche="Le Dernier Secret de Yalta Nicolas Jallot France 5 · MC4 2013 ">
+        <span class="lf-annee">2013</span>
+        <span class="lf-titre"><strong>Le Dernier Secret de Yalta</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">France 5 · MC4</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-landes" data-genre="fiction" data-cherche="Landes François-Xavier Vives Sésame Films · WFE (Belgique) 2012 Sorti en 2013">
+        <span class="lf-annee">2012</span>
+        <span class="lf-titre"><strong>Landes</strong><small>Sorti en 2013</small></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">Sésame Films · WFE (Belgique)</span>
+        <span class="lf-role">Cadreur et co-scénariste<small>100 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-lann-vraz" data-genre="fiction" data-cherche="Lann Vraz Soazig Daniellou Kalanna · France Télévisions · Tébéo · TVR · Ty Télé 2012 Tourné en breton, Panasonic AF101">
+        <span class="lf-annee">2012</span>
+        <span class="lf-titre"><strong>Lann Vraz</strong><small>Tourné en breton, Panasonic AF101</small></span>
+        <span class="lf-real">Soazig Daniellou</span>
+        <span class="lf-diff">Kalanna · France Télévisions · Tébéo · TVR · Ty Télé</span>
+        <span class="lf-role">Chef-opérateur<small>98 min (2 × 52 min)</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/66495236" target="_blank" rel="noopener" aria-label="Voir le film : Lann Vraz (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-distro-gwenn" data-genre="fiction" data-cherche="Distro Gwenn Soazig Daniellou Kalanna 2011 ">
+        <span class="lf-annee">2011</span>
+        <span class="lf-titre"><strong>Distro Gwenn</strong></span>
+        <span class="lf-real">Soazig Daniellou</span>
+        <span class="lf-diff">Kalanna</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-printemps-sous-surveillance" data-genre="documentaire" data-cherche="Printemps sous surveillance François-Xavier Vives ARTE · Caméra Lucida 2011 ">
+        <span class="lf-annee">2011</span>
+        <span class="lf-titre"><strong>Printemps sous surveillance</strong></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">ARTE · Caméra Lucida</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://www.youtube.com/watch?v=n9_VmbFv0RQ" target="_blank" rel="noopener" aria-label="Voir le film : Printemps sous surveillance (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-penkovsky-espion-pour-la-paix" data-genre="documentaire" data-cherche="Penkovsky, espion pour la paix Nicolas Jallot France 5 2011 ">
+        <span class="lf-annee">2011</span>
+        <span class="lf-titre"><strong>Penkovsky, espion pour la paix</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">France 5</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-la-science-et-le-vin-un-nouveau-pacte" data-genre="documentaire" data-cherche="La Science et le vin, un nouveau pacte François-Xavier Vives ARTE · Transparences Productions 2010 ">
+        <span class="lf-annee">2010</span>
+        <span class="lf-titre"><strong>La Science et le vin, un nouveau pacte</strong></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">ARTE · Transparences Productions</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-thalassa-les-archeos" data-genre="documentaire" data-cherche="Thalassa : Les Archéos H. Jouon, A. Laura, V. Perrazio France 3 2009 ">
+        <span class="lf-annee">2009</span>
+        <span class="lf-titre"><strong>Thalassa : Les Archéos</strong></span>
+        <span class="lf-real">H. Jouon, A. Laura, V. Perrazio</span>
+        <span class="lf-diff">France 3</span>
+        <span class="lf-role">Chef-opérateur<small>10 × 13 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-thalassa-vendanges-vertigineuses" data-genre="documentaire" data-cherche="Thalassa : Vendanges vertigineuses H. Jouon France 3 2009 ">
+        <span class="lf-annee">2009</span>
+        <span class="lf-titre"><strong>Thalassa : Vendanges vertigineuses</strong></span>
+        <span class="lf-real">H. Jouon</span>
+        <span class="lf-diff">France 3</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-le-dissident-du-kgb" data-genre="documentaire" data-cherche="Le Dissident du KGB Nicolas Jallot ARTE · Docside Production 2009 États-Unis et Russie (Moscou, Perm)">
+        <span class="lf-annee">2009</span>
+        <span class="lf-titre"><strong>Le Dissident du KGB</strong><small>États-Unis et Russie (Moscou, Perm)</small></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">ARTE · Docside Production</span>
+        <span class="lf-role">Chef-opérateur<small>70 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-les-petits-univers-kbous" data-genre="documentaire" data-cherche="Les Petits Univers : Kbous Jean-Baptiste Béïs France 3 Aquitaine 2008 ">
+        <span class="lf-annee">2008</span>
+        <span class="lf-titre"><strong>Les Petits Univers : Kbous</strong></span>
+        <span class="lf-real">Jean-Baptiste Béïs</span>
+        <span class="lf-diff">France 3 Aquitaine</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-secrets-de-plantes-l-ortie-le-lotus" data-genre="documentaire" data-cherche="Secrets de plantes : L’ortie, Le lotus François-Xavier Vives ARTE · Le Miroir 2008 France, Grande-Bretagne, Allemagne, Inde, Japon, Australie">
+        <span class="lf-annee">2008</span>
+        <span class="lf-titre"><strong>Secrets de plantes : L’ortie, Le lotus</strong><small>France, Grande-Bretagne, Allemagne, Inde, Japon, Australie</small></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">ARTE · Le Miroir</span>
+        <span class="lf-role">Chef-opérateur<small>2 × 52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/23544829" target="_blank" rel="noopener" aria-label="Voir le film : Secrets de plantes : L’ortie, Le lotus (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-l-ame-du-mont-saint-michel" data-genre="documentaire" data-cherche="L’Âme du Mont-Saint-Michel Jean-Baptiste Béïs et Emmanuel Roy KTO 2008 ">
+        <span class="lf-annee">2008</span>
+        <span class="lf-titre"><strong>L’Âme du Mont-Saint-Michel</strong></span>
+        <span class="lf-real">Jean-Baptiste Béïs et Emmanuel Roy</span>
+        <span class="lf-diff">KTO</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-desirs-noirs" data-genre="documentaire" data-cherche="Désirs noirs Jean-Baptiste Béïs ARPEL Aquitaine 2007 ">
+        <span class="lf-annee">2007</span>
+        <span class="lf-titre"><strong>Désirs noirs</strong></span>
+        <span class="lf-real">Jean-Baptiste Béïs</span>
+        <span class="lf-diff">ARPEL Aquitaine</span>
+        <span class="lf-role">Chef-opérateur<small>18 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-la-palomite" data-genre="documentaire" data-cherche="La Palomite Laurent Buchemeyer Seasons 2007 ">
+        <span class="lf-annee">2007</span>
+        <span class="lf-titre"><strong>La Palomite</strong></span>
+        <span class="lf-real">Laurent Buchemeyer</span>
+        <span class="lf-diff">Seasons</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-un-danseur-dans-la-maison-de-dieu" data-genre="documentaire" data-cherche="Un danseur dans la maison de Dieu Laurent Buchemeyer KTO · Grand Angle 2007 ">
+        <span class="lf-annee">2007</span>
+        <span class="lf-titre"><strong>Un danseur dans la maison de Dieu</strong></span>
+        <span class="lf-real">Laurent Buchemeyer</span>
+        <span class="lf-diff">KTO · Grand Angle</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://www.youtube.com/watch?v=GqCV2BHuU5Y" target="_blank" rel="noopener" aria-label="Voir le film : Un danseur dans la maison de Dieu (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-vu-du-ciel-il-faut-reconstruire-les-everglades" data-genre="reportage" data-cherche="Vu du ciel : Il faut reconstruire les Everglades Nicolas Jallot France 2 2007 ">
+        <span class="lf-annee">2007</span>
+        <span class="lf-titre"><strong>Vu du ciel : Il faut reconstruire les Everglades</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">France 2</span>
+        <span class="lf-role">Chef-opérateur<small>8 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-heureux-qui-comme-edouard" data-genre="fiction" data-cherche="Heureux qui comme Edouard Vincent Burgevin et Franck Lebon Avalon 2006 Comédie musicale en Super 16, gonflée en 35 mm">
+        <span class="lf-annee">2006</span>
+        <span class="lf-titre"><strong>Heureux qui comme Edouard</strong><small>Comédie musicale en Super 16, gonflée en 35 mm</small></span>
+        <span class="lf-real">Vincent Burgevin et Franck Lebon</span>
+        <span class="lf-diff">Avalon</span>
+        <span class="lf-role">Cadreur<small>20 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-traverser" data-genre="fiction" data-cherche="Traverser Vincent Capello Capello / Kidam 2006 Sans éclairage, comédiens plongés dans le réel">
+        <span class="lf-annee">2006</span>
+        <span class="lf-titre"><strong>Traverser</strong><small>Sans éclairage, comédiens plongés dans le réel</small></span>
+        <span class="lf-real">Vincent Capello</span>
+        <span class="lf-diff">Capello / Kidam</span>
+        <span class="lf-role">Chef-opérateur<small>17 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/90451271" target="_blank" rel="noopener" aria-label="Voir le film : Traverser (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-destins-de-femmes-sans-enfant" data-genre="documentaire" data-cherche="Destins de femmes sans enfant I. Moeglin France 5 2006 ">
+        <span class="lf-annee">2006</span>
+        <span class="lf-titre"><strong>Destins de femmes sans enfant</strong></span>
+        <span class="lf-real">I. Moeglin</span>
+        <span class="lf-diff">France 5</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-sondages-je-t-aime-moi-non-plus" data-genre="documentaire" data-cherche="Sondages, je t’aime moi non plus Nicolas Jallot Planète · France 3 2006 ">
+        <span class="lf-annee">2006</span>
+        <span class="lf-titre"><strong>Sondages, je t’aime moi non plus</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">Planète · France 3</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-les-sepulteurs" data-genre="documentaire" data-cherche="Les Sépulteurs Laurent Buchemeyer KTO · Grand Angle 2006 ">
+        <span class="lf-annee">2006</span>
+        <span class="lf-titre"><strong>Les Sépulteurs</strong></span>
+        <span class="lf-real">Laurent Buchemeyer</span>
+        <span class="lf-diff">KTO · Grand Angle</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://www.youtube.com/watch?v=bnI6wWdOeG0" target="_blank" rel="noopener" aria-label="Voir le film : Les Sépulteurs (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-thalassa-les-naufrageurs" data-genre="documentaire" data-cherche="Thalassa : Les Naufrageurs H. Jouon France 3 2006 ">
+        <span class="lf-annee">2006</span>
+        <span class="lf-titre"><strong>Thalassa : Les Naufrageurs</strong></span>
+        <span class="lf-real">H. Jouon</span>
+        <span class="lf-diff">France 3</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-les-maternelles-maman-travaille" data-genre="reportage" data-cherche="Les Maternelles : Maman travaille L. Serfaty France 5 2006 ">
+        <span class="lf-annee">2006</span>
+        <span class="lf-titre"><strong>Les Maternelles : Maman travaille</strong></span>
+        <span class="lf-real">L. Serfaty</span>
+        <span class="lf-diff">France 5</span>
+        <span class="lf-role">Chef-opérateur<small>5 × 13 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-emergence" data-genre="fiction" data-cherche="Emergence sous la direction artistique d’Élisabeth Depardieu Atelier de réalisation 2005 ">
+        <span class="lf-annee">2005</span>
+        <span class="lf-titre"><strong>Emergence</strong></span>
+        <span class="lf-real">sous la direction artistique d’Élisabeth Depardieu</span>
+        <span class="lf-diff">Atelier de réalisation</span>
+        <span class="lf-role">Cadreur<small>atelier</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-histoire-de-chasse-en-terre-souletine" data-genre="documentaire" data-cherche="Histoire de chasse en terre souletine Laurent Buchemeyer Seasons 2005 ">
+        <span class="lf-annee">2005</span>
+        <span class="lf-titre"><strong>Histoire de chasse en terre souletine</strong></span>
+        <span class="lf-real">Laurent Buchemeyer</span>
+        <span class="lf-diff">Seasons</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-en-immersion-dans-le-massif-du-mont-blanc" data-genre="documentaire" data-cherche="En immersion dans le massif du Mont-Blanc Nicolas Jallot France 2 2005 ">
+        <span class="lf-annee">2005</span>
+        <span class="lf-titre"><strong>En immersion dans le massif du Mont-Blanc</strong></span>
+        <span class="lf-real">Nicolas Jallot</span>
+        <span class="lf-diff">France 2</span>
+        <span class="lf-role">Chef-opérateur<small>5 × 40 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-piano-round" data-genre="captation" data-cherche="Piano Round Eric Michaud Mezzo 2005 ">
+        <span class="lf-annee">2005</span>
+        <span class="lf-titre"><strong>Piano Round</strong></span>
+        <span class="lf-real">Eric Michaud</span>
+        <span class="lf-diff">Mezzo</span>
+        <span class="lf-role">Chef-opérateur<small>120 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-au-baissant-de-l-eau" data-genre="fiction" data-cherche="Au baissant de l’eau Jean-Baptiste Béïs La Smac 2004 Sur une dune, au soleil et dans le vent">
+        <span class="lf-annee">2004</span>
+        <span class="lf-titre"><strong>Au baissant de l’eau</strong><small>Sur une dune, au soleil et dans le vent</small></span>
+        <span class="lf-real">Jean-Baptiste Béïs</span>
+        <span class="lf-diff">La Smac</span>
+        <span class="lf-role">Chef-opérateur<small>10 min</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://www.youtube.com/watch?v=C0PPNd1RYM4" target="_blank" rel="noopener" aria-label="Voir le film : Au baissant de l’eau (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-l-ete-indien" data-genre="documentaire" data-cherche="L’Été indien F-X Vives, J-R Thomann, J-B Béïs Mezzo · France 3 2004 ">
+        <span class="lf-annee">2004</span>
+        <span class="lf-titre"><strong>L’Été indien</strong></span>
+        <span class="lf-real">F-X Vives, J-R Thomann, J-B Béïs</span>
+        <span class="lf-diff">Mezzo · France 3</span>
+        <span class="lf-role">Chef-opérateur<small>4 × 52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-noli-me-tangere" data-genre="fiction" data-cherche="Noli me tangere François-Xavier Vives Sésame Films 2003 Super 16 gonflé en 35 mm, vitraux de la cathédrale d’Auch">
+        <span class="lf-annee">2003</span>
+        <span class="lf-titre"><strong>Noli me tangere</strong><small>Super 16 gonflé en 35 mm, vitraux de la cathédrale d’Auch</small></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">Sésame Films</span>
+        <span class="lf-role">Chef-opérateur et co-scénariste<small>35 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-amaiur" data-genre="fiction" data-cherche="Amaïur C. Alvarez Jack Febus Films 2003 Super 16 gonflé en 35 mm">
+        <span class="lf-annee">2003</span>
+        <span class="lf-titre"><strong>Amaïur</strong><small>Super 16 gonflé en 35 mm</small></span>
+        <span class="lf-real">C. Alvarez</span>
+        <span class="lf-diff">Jack Febus Films</span>
+        <span class="lf-role">Chef-opérateur<small>10 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-cap-contrebasses" data-genre="documentaire" data-cherche="Cap Contrebasses J-R Thomann Mezzo 2003 ">
+        <span class="lf-annee">2003</span>
+        <span class="lf-titre"><strong>Cap Contrebasses</strong></span>
+        <span class="lf-real">J-R Thomann</span>
+        <span class="lf-diff">Mezzo</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-arvor" data-genre="reportage" data-cherche="Arvor — TV Breizh 2003 ">
+        <span class="lf-annee">2003</span>
+        <span class="lf-titre"><strong>Arvor</strong></span>
+        <span class="lf-real">—</span>
+        <span class="lf-diff">TV Breizh</span>
+        <span class="lf-role">Chef-opérateur<small>2 × 13 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-longines-evidenza" data-genre="corporate" data-cherche="Longines, Evidenza Emmanuel Roy Foire de Bâle 2003 Clip publicitaire">
+        <span class="lf-annee">2003</span>
+        <span class="lf-titre"><strong>Longines, Evidenza</strong><small>Clip publicitaire</small></span>
+        <span class="lf-real">Emmanuel Roy</span>
+        <span class="lf-diff">Foire de Bâle</span>
+        <span class="lf-role">Réalisation<small>1 min 30</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-la-base" data-genre="captation" data-cherche="La Base François-Xavier Vives Mezzo · France 3 2002 Concerts">
+        <span class="lf-annee">2002</span>
+        <span class="lf-titre"><strong>La Base</strong><small>Concerts</small></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">Mezzo · France 3</span>
+        <span class="lf-role">Chef-opérateur<small>6 × 90 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-les-bergers-basques-du-nouveau-monde" data-genre="documentaire" data-cherche="Les Bergers basques du Nouveau Monde B. Kahn France 5 2001 ">
+        <span class="lf-annee">2001</span>
+        <span class="lf-titre"><strong>Les Bergers basques du Nouveau Monde</strong></span>
+        <span class="lf-real">B. Kahn</span>
+        <span class="lf-diff">France 5</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-les-huguenots-de-charleston" data-genre="documentaire" data-cherche="Les Huguenots de Charleston L. de Kermarec France 2 2001 ">
+        <span class="lf-annee">2001</span>
+        <span class="lf-titre"><strong>Les Huguenots de Charleston</strong></span>
+        <span class="lf-real">L. de Kermarec</span>
+        <span class="lf-diff">France 2</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-salsa-y-toros" data-genre="captation" data-cherche="Salsa y Toros B. Schmidt Muzzik · France 3 Aquitaine 2001 Concerts">
+        <span class="lf-annee">2001</span>
+        <span class="lf-titre"><strong>Salsa y Toros</strong><small>Concerts</small></span>
+        <span class="lf-real">B. Schmidt</span>
+        <span class="lf-diff">Muzzik · France 3 Aquitaine</span>
+        <span class="lf-role">Chef-opérateur<small>3 × 60 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-un-petit-gout-de-paradis" data-genre="reportage" data-cherche="Un petit goût de paradis — TF1 2000 Série sponsorisée">
+        <span class="lf-annee">2000</span>
+        <span class="lf-titre"><strong>Un petit goût de paradis</strong><small>Série sponsorisée</small></span>
+        <span class="lf-real">—</span>
+        <span class="lf-diff">TF1</span>
+        <span class="lf-role">Chef-opérateur<small>30 × 1 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-sinfonia-en-perigord" data-genre="captation" data-cherche="Sinfonia en Périgord François-Xavier Vives Mezzo 2000 Concerts">
+        <span class="lf-annee">2000</span>
+        <span class="lf-titre"><strong>Sinfonia en Périgord</strong><small>Concerts</small></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">Mezzo</span>
+        <span class="lf-role">Chef-opérateur<small>3 × 60 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-le-mont-perdu" data-genre="documentaire" data-cherche="Le Mont perdu François-Xavier Vives France 3 · ARTE 1999 Super 16">
+        <span class="lf-annee">1999</span>
+        <span class="lf-titre"><strong>Le Mont perdu</strong><small>Super 16</small></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">France 3 · ARTE</span>
+        <span class="lf-role">Chef-opérateur<small>52 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-conflit-au-kosovo" data-genre="reportage" data-cherche="Conflit au Kosovo A. Eldifraoui ARTE 1999 Bulgarie, Macédoine, Albanie">
+        <span class="lf-annee">1999</span>
+        <span class="lf-titre"><strong>Conflit au Kosovo</strong><small>Bulgarie, Macédoine, Albanie</small></span>
+        <span class="lf-real">A. Eldifraoui</span>
+        <span class="lf-diff">ARTE</span>
+        <span class="lf-role">Chef-opérateur</span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-l-espoir-des-basques" data-genre="documentaire" data-cherche="L’Espoir des Basques A. Eldifraoui ARTE 1998 ">
+        <span class="lf-annee">1998</span>
+        <span class="lf-titre"><strong>L’Espoir des Basques</strong></span>
+        <span class="lf-real">A. Eldifraoui</span>
+        <span class="lf-diff">ARTE</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-le-desert-francais" data-genre="documentaire" data-cherche="Le Désert français A. Eldifraoui ARTE 1998 ">
+        <span class="lf-annee">1998</span>
+        <span class="lf-titre"><strong>Le Désert français</strong></span>
+        <span class="lf-real">A. Eldifraoui</span>
+        <span class="lf-diff">ARTE</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-ciudad-baila" data-genre="documentaire" data-cherche="Ciudad baila François-Xavier Vives France 3 1998 ">
+        <span class="lf-annee">1998</span>
+        <span class="lf-titre"><strong>Ciudad baila</strong></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">France 3</span>
+        <span class="lf-role">Chef-opérateur<small>75 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-zone-interdite-college-en-zep" data-genre="documentaire" data-cherche="Zone interdite : Collège en ZEP A. Eldifraoui M6 1998 ">
+        <span class="lf-annee">1998</span>
+        <span class="lf-titre"><strong>Zone interdite : Collège en ZEP</strong></span>
+        <span class="lf-real">A. Eldifraoui</span>
+        <span class="lf-diff">M6</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-toulon-vitrine-du-fn" data-genre="documentaire" data-cherche="Toulon, vitrine du FN A. Eldifraoui ARTE 1997 ">
+        <span class="lf-annee">1997</span>
+        <span class="lf-titre"><strong>Toulon, vitrine du FN</strong></span>
+        <span class="lf-real">A. Eldifraoui</span>
+        <span class="lf-diff">ARTE</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-voyager-autrement-la-violence-a-l-ecole" data-genre="reportage" data-cherche="Voyager autrement · La violence à l’école A. Eldifraoui et C. Denjean ARTE 1997 ">
+        <span class="lf-annee">1997</span>
+        <span class="lf-titre"><strong>Voyager autrement · La violence à l’école</strong></span>
+        <span class="lf-real">A. Eldifraoui et C. Denjean</span>
+        <span class="lf-diff">ARTE</span>
+        <span class="lf-role">Chef-opérateur<small>5 × 6 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-les-egyptiens" data-genre="fiction" data-cherche="Les Égyptiens G. Charmant Pilote de série télévisée 1996 ">
+        <span class="lf-annee">1996</span>
+        <span class="lf-titre"><strong>Les Égyptiens</strong></span>
+        <span class="lf-real">G. Charmant</span>
+        <span class="lf-diff">Pilote de série télévisée</span>
+        <span class="lf-role">Chef-opérateur<small>3 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-1860-sur-l-extreme-horizon" data-genre="documentaire" data-cherche="1860, sur l’extrême horizon François-Xavier Vives France Supervision 1994 35 mm">
+        <span class="lf-annee">1994</span>
+        <span class="lf-titre"><strong>1860, sur l’extrême horizon</strong><small>35 mm</small></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">France Supervision</span>
+        <span class="lf-role">Chef-opérateur<small>26 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-blanche-neige-et-dame-trude" data-genre="fiction" data-cherche="Blanche Neige et Dame Trude François-Xavier Vives — 1993 ">
+        <span class="lf-annee">1993</span>
+        <span class="lf-titre"><strong>Blanche Neige et Dame Trude</strong></span>
+        <span class="lf-real">François-Xavier Vives</span>
+        <span class="lf-diff">—</span>
+        <span class="lf-role">Chef-opérateur<small>13 min</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-le-martyre-de-saint-sebastien-debussy" data-genre="captation" data-cherche="Le Martyre de saint Sébastien (Debussy) mise en scène Jean-Philippe Clarac et Olivier Deloeuil C&amp;D Le Lab  Images projetées pendant le concert">
+        <span class="lf-annee">—</span>
+        <span class="lf-titre"><strong>Le Martyre de saint Sébastien (Debussy)</strong><small>Images projetées pendant le concert</small></span>
+        <span class="lf-real">mise en scène Jean-Philippe Clarac et Olivier Deloeuil</span>
+        <span class="lf-diff">C&amp;D Le Lab</span>
+        <span class="lf-role">Images pour la scène</span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-la-symphonie-fantastique-et-lelio-berlioz" data-genre="captation" data-cherche="La Symphonie fantastique et Lélio (Berlioz) mise en scène Jean-Philippe Clarac et Olivier Deloeuil C&amp;D Le Lab  Relecture d’après Vertigo">
+        <span class="lf-annee">—</span>
+        <span class="lf-titre"><strong>La Symphonie fantastique et Lélio (Berlioz)</strong><small>Relecture d’après Vertigo</small></span>
+        <span class="lf-real">mise en scène Jean-Philippe Clarac et Olivier Deloeuil</span>
+        <span class="lf-diff">C&amp;D Le Lab</span>
+        <span class="lf-role">Images pour la scène</span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-valrhona-a-singular-story" data-genre="corporate" data-cherche="Valrhona, a singular story Romain Dussaulx Grand Angle  ">
+        <span class="lf-annee">—</span>
+        <span class="lf-titre"><strong>Valrhona, a singular story</strong></span>
+        <span class="lf-real">Romain Dussaulx</span>
+        <span class="lf-diff">Grand Angle</span>
+        <span class="lf-role">Chef-opérateur<small>6 min 10</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/168015556" target="_blank" rel="noopener" aria-label="Voir le film : Valrhona, a singular story (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-chantelle" data-genre="corporate" data-cherche="Chantelle Laurent Bardet Le Miroir  ">
+        <span class="lf-annee">—</span>
+        <span class="lf-titre"><strong>Chantelle</strong></span>
+        <span class="lf-real">Laurent Bardet</span>
+        <span class="lf-diff">Le Miroir</span>
+        <span class="lf-role">Chef-opérateur<small>1 min 39</small></span>
+        <span class="lf-video"><a class="lien-video" href="https://vimeo.com/57737450" target="_blank" rel="noopener" aria-label="Voir le film : Chantelle (nouvel onglet)"></a></span>
+      </li><li class="ligne-film" id="f-colas-des-hommes-de-valeur" data-genre="corporate" data-cherche="Colas, des hommes de valeur Laurent Buchemeyer Grand Angle  ">
+        <span class="lf-annee">—</span>
+        <span class="lf-titre"><strong>Colas, des hommes de valeur</strong></span>
+        <span class="lf-real">Laurent Buchemeyer</span>
+        <span class="lf-diff">Grand Angle</span>
+        <span class="lf-role">Chef-opérateur<small>3 min 20</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-acteon" data-genre="corporate" data-cherche="Actéon Laurent Buchemeyer Grand Angle  France, Allemagne, Italie">
+        <span class="lf-annee">—</span>
+        <span class="lf-titre"><strong>Actéon</strong><small>France, Allemagne, Italie</small></span>
+        <span class="lf-real">Laurent Buchemeyer</span>
+        <span class="lf-diff">Grand Angle</span>
+        <span class="lf-role">Chef-opérateur<small>5 min 15</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-gaz-de-bordeaux" data-genre="corporate" data-cherche="Gaz de Bordeaux Laurent Buchemeyer Grand Angle  Une petite fiction">
+        <span class="lf-annee">—</span>
+        <span class="lf-titre"><strong>Gaz de Bordeaux</strong><small>Une petite fiction</small></span>
+        <span class="lf-real">Laurent Buchemeyer</span>
+        <span class="lf-diff">Grand Angle</span>
+        <span class="lf-role">Chef-opérateur<small>4 min 10</small></span>
+        <span class="lf-video"></span>
+      </li><li class="ligne-film" id="f-super-flipper-joue-club" data-genre="corporate" data-cherche="Super Flipper, Joué Club Laurent Buchemeyer Grand Angle  Spot publicitaire">
+        <span class="lf-annee">—</span>
+        <span class="lf-titre"><strong>Super Flipper, Joué Club</strong><small>Spot publicitaire</small></span>
+        <span class="lf-real">Laurent Buchemeyer</span>
+        <span class="lf-diff">Grand Angle</span>
+        <span class="lf-role">Chef-opérateur<small>20 s</small></span>
+        <span class="lf-video"></span>
+      </li>
+    </ol>
+    <p class="index-aucun" data-aucun hidden>Aucun film ne correspond : essayez un autre mot.</p>
+  </div>
+</section>
+<section class="clients theme-papier" id="clients">
+  <div class="conteneur clients-grille">
+    <figure class="media clients-media" data-anime="rideau" style="--cadrage:45% 40%">
+  <picture>
+    <img src="/assets/images/colas-camion-800.webp" srcset="/assets/images/colas-camion-640.webp 640w, /assets/images/colas-camion-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Un opérateur caméra à l’épaule devant un camion de chantier" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <h2 data-anime="lignes">Ils lui ont confié leur image</h2>
+      <p data-anime>Films d’entreprise et publicités, d’après son CV :</p>
+      <ul class="clients-liste" data-anime="cascade"><li>CNRS</li><li>Chantelle</li><li>Caisse d’Épargne</li><li>Manitowoc</li><li>Club Med</li><li>L’Oréal</li><li>Gaz de France</li><li>Abbott</li><li>Réseau Ferré de France</li><li>Actéon</li><li>Colas</li><li>Joué Club</li><li>Conseil régional d’Aquitaine</li><li>Gaz de Bordeaux</li><li>Valrhona</li><li>Swatch Group</li><li>Calberson</li><li>Groupe Partouche</li></ul>
+    </div>
+  </div>
+</section>
+<section class="fin" id="fin" data-section>
+  <figure class="media fin-media" data-grok data-fx="zoom" data-fx-force="14" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/g-faisceau-mobile-640.webp 640w, /assets/images/grok/g-faisceau-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/g-faisceau-1280.webp" srcset="/assets/images/grok/g-faisceau-640.webp 640w, /assets/images/grok/g-faisceau-1280.webp 1280w, /assets/images/grok/g-faisceau-1600.webp 1600w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur fin-texte">
+    <p class="sur">Mettre en vue</p>
+    <h2 class="fin-titre" lang="br" data-anime="lignes">Lakaat war wel</h2>
+    <p class="fin-p" data-anime>Mettre en vue, mettre en évidence. Un documentaire, une fiction, un film d’entreprise : parlons de la lumière qu’il demande.</p>
+    <p class="fin-actions" data-anime>
+      <a href="/contact" class="bouton" data-libelle="Contact" data-survol="magnetique">Parler d’un tournage</a>
+      <span class="fin-tel">ou appeler le <a href="tel:+33684528472">06 84 52 84 72</a></span>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom">Emmanuel Roy</p>
+      <p>Chef-opérateur de prise de vues<br><span class="breton" lang="br">rener ar skeudenniñ</span></p>
+      <p>Rennes · Paris</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/films" data-libelle="Films" aria-current="page">Films</a></li><li><a href="/realisation" data-libelle="Réalisation">Réalisation</a></li><li><a href="/metier" data-libelle="Le métier">Le métier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <ul>
+        <li><a href="tel:+33684528472">06 84 52 84 72</a></li>
+        <li><a href="mailto:roy.emmanuel@kmel.bzh">roy.emmanuel@kmel.bzh</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de démonstration : le formulaire est simulé, rien n’est envoyé.</p><p lang="br">Kenavo ar wech all</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33684528472">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Parler d’un tournage</a>
+</div>
+</body>
+</html>

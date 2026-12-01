@@ -1,0 +1,13 @@
+{
+ "id": "20261130-185307-standard",
+ "date": "2026-11-30T19:10:10.649Z",
+ "niveau": "standard",
+ "pages": "toutes",
+ "etapes": "toutes",
+ "version": "1",
+ "echecs": 20,
+ "aRegarder": 14,
+ "nonLances": 1,
+ "manquants": 0,
+ "statut": "échecs"
+}

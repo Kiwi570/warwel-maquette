@@ -1,0 +1,49 @@
+{
+  "client": "Emmanuel Roy (war wel)",
+  "activite": "média",
+  "direction": "La lumière",
+  "date": "2026-11-30T18:07:49.132Z",
+  "images": [
+    {
+      "nom": "g-faisceau",
+      "fichier": "g-faisceau.jpg",
+      "page": "contact",
+      "emplacement": "Appel final de chaque page (« Parler d'un tournage ») et ouverture de la page Contact",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A single wide beam of warm tungsten light coming from a film projector lamp at the top right, crossing light haze in an otherwise completely dark space, fine particles glowing inside the beam, the light fading softly towards the lower left, abstract and calm, no objects except the faint edge of the lamp. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, quiet, cinematic and warm mood, palette of deep charcoal night, warm tungsten amber and soft paper cream, a single warm tungsten fresnel light from the side, everything else falling into deep soft shadow, tactile worn wood, matte black metal, granite and raw linen, set in a coastal region of western France on a late autumn evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "g-ecriture",
+      "fichier": "g-ecriture.jpg",
+      "page": "realisation",
+      "emplacement": "Section « En écriture » de la page Réalisation (Am Rhein, Glas evel ar marv)",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A writing desk at night in a stone house near the sea: an open notebook with blank pages, a pencil, a cup of tea, a small warm desk lamp, rain drops on the dark window behind with faint cold reflections, deep shadows around, quiet and intimate, nobody. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Modern editorial documentary photograph, full-frame camera, 35mm lens, quiet, cinematic and warm mood, palette of deep charcoal night, warm tungsten amber and soft paper cream, a single warm tungsten fresnel light from the side, everything else falling into deep soft shadow, tactile worn wood, matte black metal, granite and raw linen, set in a coastal region of western France on a late autumn evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "g-404",
+      "fichier": "g-404.jpg",
+      "page": "404",
+      "emplacement": "Page introuvable",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "An empty film set after the shoot has wrapped: a lone tripod with no camera on it, a single small work lamp left on the floor casting a warm pool of light, cables coiled on dark wooden boards, everything else in darkness, a gentle touch of humour and melancholy, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Modern editorial documentary photograph, full-frame camera, 35mm lens, quiet, cinematic and warm mood, palette of deep charcoal night, warm tungsten amber and soft paper cream, a single warm tungsten fresnel light from the side, everything else falling into deep soft shadow, tactile worn wood, matte black metal, granite and raw linen, set in a coastal region of western France on a late autumn evening, fine film grain, shallow depth of field, calm and credible, clean composition with generous negative space. No readable headline, no newspaper title, no readable print, no screen content, no on-air sign with letters, no real journalist, no real place presented as news, no logo on microphones. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+ "festivals_ama": [
+  "Festival de cinéma de Douarnenez 2017 : sélection Dreistdibab Breizh, Grand Cru de Bretagne",
+  "Prizioù 2018 : 3e prix, catégorie kleweled (audiovisuel)",
+  "Celtic Media Festival 2018, Llanelli (pays de Galles) : sélectionné et nommé, catégorie Single Drama",
+  "Best of courts métrages Bretagne 2017-2018"
+ ],
+ "festivals_mzg": [
+  "Festival de cinéma de Douarnenez 2021 : Dreistdibab Breizh, Grand Cru de Bretagne"
+ ],
+ "coreal": [
+  {
+   "annee": 2010,
+   "titre": "Chasse en Pays Coursayre",
+   "texte": "Documentaire 52 min, avec Pierre Vidal · Seasons"
+  },
+  {
+   "annee": 2009,
+   "titre": "Zocato, carnet de chasse",
+   "texte": "Documentaire 52 min, avec Frédéric Caule · France 3 Aquitaine, Seasons"
+  },
+  {
+   "annee": 2008,
+   "titre": "L’Âme du Mont-Saint-Michel",
+   "texte": "Documentaire 52 min, avec Jean-Baptiste Béïs · KTO"
+  },
+  {
+   "annee": 2003,
+   "titre": "Longines, Evidenza",
+   "texte": "Clip publicitaire 1 min 30 · Foire de Bâle"
+  }
+ ],
+ "clients": [
+  "CNRS",
+  "Chantelle",
+  "Caisse d’Épargne",
+  "Manitowoc",
+  "Club Med",
+  "L’Oréal",
+  "Gaz de France",
+  "Abbott",
+  "Réseau Ferré de France",
+  "Actéon",
+  "Colas",
+  "Joué Club",
+  "Conseil régional d’Aquitaine",
+  "Gaz de Bordeaux",
+  "Valrhona",
+  "Swatch Group",
+  "Calberson",
+  "Groupe Partouche"
+ ],
+ "formation": [
+  {
+   "annee": "1989-1991",
+   "texte": "École nationale supérieure Louis-Lumière, BTS cinématographie, option image"
+  },
+  {
+   "annee": "1992",
+   "texte": "Service national à l’ECPA (Établissement cinématographique et photographique des armées), opérateur de prise de vues"
+  },
+  {
+   "annee": "Stages",
+   "texte": "Prise de vues HD (CIFAP), écriture de série en breton (STUMDI), Steadicam (Films en Bretagne, Arwestud)"
+  }
+ ],
+ "langues": [
+  {
+   "langue": "Breton",
+   "niveau": "courant"
+  },
+  {
+   "langue": "Anglais",
+   "niveau": "bon niveau"
+  },
+  {
+   "langue": "Allemand",
+   "niveau": "notions"
+  }
+ ],
+ "transmettre": [
+  {
+   "annee": "2003-2017",
+   "texte": "Chargé de TD et juré à l’ESRA Bretagne (École supérieure de réalisation audiovisuelle)"
+  },
+  {
+   "annee": "2005-2013",
+   "texte": "Collaborateur de Ya !, hebdomadaire d’information en breton"
+  },
+  {
+   "annee": "1996-1997",
+   "texte": "Reportage photographique « Où es-tu Jérusalem ? Sur la route de la première croisade », exposé à Paris, Clermont-Ferrand et Coulommiers"
+  }
+ ],
+ "formats": [
+  {
+   "format": "35 mm",
+   "annee": "1994",
+   "film": "1860, sur l’extrême horizon",
+   "ratio": "1.37"
+  },
+  {
+   "format": "Béta SP",
+   "annee": "1993-1996",
+   "film": "Blanche Neige et Dame Trude, Les Égyptiens",
+   "ratio": "1.33"
+  },
+  {
+   "format": "Super 16",
+   "annee": "1999-2006",
+   "film": "Le Mont perdu, Noli me tangere, Heureux qui comme Edouard",
+   "ratio": "1.66"
+  },
+  {
+   "format": "BétaNum",
+   "annee": "2004",
+   "film": "Au baissant de l’eau",
+   "ratio": "1.33"
+  },
+  {
+   "format": "HDV",
+   "annee": "2006",
+   "film": "Traverser",
+   "ratio": "1.78"
+  },
+  {
+   "format": "Micro 4/3 HD",
+   "annee": "2011-2012",
+   "film": "Distro Gwenn, Lann Vraz (Panasonic AF101)",
+   "ratio": "1.78"
+  },
+  {
+   "format": "Scope numérique",
+   "annee": "2016",
+   "film": "Ar mor atav (image Fabrice Richard)",
+   "ratio": "2.39"
+  }
+ ]
+}

@@ -1,0 +1,3291 @@
+{
+  "ouverture": {
+    "nom": "ouverture",
+    "source": "recu/lann-vraz-2.jpg",
+    "role": "section-fond",
+    "alt": "Deux femmes en costume d'époque à contre-jour devant une fenêtre, dans une pièce sombre",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "a4c5ee93093b195b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "42% 36%",
+    "sujet": {
+      "x": 39.3,
+      "y": 6.3,
+      "l": 9.2,
+      "h": 21.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.92,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.9,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "bas",
+    "recadrage": {
+      "left": 0,
+      "top": 270,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "ouverture-640.webp",
+      "ouverture-1280.webp",
+      "ouverture-1920.webp",
+      "ouverture-2560.webp",
+      "ouverture-mobile-640.webp",
+      "ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "ouverture-640.webp": 6084,
+      "ouverture-1280.webp": 15712,
+      "ouverture-1920.webp": 28774,
+      "ouverture-2560.webp": 43622,
+      "ouverture-mobile-640.webp": 18720,
+      "ouverture-mobile-1080.webp": 37362
+    },
+    "media": "c.media({ nom: 'ouverture', alt: \"Deux femmes en costume d'époque à contre-jour devant une fenêtre, dans une pièce sombre\", cadrage: '42% 36%', cadrageMobile: '50% 45%', sizes: '100vw' })"
+  },
+  "veillee": {
+    "nom": "veillee",
+    "source": "recu/lann-vraz-3.jpg",
+    "role": "section-fond",
+    "alt": "Une veillée dans un salon à lustre, éclairée à la bougie, des hommes debout au premier plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6f1008124b4fbe97",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 188,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "veillee-640.webp",
+      "veillee-1280.webp",
+      "veillee-1920.webp",
+      "veillee-2560.webp",
+      "veillee-mobile-640.webp",
+      "veillee-mobile-1080.webp"
+    ],
+    "poids": {
+      "veillee-640.webp": 21756,
+      "veillee-1280.webp": 63336,
+      "veillee-1920.webp": 110252,
+      "veillee-2560.webp": 147028,
+      "veillee-mobile-640.webp": 51620,
+      "veillee-mobile-1080.webp": 106468
+    },
+    "media": "c.media({ nom: 'veillee', alt: \"Une veillée dans un salon à lustre, éclairée à la bougie, des hommes debout au premier plan\", cadrage: '55% 50%', cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "pins": {
+    "nom": "pins",
+    "source": "recu/lann-vraz.jpg",
+    "role": "section-fond",
+    "alt": "Une rangée de pins et son reflet parfait dans un étang, à l'aube",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "fe996f53608d55ff",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 27.9,
+      "y": 29.3,
+      "l": 44.1,
+      "h": 38.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1126
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "pins-640.webp",
+      "pins-1280.webp",
+      "pins-1920.webp",
+      "pins-2560.webp",
+      "pins-mobile-640.webp"
+    ],
+    "poids": {
+      "pins-640.webp": 38804,
+      "pins-1280.webp": 130020,
+      "pins-1920.webp": 240774,
+      "pins-2560.webp": 261618,
+      "pins-mobile-640.webp": 76772
+    },
+    "media": "c.media({ nom: 'pins', alt: \"Une rangée de pins et son reflet parfait dans un étang, à l'aube\", cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "metier-lande": {
+    "nom": "metier-lande",
+    "source": "recu/emmanuel-roy-3.jpg",
+    "role": "section-fond",
+    "alt": "Un opérateur et sa caméra sur trépied, seul sur une grande étendue de sable au crépuscule",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "81e4a7fce28a66f8",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 46%"
+    },
+    "cadrage": "47% 50%",
+    "sujet": {
+      "x": 43.8,
+      "y": 28.5,
+      "l": 10.5,
+      "h": 40.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.86,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.62,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 128,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "metier-lande-640.webp",
+      "metier-lande-1280.webp",
+      "metier-lande-1920.webp",
+      "metier-lande-2560.webp",
+      "metier-lande-mobile-640.webp",
+      "metier-lande-mobile-1080.webp"
+    ],
+    "poids": {
+      "metier-lande-640.webp": 23566,
+      "metier-lande-1280.webp": 76328,
+      "metier-lande-1920.webp": 139066,
+      "metier-lande-2560.webp": 191962,
+      "metier-lande-mobile-640.webp": 61066,
+      "metier-lande-mobile-1080.webp": 113876
+    },
+    "media": "c.media({ nom: 'metier-lande', alt: \"Un opérateur et sa caméra sur trépied, seul sur une grande étendue de sable au crépuscule\", cadrage: '47% 50%', cadrageMobile: '50% 46%', sizes: '100vw' })"
+  },
+  "cd-abbaye": {
+    "nom": "cd-abbaye",
+    "source": "recu/claude-debussy.jpg",
+    "role": "section-fond",
+    "alt": "Une silhouette en blanc dans les ruines d'une abbaye baignées de lumière violette",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "b6620bdea7e64456",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 60%"
+    },
+    "cadrage": "61% 60%",
+    "sujet": {
+      "x": 54.4,
+      "y": 48.5,
+      "l": 14.7,
+      "h": 22.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1126
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "cd-abbaye-640.webp",
+      "cd-abbaye-1280.webp",
+      "cd-abbaye-1920.webp",
+      "cd-abbaye-2560.webp",
+      "cd-abbaye-mobile-640.webp",
+      "cd-abbaye-mobile-1080.webp"
+    ],
+    "poids": {
+      "cd-abbaye-640.webp": 30744,
+      "cd-abbaye-1280.webp": 99822,
+      "cd-abbaye-1920.webp": 188648,
+      "cd-abbaye-2560.webp": 251980,
+      "cd-abbaye-mobile-640.webp": 47788,
+      "cd-abbaye-mobile-1080.webp": 96136
+    },
+    "media": "c.media({ nom: 'cd-abbaye', alt: \"Une silhouette en blanc dans les ruines d'une abbaye baignées de lumière violette\", cadrage: '61% 60%', cadrageMobile: '50% 60%', sizes: '100vw' })"
+  },
+  "cd-verger": {
+    "nom": "cd-verger",
+    "source": "recu/claude-debussy-14.jpg",
+    "role": "galerie",
+    "alt": "Tournage dans un verger : réflecteurs, fumée et une comédienne en armure",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cea341613949bcf6",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 7.7,
+      "y": 36.4,
+      "l": 14.7,
+      "h": 15.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 465,
+      "top": 0,
+      "width": 870,
+      "height": 1088,
+      "source": [
+        2000,
+        1088
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,18 fois (source de 870 px après recadrage)",
+      "recadrage fort : 44 % de l'image gardée"
+    ],
+    "fichiers": [
+      "cd-verger-640.webp",
+      "cd-verger-1024.webp"
+    ],
+    "poids": {
+      "cd-verger-640.webp": 91000,
+      "cd-verger-1024.webp": 160100
+    },
+    "media": "c.media({ nom: 'cd-verger', alt: \"Tournage dans un verger : réflecteurs, fumée et une comédienne en armure\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "cd-loge": {
+    "nom": "cd-loge",
+    "source": "recu/hector-berlioz-5.jpg",
+    "role": "galerie",
+    "alt": "Une femme en robe rouge dans une loge éclairée, entourée de projecteurs et d'une caméra",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "50576297f315978b",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 31.3,
+      "y": 29.9,
+      "l": 17.7,
+      "h": 32.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 300,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "cd-loge-1024.webp",
+      "cd-loge-1168.webp",
+      "cd-loge-1600.webp"
+    ],
+    "poids": {
+      "cd-loge-1024.webp": 147522,
+      "cd-loge-1168.webp": 193438,
+      "cd-loge-1600.webp": 286662
+    },
+    "media": "c.media({ nom: 'cd-loge', alt: \"Une femme en robe rouge dans une loge éclairée, entourée de projecteurs et d'une caméra\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "afghanistan-epave": {
+    "nom": "afghanistan-epave",
+    "source": "recu/vous-juger-2.jpg",
+    "role": "section-fond",
+    "alt": "Tournage au pied d'une épave d'hélicoptère dans une vallée d'Afghanistan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "13715dd739a4b783",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "62% 50%",
+    "sujet": {
+      "x": 2.6,
+      "y": 14.3,
+      "l": 72.1,
+      "h": 78
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 307,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "afghanistan-epave-640.webp",
+      "afghanistan-epave-1280.webp",
+      "afghanistan-epave-1920.webp",
+      "afghanistan-epave-2560.webp",
+      "afghanistan-epave-mobile-640.webp",
+      "afghanistan-epave-mobile-1080.webp"
+    ],
+    "poids": {
+      "afghanistan-epave-640.webp": 69432,
+      "afghanistan-epave-1280.webp": 275016,
+      "afghanistan-epave-1920.webp": 374412,
+      "afghanistan-epave-2560.webp": 505542,
+      "afghanistan-epave-mobile-640.webp": 145742,
+      "afghanistan-epave-mobile-1080.webp": 287294
+    },
+    "media": "c.media({ nom: 'afghanistan-epave', alt: \"Tournage au pied d'une épave d'hélicoptère dans une vallée d'Afghanistan\", cadrage: '62% 50%', cadrageMobile: '50% 58%', sizes: '100vw' })"
+  },
+  "afghanistan-toit": {
+    "nom": "afghanistan-toit",
+    "source": "recu/vous-juger.jpg",
+    "role": "galerie",
+    "alt": "Interview d'un médecin sur un toit de Kaboul, caméra sur trépied",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "690ef92e9ef87a1d",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 18.2,
+      "l": 100,
+      "h": 80.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 300,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "afghanistan-toit-1024.webp",
+      "afghanistan-toit-1168.webp",
+      "afghanistan-toit-1600.webp"
+    ],
+    "poids": {
+      "afghanistan-toit-1024.webp": 135202,
+      "afghanistan-toit-1168.webp": 163824,
+      "afghanistan-toit-1600.webp": 232456
+    },
+    "media": "c.media({ nom: 'afghanistan-toit', alt: \"Interview d'un médecin sur un toit de Kaboul, caméra sur trépied\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "afghanistan-kaboul": {
+    "nom": "afghanistan-kaboul",
+    "source": "recu/vous-juger-3.jpg",
+    "role": "galerie",
+    "alt": "L'équipe filme sur une terrasse face aux collines de Kaboul",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e94b19afbefb6fa7",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 5.3,
+      "y": 27.8,
+      "l": 52.2,
+      "h": 66.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 400,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "afghanistan-kaboul-1024.webp",
+      "afghanistan-kaboul-1168.webp",
+      "afghanistan-kaboul-1600.webp"
+    ],
+    "poids": {
+      "afghanistan-kaboul-1024.webp": 232902,
+      "afghanistan-kaboul-1168.webp": 285628,
+      "afghanistan-kaboul-1600.webp": 296476
+    },
+    "media": "c.media({ nom: 'afghanistan-kaboul', alt: \"L'équipe filme sur une terrasse face aux collines de Kaboul\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "avdj1": {
+    "nom": "avdj1",
+    "source": "recu/avdj1.jpg",
+    "role": "section-fond",
+    "alt": "La cour d'assises dans la Grand-Chambre du Parlement de Bretagne",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9005fb2642a8ec7b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 62%"
+    },
+    "cadrage": "50% 62%",
+    "sujet": {
+      "x": 11.8,
+      "y": 25,
+      "l": 72.1,
+      "h": 51.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1920 px après recadrage)"
+    ],
+    "fichiers": [
+      "avdj1-640.webp",
+      "avdj1-1280.webp",
+      "avdj1-1920.webp",
+      "avdj1-2560.webp",
+      "avdj1-mobile-640.webp",
+      "avdj1-mobile-1080.webp"
+    ],
+    "poids": {
+      "avdj1-640.webp": 39848,
+      "avdj1-1280.webp": 100808,
+      "avdj1-1920.webp": 155656,
+      "avdj1-2560.webp": 210510,
+      "avdj1-mobile-640.webp": 45642,
+      "avdj1-mobile-1080.webp": 81746
+    },
+    "media": "c.media({ nom: 'avdj1', alt: \"La cour d'assises dans la Grand-Chambre du Parlement de Bretagne\", cadrage: '50% 62%', cadrageMobile: '50% 62%', sizes: '100vw' })"
+  },
+  "kgb-place-rouge": {
+    "nom": "kgb-place-rouge",
+    "source": "recu/emmanuel-roy-17.jpg",
+    "role": "galerie",
+    "alt": "La caméra sur trépied place Rouge, à Moscou",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "65240bd26264c375",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "52% 48%",
+    "sujet": {
+      "x": 32.1,
+      "y": 45.3,
+      "l": 40.1,
+      "h": 38.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "kgb-place-rouge-1024.webp",
+      "kgb-place-rouge-1168.webp",
+      "kgb-place-rouge-1600.webp"
+    ],
+    "poids": {
+      "kgb-place-rouge-1024.webp": 116560,
+      "kgb-place-rouge-1168.webp": 140376,
+      "kgb-place-rouge-1600.webp": 205676
+    },
+    "media": "c.media({ nom: 'kgb-place-rouge', alt: \"La caméra sur trépied place Rouge, à Moscou\", cadrage: '52% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "kgb-neige": {
+    "nom": "kgb-neige",
+    "source": "recu/emmanuel-roy-18.jpg",
+    "role": "galerie",
+    "alt": "Tournage dans la neige, en Russie",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d3159b394a7ac13a",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 7.8,
+      "y": 33,
+      "l": 85.7,
+      "h": 62.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 63,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "kgb-neige-1024.webp",
+      "kgb-neige-1168.webp",
+      "kgb-neige-1600.webp"
+    ],
+    "poids": {
+      "kgb-neige-1024.webp": 144066,
+      "kgb-neige-1168.webp": 175098,
+      "kgb-neige-1600.webp": 254588
+    },
+    "media": "c.media({ nom: 'kgb-neige', alt: \"Tournage dans la neige, en Russie\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "kgb-entretien": {
+    "nom": "kgb-entretien",
+    "source": "recu/emmanuel-roy-19.jpg",
+    "role": "galerie",
+    "alt": "Un entretien filmé dans un intérieur, l'image sur le moniteur au premier plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "1ea50958b9f0f61e",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "45% 47%",
+    "sujet": {
+      "x": 14.9,
+      "y": 9,
+      "l": 52.6,
+      "h": 91
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 113,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "kgb-entretien-1024.webp",
+      "kgb-entretien-1168.webp",
+      "kgb-entretien-1600.webp"
+    ],
+    "poids": {
+      "kgb-entretien-1024.webp": 62950,
+      "kgb-entretien-1168.webp": 85078,
+      "kgb-entretien-1600.webp": 154572
+    },
+    "media": "c.media({ nom: 'kgb-entretien', alt: \"Un entretien filmé dans un intérieur, l'image sur le moniteur au premier plan\", cadrage: '45% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "plantes-lotus": {
+    "nom": "plantes-lotus",
+    "source": "recu/emmanuel-roy-20.jpg",
+    "role": "galerie",
+    "alt": "Une caméra au bout d'une grue au-dessus d'un bassin de lotus",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "d786c37fcde3347b",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "60% 32%",
+    "sujet": {
+      "x": 47.4,
+      "y": 1.2,
+      "l": 40.5,
+      "h": 41.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "plantes-lotus-1024.webp",
+      "plantes-lotus-1168.webp",
+      "plantes-lotus-1600.webp"
+    ],
+    "poids": {
+      "plantes-lotus-1024.webp": 113528,
+      "plantes-lotus-1168.webp": 137380,
+      "plantes-lotus-1600.webp": 207718
+    },
+    "media": "c.media({ nom: 'plantes-lotus', alt: \"Une caméra au bout d'une grue au-dessus d'un bassin de lotus\", cadrage: '60% 32%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "plantes-mur": {
+    "nom": "plantes-mur",
+    "source": "recu/emmanuel-roy-21.jpg",
+    "role": "galerie",
+    "alt": "La caméra sur trépied devant un mur de pierres sèches",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "8e2d18dcd1f58bad",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "45% 43%",
+    "sujet": {
+      "x": 19.1,
+      "y": 12.6,
+      "l": 52.9,
+      "h": 34.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "plantes-mur-1024.webp",
+      "plantes-mur-1168.webp",
+      "plantes-mur-1600.webp"
+    ],
+    "poids": {
+      "plantes-mur-1024.webp": 190202,
+      "plantes-mur-1168.webp": 234752,
+      "plantes-mur-1600.webp": 271422
+    },
+    "media": "c.media({ nom: 'plantes-mur', alt: \"La caméra sur trépied devant un mur de pierres sèches\", cadrage: '45% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "plantes-japon": {
+    "nom": "plantes-japon",
+    "source": "recu/emmanuel-roy-22.jpg",
+    "role": "galerie",
+    "alt": "La caméra parmi les feuilles de lotus, au Japon",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ed79a2d9fb79ce8e",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 43%",
+    "sujet": {
+      "x": 38.2,
+      "y": 11,
+      "l": 36.8,
+      "h": 56.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "plantes-japon-1024.webp",
+      "plantes-japon-1168.webp",
+      "plantes-japon-1600.webp"
+    ],
+    "poids": {
+      "plantes-japon-1024.webp": 217954,
+      "plantes-japon-1168.webp": 263204,
+      "plantes-japon-1600.webp": 286102
+    },
+    "media": "c.media({ nom: 'plantes-japon', alt: \"La caméra parmi les feuilles de lotus, au Japon\", cadrage: '50% 43%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "plantes-pilier": {
+    "nom": "plantes-pilier",
+    "source": "recu/emmanuel-roy-23.jpg",
+    "role": "galerie",
+    "alt": "Une caméra sur grue devant un pilier de pierre sculpté",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "163964811afd44b8",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "55% 41%",
+    "sujet": {
+      "x": 0,
+      "y": 10.4,
+      "l": 82.8,
+      "h": 89.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 125,
+      "width": 1500,
+      "height": 1875,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1500 px après recadrage)"
+    ],
+    "fichiers": [
+      "plantes-pilier-1024.webp",
+      "plantes-pilier-1168.webp",
+      "plantes-pilier-1600.webp"
+    ],
+    "poids": {
+      "plantes-pilier-1024.webp": 115704,
+      "plantes-pilier-1168.webp": 139622,
+      "plantes-pilier-1600.webp": 208316
+    },
+    "media": "c.media({ nom: 'plantes-pilier', alt: \"Une caméra sur grue devant un pilier de pierre sculpté\", cadrage: '55% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "lann-vraz-megaphone": {
+    "nom": "lann-vraz-megaphone",
+    "source": "recu/emmanuel-roy-9.jpg",
+    "role": "galerie",
+    "alt": "Une comédienne au porte-voix, foulard bleu, sur un port",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "aacbb37269866a5e",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 28.8,
+      "y": 15.8,
+      "l": 51,
+      "h": 53.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1666,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,2 fois (source de 1333 px après recadrage)"
+    ],
+    "fichiers": [
+      "lann-vraz-megaphone-1024.webp",
+      "lann-vraz-megaphone-1168.webp",
+      "lann-vraz-megaphone-1600.webp"
+    ],
+    "poids": {
+      "lann-vraz-megaphone-1024.webp": 65150,
+      "lann-vraz-megaphone-1168.webp": 77766,
+      "lann-vraz-megaphone-1600.webp": 111844
+    },
+    "media": "c.media({ nom: 'lann-vraz-megaphone', alt: \"Une comédienne au porte-voix, foulard bleu, sur un port\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "lann-vraz-affiche": {
+    "nom": "lann-vraz-affiche",
+    "source": "recu/emmanuel-roy-12.jpg",
+    "role": "vignette",
+    "alt": "Affiche de Lann Vraz",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ebaf5a2488762a06",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 14.7,
+      "y": 33.8,
+      "l": 55.9,
+      "h": 36.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.79,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.28,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 540,
+      "height": 720,
+      "source": [
+        540,
+        720
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "540 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,48 fois (source de 540 px après recadrage)"
+    ],
+    "fichiers": [
+      "lann-vraz-affiche-640.webp",
+      "lann-vraz-affiche-800.webp"
+    ],
+    "poids": {
+      "lann-vraz-affiche-640.webp": 65556,
+      "lann-vraz-affiche-800.webp": 85270
+    },
+    "media": "c.media({ nom: 'lann-vraz-affiche', alt: \"Affiche de Lann Vraz\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "lann-vraz-tournage": {
+    "nom": "lann-vraz-tournage",
+    "source": "recu/emmanuel-roy-10.jpg",
+    "role": "vignette",
+    "alt": "Tournage parmi les tables à huîtres, en cirés jaunes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1f6fa8a3d0bbf26c",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 35.7,
+      "y": 0,
+      "l": 56.3,
+      "h": 80.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.11,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 113,
+      "top": 0,
+      "width": 925,
+      "height": 694,
+      "source": [
+        1047,
+        694
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1047 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "lann-vraz-tournage-640.webp",
+      "lann-vraz-tournage-800.webp"
+    ],
+    "poids": {
+      "lann-vraz-tournage-640.webp": 31978,
+      "lann-vraz-tournage-800.webp": 44062
+    },
+    "media": "c.media({ nom: 'lann-vraz-tournage', alt: \"Tournage parmi les tables à huîtres, en cirés jaunes\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "lann-vraz-equipe": {
+    "nom": "lann-vraz-equipe",
+    "source": "recu/emmanuel-roy-11.jpg",
+    "role": "vignette",
+    "alt": "L'équipe et la caméra sur trépied au bord de la mer",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "89fc71dcc8523755",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 12,
+      "y": 13.3,
+      "l": 63.9,
+      "h": 76.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 717,
+      "height": 717,
+      "source": [
+        717,
+        718
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "717 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,12 fois (source de 717 px après recadrage)"
+    ],
+    "fichiers": [
+      "lann-vraz-equipe-640.webp",
+      "lann-vraz-equipe-800.webp"
+    ],
+    "poids": {
+      "lann-vraz-equipe-640.webp": 88902,
+      "lann-vraz-equipe-800.webp": 118206
+    },
+    "media": "c.media({ nom: 'lann-vraz-equipe', alt: \"L'équipe et la caméra sur trépied au bord de la mer\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1 / 1' })"
+  },
+  "mzg-abysses": {
+    "nom": "mzg-abysses",
+    "source": "recu/strange-world.jpg",
+    "role": "section-fond",
+    "alt": "Une méduse lumineuse dans le noir des grands fonds",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2a98cfb6f99235a0",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "78% 45%"
+    },
+    "cadrage": "57% 45%",
+    "sujet": {
+      "x": 22.1,
+      "y": 23.1,
+      "l": 27.2,
+      "h": 44.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.88,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.81,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.8,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.59,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1920 px après recadrage)"
+    ],
+    "fichiers": [
+      "mzg-abysses-640.webp",
+      "mzg-abysses-1280.webp",
+      "mzg-abysses-1920.webp",
+      "mzg-abysses-2560.webp",
+      "mzg-abysses-mobile-640.webp",
+      "mzg-abysses-mobile-1080.webp"
+    ],
+    "poids": {
+      "mzg-abysses-640.webp": 11218,
+      "mzg-abysses-1280.webp": 29014,
+      "mzg-abysses-1920.webp": 59058,
+      "mzg-abysses-2560.webp": 82408,
+      "mzg-abysses-mobile-640.webp": 26460,
+      "mzg-abysses-mobile-1080.webp": 57898
+    },
+    "media": "c.media({ nom: 'mzg-abysses', alt: \"Une méduse lumineuse dans le noir des grands fonds\", cadrage: '57% 45%', cadrageMobile: '78% 45%', sizes: '100vw' })"
+  },
+  "mzg-hydrophones": {
+    "nom": "mzg-hydrophones",
+    "source": "recu/tubes-hydrophones.jpg",
+    "role": "galerie",
+    "alt": "Un anneau bleu lumineux : les tubes des hydrophones vus de l'intérieur",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7b8b818a8adc9cbe",
+    "ratio": "4:5",
+    "largeurs": [
+      800,
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 1.6,
+      "y": 14,
+      "l": 98,
+      "h": 75.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.75,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.68,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 550,
+      "top": 0,
+      "width": 900,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,3 fois (source de 900 px après recadrage)"
+    ],
+    "fichiers": [
+      "mzg-hydrophones-800.webp",
+      "mzg-hydrophones-1168.webp"
+    ],
+    "poids": {
+      "mzg-hydrophones-800.webp": 34276,
+      "mzg-hydrophones-1168.webp": 54706
+    },
+    "media": "c.media({ nom: 'mzg-hydrophones', alt: \"Un anneau bleu lumineux : les tubes des hydrophones vus de l'intérieur\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "mzg-krismen": {
+    "nom": "mzg-krismen",
+    "source": "recu/krismen.jpg",
+    "role": "vignette",
+    "alt": "Un comédien au casque, visage dans la pénombre",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "73e2370495247fb7",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.66,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 240,
+      "top": 0,
+      "width": 1440,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "mzg-krismen-640.webp",
+      "mzg-krismen-800.webp"
+    ],
+    "poids": {
+      "mzg-krismen-640.webp": 9852,
+      "mzg-krismen-800.webp": 13596
+    },
+    "media": "c.media({ nom: 'mzg-krismen', alt: \"Un comédien au casque, visage dans la pénombre\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "mzg-entretien": {
+    "nom": "mzg-entretien",
+    "source": "recu/https-video-wixstatic-com.jpg",
+    "role": "vignette",
+    "alt": "Jennifer Qatuwas Brown, souriante, devant la forêt",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b18bacf6b229b8fc",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 18.7,
+      "y": 4.8,
+      "l": 60.9,
+      "h": 86.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 72,
+      "top": 0,
+      "width": 1137,
+      "height": 853,
+      "source": [
+        1280,
+        853
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mzg-entretien-640.webp",
+      "mzg-entretien-800.webp"
+    ],
+    "poids": {
+      "mzg-entretien-640.webp": 28298,
+      "mzg-entretien-800.webp": 38862
+    },
+    "media": "c.media({ nom: 'mzg-entretien', alt: \"Jennifer Qatuwas Brown, souriante, devant la forêt\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "mzg-affiche": {
+    "nom": "mzg-affiche",
+    "source": "recu/ar-mor-atav.jpg",
+    "role": "vignette",
+    "alt": "Affiche de Me 'zo ganet e kreiz ar mor",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "7f7a8e3a36ba0d8b",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 8.8,
+      "y": 5.3,
+      "l": 80.7,
+      "h": 79.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mzg-affiche-640.webp",
+      "mzg-affiche-800.webp"
+    ],
+    "poids": {
+      "mzg-affiche-640.webp": 38750,
+      "mzg-affiche-800.webp": 51144
+    },
+    "media": "c.media({ nom: 'mzg-affiche', alt: \"Affiche de Me 'zo ganet e kreiz ar mor\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "ama-affiche": {
+    "nom": "ama-affiche",
+    "source": "recu/avel-o-blev.jpg",
+    "role": "vignette",
+    "alt": "Affiche d'Ar mor atav",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "09729b8006d6f9f6",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 9.4,
+      "y": 0,
+      "l": 79.7,
+      "h": 56.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 1,
+      "top": 0,
+      "width": 1333,
+      "height": 2000,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ama-affiche-640.webp",
+      "ama-affiche-800.webp"
+    ],
+    "poids": {
+      "ama-affiche-640.webp": 141074,
+      "ama-affiche-800.webp": 213964
+    },
+    "media": "c.media({ nom: 'ama-affiche', alt: \"Affiche d'Ar mor atav\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "avel-affiche": {
+    "nom": "avel-affiche",
+    "source": "recu/emmanuel-roy-8.jpg",
+    "role": "vignette",
+    "alt": "Affiche d'Avel en o blev",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3ba653b95255c998",
+    "ratio": "2:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 43.6,
+      "y": 37.5,
+      "l": 29.3,
+      "h": 25.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 38,
+      "top": 0,
+      "width": 1165,
+      "height": 1748,
+      "source": [
+        1240,
+        1748
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1240 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "avel-affiche-640.webp",
+      "avel-affiche-800.webp"
+    ],
+    "poids": {
+      "avel-affiche-640.webp": 30136,
+      "avel-affiche-800.webp": 38934
+    },
+    "media": "c.media({ nom: 'avel-affiche', alt: \"Affiche d'Avel en o blev\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "ama-tony": {
+    "nom": "ama-tony",
+    "source": "recu/tony.jpg",
+    "role": "vignette",
+    "alt": "Ar mor atav : un comédien en chemise dans un bureau",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "cb3ffa20cd5bc393",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 21.8,
+      "y": 27.5,
+      "l": 50.8,
+      "h": 50.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.75,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 534,
+      "height": 712,
+      "source": [
+        534,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "534 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,5 fois (source de 534 px après recadrage)"
+    ],
+    "fichiers": [
+      "ama-tony-640.webp",
+      "ama-tony-800.webp"
+    ],
+    "poids": {
+      "ama-tony-640.webp": 29148,
+      "ama-tony-800.webp": 38996
+    },
+    "media": "c.media({ nom: 'ama-tony', alt: \"Ar mor atav : un comédien en chemise dans un bureau\", cadrage: '50% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "ama-tifenn": {
+    "nom": "ama-tifenn",
+    "source": "recu/tifenn-hermann.jpg",
+    "role": "vignette",
+    "alt": "Ar mor atav : Tifenn et Hermann, en blouses blanches",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "94f96011f07773b5",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 19,
+      "y": 26,
+      "l": 51.5,
+      "h": 73.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 44,
+      "top": 0,
+      "width": 712,
+      "height": 534,
+      "source": [
+        800,
+        534
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,12 fois (source de 712 px après recadrage)"
+    ],
+    "fichiers": [
+      "ama-tifenn-640.webp",
+      "ama-tifenn-800.webp"
+    ],
+    "poids": {
+      "ama-tifenn-640.webp": 22398,
+      "ama-tifenn-800.webp": 28560
+    },
+    "media": "c.media({ nom: 'ama-tifenn', alt: \"Ar mor atav : Tifenn et Hermann, en blouses blanches\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ama-camion": {
+    "nom": "ama-camion",
+    "source": "recu/camion.jpg",
+    "role": "vignette",
+    "alt": "Ar mor atav : un camion et une fumée noire, l'équipe à distance",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d69416609a0685d6",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 66.6,
+      "y": 49.7,
+      "l": 13,
+      "h": 50.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 88,
+      "top": 0,
+      "width": 712,
+      "height": 534,
+      "source": [
+        800,
+        534
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,12 fois (source de 712 px après recadrage)"
+    ],
+    "fichiers": [
+      "ama-camion-640.webp",
+      "ama-camion-800.webp"
+    ],
+    "poids": {
+      "ama-camion-640.webp": 50534,
+      "ama-camion-800.webp": 66620
+    },
+    "media": "c.media({ nom: 'ama-camion', alt: \"Ar mor atav : un camion et une fumée noire, l'équipe à distance\", cadrage: '55% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "avel-portraits": {
+    "nom": "avel-portraits",
+    "source": "recu/avel-o-blev-2.jpg",
+    "role": "vignette",
+    "alt": "Avel en o blev : quatre portraits des chanteuses",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b99b034412ef3535",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 17.2,
+      "y": 55.3,
+      "l": 64.3,
+      "h": 44.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 1222,
+      "height": 687,
+      "source": [
+        1222,
+        688
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1222 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "avel-portraits-640.webp",
+      "avel-portraits-800.webp"
+    ],
+    "poids": {
+      "avel-portraits-640.webp": 35260,
+      "avel-portraits-800.webp": 48866
+    },
+    "media": "c.media({ nom: 'avel-portraits', alt: \"Avel en o blev : quatre portraits des chanteuses\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "babel5": {
+    "nom": "babel5",
+    "source": "recu/babel5.jpg",
+    "role": "vignette",
+    "alt": "Les Rumeurs de Babel : une habitante dans sa cuisine",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "7fe54be120927ef7",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 12.8,
+      "y": 5.7,
+      "l": 32.4,
+      "h": 93.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 336,
+      "top": 0,
+      "width": 1440,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "babel5-640.webp",
+      "babel5-800.webp"
+    ],
+    "poids": {
+      "babel5-640.webp": 24424,
+      "babel5-800.webp": 33324
+    },
+    "media": "c.media({ nom: 'babel5', alt: \"Les Rumeurs de Babel : une habitante dans sa cuisine\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "amoureux-marianne": {
+    "nom": "amoureux-marianne",
+    "source": "recu/amoureux-marianne-2.jpg",
+    "role": "vignette",
+    "alt": "Amoureux de Marianne : une famille sur une terrasse",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "560f059bcc8b3ad8",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 16.3,
+      "y": 31.2,
+      "l": 20.7,
+      "h": 44.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 52,
+      "top": 0,
+      "width": 827,
+      "height": 620,
+      "source": [
+        930,
+        620
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "930 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "amoureux-marianne-640.webp",
+      "amoureux-marianne-800.webp"
+    ],
+    "poids": {
+      "amoureux-marianne-640.webp": 31620,
+      "amoureux-marianne-800.webp": 43144
+    },
+    "media": "c.media({ nom: 'amoureux-marianne', alt: \"Amoureux de Marianne : une famille sur une terrasse\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "aviation-biplan": {
+    "nom": "aviation-biplan",
+    "source": "recu/quand-france-sauve-boat.jpg",
+    "role": "vignette",
+    "alt": "Un biplan de la Grande Guerre en vol",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "655e237b62d0e22e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 8.7,
+      "y": 25.2,
+      "l": 87.4,
+      "h": 38.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.5,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 136,
+      "top": 0,
+      "width": 889,
+      "height": 500,
+      "source": [
+        1160,
+        500
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1160 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "aviation-biplan-640.webp",
+      "aviation-biplan-800.webp"
+    ],
+    "poids": {
+      "aviation-biplan-640.webp": 15970,
+      "aviation-biplan-800.webp": 21280
+    },
+    "media": "c.media({ nom: 'aviation-biplan', alt: \"Un biplan de la Grande Guerre en vol\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "origami-grue": {
+    "nom": "origami-grue",
+    "source": "recu/peau-premier-cameraman-guerre.jpg",
+    "role": "vignette",
+    "alt": "Deux mains et une grue en papier plié",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c308b80b0a1f897b",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 16.7,
+      "l": 78.9,
+      "h": 80.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 410,
+      "top": 0,
+      "width": 1500,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "origami-grue-640.webp",
+      "origami-grue-800.webp"
+    ],
+    "poids": {
+      "origami-grue-640.webp": 15466,
+      "origami-grue-800.webp": 21584
+    },
+    "media": "c.media({ nom: 'origami-grue', alt: \"Deux mains et une grue en papier plié\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "valrhona-tablette": {
+    "nom": "valrhona-tablette",
+    "source": "recu/valrhona-singular-story-7.jpg",
+    "role": "vignette",
+    "alt": "Une tablette de chocolat marquée Valrhona",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "771b45fa952c9ec1",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 1.7,
+      "y": 4,
+      "l": 98.3,
+      "h": 68
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 85,
+      "top": 0,
+      "width": 600,
+      "height": 450,
+      "source": [
+        770,
+        450
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "770 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 600 px après recadrage)"
+    ],
+    "fichiers": [
+      "valrhona-tablette-640.webp",
+      "valrhona-tablette-800.webp"
+    ],
+    "poids": {
+      "valrhona-tablette-640.webp": 39206,
+      "valrhona-tablette-800.webp": 53466
+    },
+    "media": "c.media({ nom: 'valrhona-tablette', alt: \"Une tablette de chocolat marquée Valrhona\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "colas-camion": {
+    "nom": "colas-camion",
+    "source": "recu/valrhona-singular-story.jpg",
+    "role": "vignette",
+    "alt": "Un opérateur caméra à l'épaule devant un camion de chantier",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "4224972e0ffb932a",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "45% 40%",
+    "sujet": {
+      "x": 21,
+      "y": 2,
+      "l": 26.3,
+      "h": 98
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1000,
+      "height": 750,
+      "source": [
+        1000,
+        750
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1000 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "colas-camion-640.webp",
+      "colas-camion-800.webp"
+    ],
+    "poids": {
+      "colas-camion-640.webp": 34732,
+      "colas-camion-800.webp": 47670
+    },
+    "media": "c.media({ nom: 'colas-camion', alt: \"Un opérateur caméra à l'épaule devant un camion de chantier\", cadrage: '45% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "serre": {
+    "nom": "serre",
+    "source": "recu/printemps-sous-surveillance-3.jpg",
+    "role": "galerie",
+    "alt": "Une caméra sur rail devant des nénuphars géants, dans une serre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e4a60e1be5a45fcd",
+    "ratio": "4:5",
+    "largeurs": [
+      1024,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 8.8,
+      "y": 36.8,
+      "l": 68.7,
+      "h": 30.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 600,
+      "top": 0,
+      "width": 1200,
+      "height": 1500,
+      "source": [
+        2000,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,33 fois (source de 1200 px après recadrage)"
+    ],
+    "fichiers": [
+      "serre-1024.webp",
+      "serre-1168.webp",
+      "serre-1600.webp"
+    ],
+    "poids": {
+      "serre-1024.webp": 240432,
+      "serre-1168.webp": 290632,
+      "serre-1600.webp": 304518
+    },
+    "media": "c.media({ nom: 'serre', alt: \"Une caméra sur rail devant des nénuphars géants, dans une serre\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "camera-35": {
+    "nom": "camera-35",
+    "source": "recu/emmanuel-roy-4.jpg",
+    "role": "vignette",
+    "alt": "Un opérateur à l'œilleton d'une caméra 35 mm, en noir et blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b7546d33aec3bbb1",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "45% 45%",
+    "sujet": {
+      "x": 12.6,
+      "y": 10.8,
+      "l": 56.3,
+      "h": 89.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 712,
+      "height": 534,
+      "source": [
+        800,
+        534
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,12 fois (source de 712 px après recadrage)"
+    ],
+    "fichiers": [
+      "camera-35-640.webp",
+      "camera-35-800.webp"
+    ],
+    "poids": {
+      "camera-35-640.webp": 30418,
+      "camera-35-800.webp": 38622
+    },
+    "media": "c.media({ nom: 'camera-35', alt: \"Un opérateur à l'œilleton d'une caméra 35 mm, en noir et blanc\", cadrage: '45% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/g-faisceau": {
+    "nom": "grok/g-faisceau",
+    "source": "recu/grok/g-faisceau.png",
+    "role": "section-fond",
+    "alt": "Un faisceau de lumière chaude traverse la brume dans le noir",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "aacfb5d973183a7e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 41%"
+    },
+    "cadrage": "66% 41%",
+    "sujet": {
+      "x": 46.9,
+      "y": 16.7,
+      "l": 34.4,
+      "h": 44.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.92,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.89,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2240,
+      "height": 1260,
+      "source": [
+        2240,
+        1260
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/g-faisceau-640.webp",
+      "grok/g-faisceau-1280.webp",
+      "grok/g-faisceau-1600.webp",
+      "grok/g-faisceau-mobile-640.webp",
+      "grok/g-faisceau-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/g-faisceau-640.webp": 3166,
+      "grok/g-faisceau-1280.webp": 10438,
+      "grok/g-faisceau-1600.webp": 17508,
+      "grok/g-faisceau-mobile-640.webp": 9402,
+      "grok/g-faisceau-mobile-1080.webp": 30940
+    },
+    "media": "c.media({ nom: 'grok/g-faisceau', alt: \"Un faisceau de lumière chaude traverse la brume dans le noir\", cadrage: '66% 41%', cadrageMobile: '50% 41%', sizes: '100vw' })"
+  },
+  "grok/g-ecriture": {
+    "nom": "grok/g-ecriture",
+    "source": "recu/grok/g-ecriture.jpg",
+    "role": "carte-service",
+    "alt": "Un carnet ouvert et une lampe sur un bureau, la nuit, devant une fenêtre mouillée",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "ea9383a01c484097",
+    "ratio": "16:10",
+    "largeurs": [
+      1168
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 64%"
+    },
+    "cadrage": "41% 62%",
+    "sujet": {
+      "x": 25,
+      "y": 27.3,
+      "l": 37.5,
+      "h": 48.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.8,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 72,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/g-ecriture-1168.webp",
+      "grok/g-ecriture-mobile-640.webp",
+      "grok/g-ecriture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/g-ecriture-1168.webp": 63908,
+      "grok/g-ecriture-mobile-640.webp": 34204,
+      "grok/g-ecriture-mobile-1080.webp": 66440
+    },
+    "media": "c.media({ nom: 'grok/g-ecriture', alt: \"Un carnet ouvert et une lampe sur un bureau, la nuit, devant une fenêtre mouillée\", cadrage: '41% 62%', cadrageMobile: '50% 64%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/g-404": {
+    "nom": "grok/g-404",
+    "source": "recu/grok/g-404.jpg",
+    "role": "section-fond",
+    "alt": "Un trépied sans caméra et une lampe de chantier sur un plateau vide",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f6d507714c88c988",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 75%"
+    },
+    "cadrage": "64% 75%",
+    "sujet": {
+      "x": 53.1,
+      "y": 61.1,
+      "l": 18.8,
+      "h": 22.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.92,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.92,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/g-404-640.webp",
+      "grok/g-404-1280.webp",
+      "grok/g-404-1600.webp",
+      "grok/g-404-mobile-640.webp",
+      "grok/g-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/g-404-640.webp": 9822,
+      "grok/g-404-1280.webp": 31542,
+      "grok/g-404-1600.webp": 44806,
+      "grok/g-404-mobile-640.webp": 25952,
+      "grok/g-404-mobile-1080.webp": 49744
+    },
+    "media": "c.media({ nom: 'grok/g-404', alt: \"Un trépied sans caméra et une lampe de chantier sur un plateau vide\", cadrage: '64% 75%', cadrageMobile: '50% 75%', sizes: '100vw' })"
+  }
+}

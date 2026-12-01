@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le métier · Micher : l’approche d’Emmanuel Roy, chef-opérateur</title>
+<meta name="description" content="La lumière, le cadre, la réactivité : la façon de travailler d’Emmanuel Roy, son parcours depuis Louis-Lumière, la presse.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://warwel-maquette.vercel.app/metier">
+<style>:root{--fond:#0F1314;--texte:#EDE8DF;--voile-fond:#0F1314;--ouverture-fond:#0F1314;--menu-fond:#0F1314}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0F1314">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emmanuel Roy">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Le métier · Micher : l’approche d’Emmanuel Roy, chef-opérateur">
+<meta property="og:description" content="La lumière, le cadre, la réactivité : la façon de travailler d’Emmanuel Roy, son parcours depuis Louis-Lumière, la presse.">
+<meta property="og:url" content="https://warwel-maquette.vercel.app/metier">
+<meta property="og:image" content="https://warwel-maquette.vercel.app/assets/partage/metier-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Une caméra sur trépied au crépuscule">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Roy","jobTitle":"Chef-opérateur de prise de vues","telephone":"+33684528472","email":"roy.emmanuel@kmel.bzh","knowsLanguage":["br","fr","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"École nationale supérieure Louis-Lumière"},"workLocation":[{"@type":"Place","name":"Rennes"},{"@type":"Place","name":"Paris"}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Le métier</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Emmanuel Roy</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne" lang="br">rener ar skeudenniñ</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Emmanuel Roy, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="32" height="32"><span class="entete-nom">Emmanuel Roy<small>Chef-opérateur de prise de vues</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/realisation" data-libelle="Réalisation">Réalisation</a></li><li><a href="/metier" data-libelle="Le métier" aria-current="page">Le métier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Parler d’un tournage</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/films" class="menu-lien" data-libelle="Films">Films</a></li><li style="--i:2"><a href="/realisation" class="menu-lien" data-libelle="Réalisation">Réalisation</a></li><li style="--i:3"><a href="/metier" class="menu-lien" data-libelle="Le métier" aria-current="page">Le métier</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33684528472">Appeler 06 84 52 84 72</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete-metier" id="debut" data-gouttiere="#0F1314">
+  <figure class="media tete-metier-media" data-iris-centre style="--cadrage:47% 46%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/metier-lande-mobile-640.webp 640w, /assets/images/metier-lande-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/metier-lande-1280.webp" srcset="/assets/images/metier-lande-640.webp 640w, /assets/images/metier-lande-1280.webp 1280w, /assets/images/metier-lande-1920.webp 1920w, /assets/images/metier-lande-2560.webp 2560w" sizes="100vw" alt="Un opérateur et sa caméra sur trépied, seul sur une grande étendue de sable au crépuscule" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  <span class="tete-metier-voile" data-effet="crepuscule" aria-hidden="true"></span>
+  <div class="conteneur tete-metier-texte">
+    <p class="sur" lang="br">Micher · le métier</p>
+    <h1 class="tete-metier-titre"><span class="ligne-masque"><span class="tete-ligne">La lumière, le cadre</span></span></h1>
+    <p class="tete-p masque-ecran-tres-bas">Directeur de la photographie, du documentaire à la fiction en passant par le film d’entreprise : façonner l’image d’un projet de A à Z, tout en servant le propos d’un autre.</p>
+    <p class="tete-actions"><a href="/contact" class="bouton" data-libelle="Contact" data-action-principale>Parler d’un tournage</a><span class="tete-info" data-info-cle>Formé à l’école Louis-Lumière</span></p>
+  </div>
+</section>
+<section class="foi theme-papier" id="foi">
+  <div class="conteneur foi-grille">
+    <div>
+      <h2 data-anime="lignes">Profession de foi</h2>
+      <p class="foi-p" data-anime>Je suis un chef-opérateur polyvalent. Le documentaire est mon domaine principal, mais je n’ai jamais quitté la fiction : de l’école Louis-Lumière, j’ai gardé le goût de la lumière, et je le transpose au documentaire. Les deux genres partagent la même boîte à outils, et l’évolution du matériel a rendu la frontière plus poreuse encore.</p>
+      <p class="foi-p" data-anime>J’aime façonner l’image d’un projet de A à Z, tout en servant le propos d’un autre. J’ai besoin de donner un sens à mes images : la prise de vues impersonnelle, purement informative, ne m’intéresse pas.</p>
+      <p class="foi-p foi-p--fin" data-anime>Chaque tournage est une petite aventure, humaine, technique et esthétique, au carrefour des passions.</p>
+    </div>
+    <div class="viseur foi-viseur"><figure class="media foi-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 45%">
+  <picture>
+    <img src="/assets/images/lann-vraz-equipe-800.webp" srcset="/assets/images/lann-vraz-equipe-640.webp 640w, /assets/images/lann-vraz-equipe-800.webp 800w" sizes="(max-width: 760px) 90vw, 34vw" alt="L’équipe et la caméra sur trépied au bord de la mer" width="800" height="800" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+  </div>
+</section>
+<section class="methode" id="methode">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Trois façons de tenir l’image</h2>
+    <ol class="methode-liste">
+      <li class="methode-item">
+        <div class="viseur "><figure class="media methode-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:45% 55%">
+  <picture>
+    <img src="/assets/images/cd-loge-1600.webp" srcset="/assets/images/cd-loge-1024.webp 1024w, /assets/images/cd-loge-1168.webp 1168w, /assets/images/cd-loge-1600.webp 1600w" sizes="(max-width: 760px) 90vw, 30vw" alt="Une loge éclairée par des projecteurs, une comédienne en robe rouge" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <p class="methode-num" aria-hidden="true">1</p>
+        <h3>La lumière</h3>
+        <p>Donner un point de vue et une esthétique, même en documentaire : rééclairer radicalement le lieu d’une interview pour lui donner une atmosphère.</p>
+      </li><li class="methode-item">
+        <div class="viseur "><figure class="media methode-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:45% 40%">
+  <picture>
+    <img src="/assets/images/plantes-mur-1600.webp" srcset="/assets/images/plantes-mur-1024.webp 1024w, /assets/images/plantes-mur-1168.webp 1168w, /assets/images/plantes-mur-1600.webp 1600w" sizes="(max-width: 760px) 90vw, 30vw" alt="La caméra sur trépied devant un mur de pierres sèches" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <p class="methode-num" aria-hidden="true">2</p>
+        <h3>Le cadre</h3>
+        <p>Travailler au pied, sur trépied : anticiper, comprendre le réel, et poser des cadres, c’est-à-dire une vision du monde. La caméra à l’épaule seulement quand elle est choisie, jamais par facilité ou par mode.</p>
+      </li><li class="methode-item">
+        <div class="viseur "><figure class="media methode-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:55% 50%">
+  <picture>
+    <img src="/assets/images/lann-vraz-tournage-800.webp" srcset="/assets/images/lann-vraz-tournage-640.webp 640w, /assets/images/lann-vraz-tournage-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Tournage parmi les tables à huîtres, en cirés jaunes" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <p class="methode-num" aria-hidden="true">3</p>
+        <h3>La réactivité</h3>
+        <p>Concilier l’esthétique et la rapidité, et arbitrer à chaque situation : le réel n’attend pas.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="formats theme-papier" id="formats">
+  <div class="conteneur formats-grille">
+    <div>
+      <h2 data-anime="lignes">Du 35 mm au numérique</h2>
+      <p data-anime>Il a connu le 35 mm et le Super 16 quand ces formats existaient encore. Depuis le numérique, il choisit l’outil selon le projet : il n’existe pas de caméra idéale en toutes circonstances.</p>
+      <figure class="media formats-media" data-anime="rideau" style="--cadrage:40% 45%">
+  <picture>
+    <img src="/assets/images/camera-35-800.webp" srcset="/assets/images/camera-35-640.webp 640w, /assets/images/camera-35-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Un opérateur à l’œilleton d’une caméra 35 mm, en noir et blanc" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <ol class="frise" data-visuel>
+      <li class="frise-item" style="--ratio:1.37">
+        <span class="frise-cadre" data-effet="formats" aria-hidden="true"><span>1,37</span></span>
+        <span class="frise-texte"><strong>35 mm</strong> <span class="frise-annee">1994</span><small>1860, sur l’extrême horizon</small></span>
+      </li><li class="frise-item" style="--ratio:1.33">
+        <span class="frise-cadre" data-effet="formats" aria-hidden="true"><span>1,33</span></span>
+        <span class="frise-texte"><strong>Béta SP</strong> <span class="frise-annee">1993-1996</span><small>Blanche Neige et Dame Trude, Les Égyptiens</small></span>
+      </li><li class="frise-item" style="--ratio:1.66">
+        <span class="frise-cadre" data-effet="formats" aria-hidden="true"><span>1,66</span></span>
+        <span class="frise-texte"><strong>Super 16</strong> <span class="frise-annee">1999-2006</span><small>Le Mont perdu, Noli me tangere, Heureux qui comme Edouard</small></span>
+      </li><li class="frise-item" style="--ratio:1.33">
+        <span class="frise-cadre" data-effet="formats" aria-hidden="true"><span>1,33</span></span>
+        <span class="frise-texte"><strong>BétaNum</strong> <span class="frise-annee">2004</span><small>Au baissant de l’eau</small></span>
+      </li><li class="frise-item" style="--ratio:1.78">
+        <span class="frise-cadre" data-effet="formats" aria-hidden="true"><span>1,78</span></span>
+        <span class="frise-texte"><strong>HDV</strong> <span class="frise-annee">2006</span><small>Traverser</small></span>
+      </li><li class="frise-item" style="--ratio:1.78">
+        <span class="frise-cadre" data-effet="formats" aria-hidden="true"><span>1,78</span></span>
+        <span class="frise-texte"><strong>Micro 4/3 HD</strong> <span class="frise-annee">2011-2012</span><small>Distro Gwenn, Lann Vraz (Panasonic AF101)</small></span>
+      </li><li class="frise-item" style="--ratio:2.39">
+        <span class="frise-cadre" data-effet="formats" aria-hidden="true"><span>2,39</span></span>
+        <span class="frise-texte"><strong>Scope numérique</strong> <span class="frise-annee">2016</span><small>Ar mor atav (image Fabrice Richard)</small></span>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="parcours" id="parcours">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Parcours</h2>
+    <div class="parcours-grille">
+      <div class="parcours-col" data-anime>
+        <h3>Formation</h3>
+        <dl><dt>1989-1991</dt><dd>École nationale supérieure Louis-Lumière, BTS cinématographie, option image</dd><dt>1992</dt><dd>Service national à l’ECPA (Établissement cinématographique et photographique des armées), opérateur de prise de vues</dd><dt>Stages</dt><dd>Prise de vues HD (CIFAP), écriture de série en breton (STUMDI), Steadicam (Films en Bretagne, Arwestud)</dd></dl>
+      </div>
+      <div class="parcours-col" data-anime>
+        <h3>Langues</h3>
+        <dl><dt>Breton</dt><dd>courant</dd><dt>Anglais</dt><dd>bon niveau</dd><dt>Allemand</dt><dd>notions</dd></dl>
+        <figure class="media parcours-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kgb-neige-1600.webp" srcset="/assets/images/kgb-neige-1024.webp 1024w, /assets/images/kgb-neige-1168.webp 1168w, /assets/images/kgb-neige-1600.webp 1600w" sizes="(max-width: 760px) 90vw, 26vw" alt="Tournage dans la neige, en Russie" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      </div>
+      <div class="parcours-col" data-anime>
+        <h3>Transmettre et écrire</h3>
+        <dl><dt>2003-2017</dt><dd>Chargé de TD et juré à l’ESRA Bretagne (École supérieure de réalisation audiovisuelle)</dd><dt>2005-2013</dt><dd>Collaborateur de Ya !, hebdomadaire d’information en breton</dd><dt>1996-1997</dt><dd>Reportage photographique « Où es-tu Jérusalem ? Sur la route de la première croisade », exposé à Paris, Clermont-Ferrand et Coulommiers</dd></dl>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="presse theme-papier" id="presse">
+  <div class="conteneur presse-grille">
+    <div>
+      <h2 data-anime="lignes">Presse et télévision · Kazetennoù - Tele</h2>
+      <p data-anime>Articles et émissions consacrés à son travail.</p>
+      <figure class="media presse-media" data-fx="zoom" style="--cadrage:45% 55%">
+  <picture>
+    <img src="/assets/images/cd-verger-1024.webp" srcset="/assets/images/cd-verger-640.webp 640w, /assets/images/cd-verger-1024.webp 1024w" sizes="(max-width: 760px) 90vw, 30vw" alt="Tournage dans un verger : réflecteurs, fumée et une comédienne en armure" width="1024" height="1281" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+    <ol class="presse-items" data-anime="cascade">
+      <li class="presse-item">
+        <p class="presse-date">7 octobre 2017 · France 3 Bretagne</p>
+        <h3><a href="http://france3-regions.francetvinfo.fr/bretagne/emissions/france-3-breizh/bali-breizh-gant-emmanuel-roy-1341683.html" target="_blank" rel="noopener">Bali Breizh gant Emmanuel Roy<span class="visuellement-cache"> (nouvel onglet)</span></a></h3>
+        <p>Émission de 48 minutes en breton, sous-titrée en français, consacrée à sa vie et à son travail.</p>
+      </li><li class="presse-item">
+        <p class="presse-date">17 août 2015 · Films en Bretagne</p>
+        <h3><a href="http://filmsenbretagne.org/emmanuel-roy-rener-ar-skeudennin/" target="_blank" rel="noopener">Emmanuel Roy, rener ar skeudenniñ<span class="visuellement-cache"> (nouvel onglet)</span></a></h3>
+        <p>Portrait du chef-opérateur, par Nathalie Marcault.</p>
+      </li><li class="presse-item">
+        <p class="presse-date">10 juin 2016 · Le Télégramme</p>
+        <h3><a href="http://www.letelegramme.fr/morbihan/pontivy/documentaire-g-lorcy-sur-france-3-dimanche-10-06-2016-11102370.php" target="_blank" rel="noopener">Gaël Lorcy sur France 3<span class="visuellement-cache"> (nouvel onglet)</span></a></h3>
+        <p>Annonce de la diffusion du portrait de Gaël Lorcy, tiré d’Avel en o blev.</p>
+      </li><li class="presse-item">
+        <p class="presse-date">2015 à 2018 · Presse en breton</p>
+        <h3>Ar mor atav, des repérages à la diffusion</h3>
+        <p>Quatre articles et entretiens, des repérages (octobre 2015) à la première diffusion (juin 2017).</p>
+      </li><li class="presse-item">
+        <p class="presse-date">Dinarzh</p>
+        <h3><a href="https://www.youtube.com/watch?v=BF9_W8FuKtU" target="_blank" rel="noopener">Un tu bennak e Breizh : La goule aux fées<span class="visuellement-cache"> (nouvel onglet)</span></a></h3>
+        <p>Séquence de 5 minutes présentée par Samuel Julien.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="fin" id="fin" data-section>
+  <figure class="media fin-media" data-grok data-fx="zoom" data-fx-force="14" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/g-faisceau-mobile-640.webp 640w, /assets/images/grok/g-faisceau-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/g-faisceau-1280.webp" srcset="/assets/images/grok/g-faisceau-640.webp 640w, /assets/images/grok/g-faisceau-1280.webp 1280w, /assets/images/grok/g-faisceau-1600.webp 1600w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur fin-texte">
+    <p class="sur">Mettre en vue</p>
+    <h2 class="fin-titre" lang="br" data-anime="lignes">Lakaat war wel</h2>
+    <p class="fin-p" data-anime>Mettre en vue, mettre en évidence. Un documentaire, une fiction, un film d’entreprise : parlons de la lumière qu’il demande.</p>
+    <p class="fin-actions" data-anime>
+      <a href="/contact" class="bouton" data-libelle="Contact" data-survol="magnetique">Parler d’un tournage</a>
+      <span class="fin-tel">ou appeler le <a href="tel:+33684528472">06 84 52 84 72</a></span>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom">Emmanuel Roy</p>
+      <p>Chef-opérateur de prise de vues<br><span class="breton" lang="br">rener ar skeudenniñ</span></p>
+      <p>Rennes · Paris</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/realisation" data-libelle="Réalisation">Réalisation</a></li><li><a href="/metier" data-libelle="Le métier" aria-current="page">Le métier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <ul>
+        <li><a href="tel:+33684528472">06 84 52 84 72</a></li>
+        <li><a href="mailto:roy.emmanuel@kmel.bzh">roy.emmanuel@kmel.bzh</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de démonstration : le formulaire est simulé, rien n’est envoyé.</p><p lang="br">Kenavo ar wech all</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33684528472">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Parler d’un tournage</a>
+</div>
+</body>
+</html>

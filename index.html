@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emmanuel Roy, chef-opérateur : documentaire, fiction, corporate</title>
+<meta name="description" content="Emmanuel Roy, chef-opérateur de prise de vues à Rennes et Paris : documentaires pour ARTE, France 2, France 5, fictions en breton, films d’entreprise.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://warwel-maquette.vercel.app/">
+<style>:root{--fond:#0F1314;--texte:#EDE8DF;--voile-fond:#0F1314;--ouverture-fond:#0F1314;--menu-fond:#0F1314}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0F1314">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emmanuel Roy">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Emmanuel Roy, chef-opérateur : documentaire, fiction, corporate">
+<meta property="og:description" content="Emmanuel Roy, chef-opérateur de prise de vues à Rennes et Paris : documentaires pour ARTE, France 2, France 5, fictions en breton, films d’entreprise.">
+<meta property="og:url" content="https://warwel-maquette.vercel.app/">
+<meta property="og:image" content="https://warwel-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Emmanuel Roy, chef-opérateur : deux silhouettes à contre-jour devant une fenêtre">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Roy","jobTitle":"Chef-opérateur de prise de vues","telephone":"+33684528472","email":"roy.emmanuel@kmel.bzh","knowsLanguage":["br","fr","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"École nationale supérieure Louis-Lumière"},"workLocation":[{"@type":"Place","name":"Rennes"},{"@type":"Place","name":"Paris"}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Emmanuel Roy</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne" lang="br">rener ar skeudenniñ</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Emmanuel Roy, accueil" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="32" height="32"><span class="entete-nom">Emmanuel Roy<small>Chef-opérateur de prise de vues</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/realisation" data-libelle="Réalisation">Réalisation</a></li><li><a href="/metier" data-libelle="Le métier">Le métier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Parler d’un tournage</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/films" class="menu-lien" data-libelle="Films">Films</a></li><li style="--i:2"><a href="/realisation" class="menu-lien" data-libelle="Réalisation">Réalisation</a></li><li style="--i:3"><a href="/metier" class="menu-lien" data-libelle="Le métier">Le métier</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33684528472">Appeler 06 84 52 84 72</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero" id="debut" data-gouttiere="#0F1314">
+  <figure class="media hero-media" style="--cadrage:42% 45%;--cadrage-mobile:45% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-mobile-640.webp 640w, /assets/images/ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ouverture-1280.webp" srcset="/assets/images/ouverture-640.webp 640w, /assets/images/ouverture-1280.webp 1280w, /assets/images/ouverture-1920.webp 1920w, /assets/images/ouverture-2560.webp 2560w" sizes="100vw" alt="Deux femmes en costume d’époque, à contre-jour devant une fenêtre, dans une pièce sombre" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  <div class="hero-lumiere" data-effet="exposition" data-souris aria-hidden="true"><span class="hero-ombre"></span><span class="halo" data-iris-centre="disque"></span></div>
+  <div class="poussiere" data-effet="poussiere" data-audit-ignorer aria-hidden="true"><i style="--x:2.0%;--y:0%;--t:2px;--d:9s;--r:0.0s;--dx:10px"></i><i style="--x:8.1%;--y:37%;--t:3px;--d:11.2s;--r:-1.3s;--dx:16px"></i><i style="--x:14.2%;--y:74%;--t:4px;--d:13.4s;--r:-2.6s;--dx:22px"></i><i style="--x:20.3%;--y:21%;--t:2px;--d:15.600000000000001s;--r:-3.9s;--dx:28px"></i><i style="--x:26.4%;--y:58%;--t:3px;--d:17.8s;--r:-5.2s;--dx:10px"></i><i style="--x:32.5%;--y:5%;--t:4px;--d:9s;--r:-6.5s;--dx:16px"></i><i style="--x:38.6%;--y:42%;--t:2px;--d:11.2s;--r:-7.8s;--dx:22px"></i><i style="--x:44.7%;--y:79%;--t:3px;--d:13.4s;--r:-9.1s;--dx:28px"></i><i style="--x:50.8%;--y:26%;--t:4px;--d:15.600000000000001s;--r:-10.4s;--dx:10px"></i><i style="--x:56.9%;--y:63%;--t:2px;--d:17.8s;--r:-11.7s;--dx:16px"></i><i style="--x:63.0%;--y:10%;--t:3px;--d:9s;--r:-13.0s;--dx:22px"></i><i style="--x:69.1%;--y:47%;--t:4px;--d:11.2s;--r:-14.3s;--dx:28px"></i><i style="--x:75.2%;--y:84%;--t:2px;--d:13.4s;--r:-15.6s;--dx:10px"></i><i style="--x:81.3%;--y:31%;--t:3px;--d:15.600000000000001s;--r:-16.9s;--dx:16px"></i><i style="--x:87.4%;--y:68%;--t:4px;--d:17.8s;--r:-18.2s;--dx:22px"></i><i style="--x:93.5%;--y:15%;--t:2px;--d:9s;--r:-19.5s;--dx:28px"></i></div>
+  <div class="hero-texte">
+    <p class="sur hero-sur masque-ecran-tres-bas">Chef-opérateur de prise de vues · Rennes, Paris</p>
+    <h1 class="hero-titre"><span class="ligne-masque"><span class="hero-ligne">Mettre</span></span><span class="ligne-masque"><span class="hero-ligne">en <em>lumière</em></span></span></h1>
+    <p class="breton hero-br hero-suite" lang="br">rener ar skeudenniñ — lakaat war wel</p>
+    <p class="hero-p hero-suite masque-ecran-bas">Documentaires pour ARTE, France 2 et France 5, fictions en breton, films d’entreprise : l’image d’un projet, de A à Z, au service du propos d’un autre.</p>
+    <p class="hero-actions hero-suite">
+      <a href="/contact" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parler d’un tournage</a>
+      <a href="/films" class="lien-fleche" data-libelle="Films">Voir les films</a>
+    </p>
+    <p class="hero-info hero-suite" data-info-cle>Tourne en breton, en français et en anglais</p>
+  </div>
+</section>
+<section class="manifeste theme-papier" id="manifeste">
+  <div class="conteneur manifeste-grille">
+    <div>
+      <p class="sur" data-anime>Micher · le métier</p>
+      <h2 class="manifeste-titre" data-anime="lignes">« La prise de vues impersonnelle, purement informative, ne m’intéresse pas. »</h2>
+      <p class="manifeste-p" data-anime>Formé à l’école Louis-Lumière, j’ai gardé de la fiction le goût de la lumière, et je l’emporte en documentaire : c’est la même boîte à outils. Donner un point de vue à une image, même quand il faut aller vite.</p>
+      <p class="manifeste-signe" data-anime><span>Emmanuel Roy</span> <a href="/metier" class="lien-fleche" data-libelle="Le métier">Ma façon de travailler</a></p>
+    </div>
+    <div class="viseur manifeste-viseur"><figure class="media manifeste-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:40% 45%">
+  <picture>
+    <img src="/assets/images/camera-35-800.webp" srcset="/assets/images/camera-35-640.webp 640w, /assets/images/camera-35-800.webp 800w" sizes="(max-width: 760px) 90vw, 32vw" alt="Un opérateur à l’œilleton d’une caméra 35 mm, en noir et blanc" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+  </div>
+</section>
+<section class="plein" id="war-wel" data-fx="plein-ecran" data-fx-depart="inset(18% 22% 18% 22% round 4px)" style="--fx-longueur: 170svh">
+  <div data-collant>
+    <figure class="media plein-media" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/pins-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/pins-1280.webp" srcset="/assets/images/pins-640.webp 640w, /assets/images/pins-1280.webp 1280w, /assets/images/pins-1920.webp 1920w, /assets/images/pins-2560.webp 2560w" sizes="100vw" alt="Une rangée de pins et son reflet parfait dans un étang, à l’aube" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <p class="plein-mots" aria-hidden="true"><span data-fx-ecarte="g">Lakaat</span><span data-fx-ecarte="d">war wel</span></p>
+    <p class="plein-legende" data-fx-apres>War wel : « en vue, en évidence », en breton. Lakaat war wel : mettre en évidence, montrer.</p>
+  </div>
+</section>
+<section class="selection" id="selection">
+  <div class="conteneur selection-tete">
+    <div>
+      <p class="sur" lang="br" data-anime>Dibab filmoù · sélection</p>
+      <h2 data-anime="lignes">Six films, six lumières</h2>
+    </div>
+    <div>
+      <p data-anime>Kaboul, Moscou, la Grand-Chambre du Parlement de Bretagne, un bassin de lotus : quelques films où il tenait la caméra.</p>
+      <p data-anime><a href="/films" class="lien-fleche" data-libelle="Films">Toute la filmographie</a></p>
+    </div>
+  </div>
+  <div class="travelling" data-galerie tabindex="0" role="region" aria-label="Sélection de films, défilement horizontal">
+    <ol class="travelling-piste" data-effet="travelling">
+      <li class="film-carte">
+        <a href="/films#f-lann-vraz" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:50% 35%">
+  <picture>
+    <img src="/assets/images/lann-vraz-megaphone-1600.webp" srcset="/assets/images/lann-vraz-megaphone-1024.webp 1024w, /assets/images/lann-vraz-megaphone-1168.webp 1168w, /assets/images/lann-vraz-megaphone-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 30vw" alt="Lann Vraz" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="film-voile" aria-hidden="true"></span>
+        <span class="film-texte"><span class="film-genre">Fiction · 2012</span><span class="film-titre">Lann Vraz</span><span class="film-real">Soazig Daniellou · France Télévisions · Kalanna</span></span></a>
+      </li><li class="film-carte">
+        <a href="/films#f-afghanistan-l-heritage-des-french-doctors" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:70% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/afghanistan-epave-mobile-640.webp 640w, /assets/images/afghanistan-epave-mobile-1080.webp 1080w" sizes="(max-width: 760px) 78vw, 30vw">
+    <img src="/assets/images/afghanistan-epave-1280.webp" srcset="/assets/images/afghanistan-epave-640.webp 640w, /assets/images/afghanistan-epave-1280.webp 1280w, /assets/images/afghanistan-epave-1920.webp 1920w, /assets/images/afghanistan-epave-2560.webp 2560w" sizes="(max-width: 760px) 78vw, 30vw" alt="Afghanistan, l’héritage des French Doctors" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="film-voile" aria-hidden="true"></span>
+        <span class="film-texte"><span class="film-genre">Documentaire · 2018</span><span class="film-titre">Afghanistan, l’héritage des French Doctors</span><span class="film-real">Nicolas Jallot · France 2</span></span></a>
+      </li><li class="film-carte">
+        <a href="/films#f-a-vous-de-juger" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:50% 62%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/avdj1-mobile-640.webp 640w, /assets/images/avdj1-mobile-1080.webp 1080w" sizes="(max-width: 760px) 78vw, 30vw">
+    <img src="/assets/images/avdj1-1280.webp" srcset="/assets/images/avdj1-640.webp 640w, /assets/images/avdj1-1280.webp 1280w, /assets/images/avdj1-1920.webp 1920w, /assets/images/avdj1-2560.webp 2560w" sizes="(max-width: 760px) 78vw, 30vw" alt="À vous de juger" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="film-voile" aria-hidden="true"></span>
+        <span class="film-texte"><span class="film-genre">Documentaire · 2019</span><span class="film-titre">À vous de juger</span><span class="film-real">Brigitte Chevet · France 3</span></span></a>
+      </li><li class="film-carte">
+        <a href="/films#f-le-dissident-du-kgb" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:52% 45%">
+  <picture>
+    <img src="/assets/images/kgb-place-rouge-1600.webp" srcset="/assets/images/kgb-place-rouge-1024.webp 1024w, /assets/images/kgb-place-rouge-1168.webp 1168w, /assets/images/kgb-place-rouge-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 30vw" alt="Le Dissident du KGB" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="film-voile" aria-hidden="true"></span>
+        <span class="film-texte"><span class="film-genre">Documentaire · 2009</span><span class="film-titre">Le Dissident du KGB</span><span class="film-real">Nicolas Jallot · ARTE</span></span></a>
+      </li><li class="film-carte">
+        <a href="/films#f-secrets-de-plantes-l-ortie-le-lotus" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:60% 30%">
+  <picture>
+    <img src="/assets/images/plantes-lotus-1600.webp" srcset="/assets/images/plantes-lotus-1024.webp 1024w, /assets/images/plantes-lotus-1168.webp 1168w, /assets/images/plantes-lotus-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 30vw" alt="Secrets de plantes : L’ortie, Le lotus" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="film-voile" aria-hidden="true"></span>
+        <span class="film-texte"><span class="film-genre">Documentaire · 2008</span><span class="film-titre">Secrets de plantes : L’ortie, Le lotus</span><span class="film-real">François-Xavier Vives · ARTE</span></span></a>
+      </li><li class="film-carte">
+        <a href="/films#f-le-martyre-de-saint-sebastien-debussy" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:61% 60%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/cd-abbaye-mobile-640.webp 640w, /assets/images/cd-abbaye-mobile-1080.webp 1080w" sizes="(max-width: 760px) 78vw, 30vw">
+    <img src="/assets/images/cd-abbaye-1280.webp" srcset="/assets/images/cd-abbaye-640.webp 640w, /assets/images/cd-abbaye-1280.webp 1280w, /assets/images/cd-abbaye-1920.webp 1920w, /assets/images/cd-abbaye-2560.webp 2560w" sizes="(max-width: 760px) 78vw, 30vw" alt="Le Martyre de saint Sébastien (Debussy)" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="film-voile" aria-hidden="true"></span>
+        <span class="film-texte"><span class="film-genre">Images pour la scène</span><span class="film-titre">Le Martyre de saint Sébastien (Debussy)</span><span class="film-real">Mise en scène Clarac et Deloeuil · C&amp;D Le Lab</span></span></a>
+      </li>
+    </ol>
+  </div>
+  <p class="conteneur travelling-aide" aria-hidden="true">Faites glisser</p>
+</section>
+<section class="chiffres theme-papier" id="chiffres">
+  <div class="conteneur">
+    <div class="chiffres-tete">
+      <p class="sur" data-anime>Depuis 1993</p>
+      <h2 data-anime="lignes">Trente ans de tournages</h2>
+    </div>
+    <ul class="chiffres-liste" data-anime="cascade">
+      <li><strong class="chiffre" data-compteur="51">51</strong><span>documentaires</span></li>
+      <li><strong class="chiffre" data-compteur="13">13</strong><span>fictions</span></li>
+      <li><strong class="chiffre" data-compteur="21">21</strong><span>chaînes de télévision</span></li>
+      <li><strong class="chiffre" data-compteur="17">17</strong><span>pays de tournage</span></li>
+    </ul>
+    <p class="chiffres-aide">Comptés dans sa filmographie.</p>
+  </div>
+  <div class="ruban-section" data-visuel>
+    <div class="ruban" id="ruban-chaines" data-boucle-css data-ruban>
+      <p><span>ARTE · France 2 · France 3 · France 5 · France Ô · M6 · TF1 · RMC Découverte · Toute l’Histoire · Planète · KTO · Mezzo · Muzzik · Seasons · TV Breizh · Tébéo · TébéSud · TVR · Ty Télé · Brezhoweb · France Supervision · </span><span aria-hidden="true">ARTE · France 2 · France 3 · France 5 · France Ô · M6 · TF1 · RMC Découverte · Toute l’Histoire · Planète · KTO · Mezzo · Muzzik · Seasons · TV Breizh · Tébéo · TébéSud · TVR · Ty Télé · Brezhoweb · France Supervision · </span></p>
+    </div>
+    <button type="button" class="ruban-pause" data-pause-pour="ruban-chaines" data-libelle-pause="Pause" data-libelle-lecture="Lecture"><span data-libelle-bouton>Pause</span></button>
+  </div>
+</section>
+<section class="terrain" id="terrain">
+  <div class="conteneur terrain-grille">
+    <div class="terrain-texte">
+      <p class="sur" data-anime>Au pied, partout</p>
+      <h2 data-anime="lignes">Poser le cadre, où que ce soit</h2>
+      <p data-anime>Il préfère le travail « au pied » : la caméra sur trépied oblige à anticiper, à comprendre le réel avant de le filmer. Poser un cadre, c’est déjà une vision du monde. L’épaule, oui, quand elle est choisie.</p>
+      <h3 class="terrain-sous" data-anime>Quelques lieux de tournage</h3>
+      <ul class="lieux" data-anime="cascade"><li><strong>Afghanistan</strong> <span>Kaboul, vallée du Panjshir</span></li><li><strong>Russie</strong> <span>Moscou, Perm</span></li><li><strong>États-Unis</strong></li><li><strong>Géorgie</strong> <span>De Tbilissi à Poti</span></li><li><strong>Turquie</strong> <span>Est du pays</span></li><li><strong>Japon</strong> <span>Tokyo</span></li><li><strong>Inde</strong></li><li><strong>Australie</strong></li><li><strong>Allemagne</strong></li><li><strong>Grande-Bretagne</strong></li><li><strong>Italie</strong></li><li><strong>Portugal</strong> <span>Açores</span></li><li><strong>Canada</strong> <span>Colombie-Britannique</span></li><li><strong>Bulgarie, Macédoine, Albanie</strong></li><li><strong>France</strong> <span>de la Bretagne au Mont-Blanc, jusqu’à Bourail en Nouvelle-Calédonie</span></li></ul>
+    </div>
+    <ul class="mur">
+      <li class="mur-item mur-item--1">
+        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kgb-neige-1600.webp" srcset="/assets/images/kgb-neige-1024.webp 1024w, /assets/images/kgb-neige-1168.webp 1168w, /assets/images/kgb-neige-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="Tournage dans la neige, en Russie" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <p class="mur-legende">Russie · Le Dissident du KGB</p>
+      </li><li class="mur-item mur-item--2">
+        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:45% 55%">
+  <picture>
+    <img src="/assets/images/afghanistan-toit-1600.webp" srcset="/assets/images/afghanistan-toit-1024.webp 1024w, /assets/images/afghanistan-toit-1168.webp 1168w, /assets/images/afghanistan-toit-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="Interview d’un médecin sur un toit de Kaboul, caméra sur trépied" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <p class="mur-legende">Kaboul · Afghanistan, l’héritage des French Doctors</p>
+      </li><li class="mur-item mur-item--3">
+        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/plantes-japon-1600.webp" srcset="/assets/images/plantes-japon-1024.webp 1024w, /assets/images/plantes-japon-1168.webp 1168w, /assets/images/plantes-japon-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="La caméra parmi les feuilles de lotus, au Japon" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <p class="mur-legende">Japon · Secrets de plantes</p>
+      </li><li class="mur-item mur-item--4">
+        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:45% 50%">
+  <picture>
+    <img src="/assets/images/kgb-entretien-1600.webp" srcset="/assets/images/kgb-entretien-1024.webp 1024w, /assets/images/kgb-entretien-1168.webp 1168w, /assets/images/kgb-entretien-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="Un entretien filmé dans un intérieur, l’image sur le moniteur" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <p class="mur-legende">Entretien · Le Dissident du KGB</p>
+      </li><li class="mur-item mur-item--5">
+        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:55% 45%">
+  <picture>
+    <img src="/assets/images/plantes-pilier-1600.webp" srcset="/assets/images/plantes-pilier-1024.webp 1024w, /assets/images/plantes-pilier-1168.webp 1168w, /assets/images/plantes-pilier-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="Une caméra sur grue devant un pilier de pierre sculpté" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <p class="mur-legende">Secrets de plantes</p>
+      </li><li class="mur-item mur-item--6">
+        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/afghanistan-kaboul-1600.webp" srcset="/assets/images/afghanistan-kaboul-1024.webp 1024w, /assets/images/afghanistan-kaboul-1168.webp 1168w, /assets/images/afghanistan-kaboul-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="L’équipe filme sur une terrasse face aux collines de Kaboul" width="1600" height="2000" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+        <p class="mur-legende">Kaboul · Afghanistan, l’héritage des French Doctors</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="projecteur" id="reeclairer">
+  <div class="conteneur projecteur-tete">
+    <div>
+      <p class="sur" data-anime>Rééclairer</p>
+      <h2 data-anime="lignes">Rééclairer le lieu</h2>
+    </div>
+    <p data-anime>En documentaire aussi, il rééclaire parfois radicalement le lieu d’une interview pour lui donner une atmosphère. À vous : déplacez le projecteur.</p>
+  </div>
+  <div class="conteneur">
+    <div class="scene" data-scene-projecteur data-effet="projecteur" data-souris data-grille="manipuler">
+      <figure class="media scene-media" style="--cadrage:55% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/veillee-mobile-640.webp 640w, /assets/images/veillee-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 1240px">
+    <img src="/assets/images/veillee-1280.webp" srcset="/assets/images/veillee-640.webp 640w, /assets/images/veillee-1280.webp 1280w, /assets/images/veillee-1920.webp 1920w, /assets/images/veillee-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 1240px" alt="Une veillée dans un salon à lustre, éclairée à la bougie" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div class="scene-nuit" aria-hidden="true"></div>
+      <button type="button" class="scene-poignee" aria-label="Projecteur : flèches du clavier pour le déplacer"><span></span></button>
+    </div>
+    <p class="scene-pied"><span class="scene-aide scene-aide--souris">Déplacez la lumière sur la scène</span><span class="scene-aide scene-aide--doigt">Faites glisser la lumière du doigt</span>
+      <button type="button" class="bouton bouton--contour scene-tout" aria-pressed="false" data-texte-oui="Rééteindre" data-texte-non="Tout éclairer">Tout éclairer</button></p>
+  </div>
+</section>
+<section class="sevin theme-papier" id="realisation">
+  <div class="conteneur">
+    <div class="sevin-tete">
+      <div>
+        <p class="sur" lang="br" data-anime>Seviñ · réalisation</p>
+        <h2 data-anime="lignes">Ses propres films</h2>
+      </div>
+      <div>
+        <p data-anime>Il écrit et réalise aussi, en breton d’abord. Trois films, des festivals, et deux projets en écriture.</p>
+        <p data-anime><a href="/realisation" class="lien-fleche" data-libelle="Réalisation">Ses films et ses projets</a></p>
+      </div>
+    </div>
+    <ul class="affiches" data-anime="cascade">
+      <li class="affiche"><a href="/realisation#ar-mor-atav" class="affiche-lien" data-libelle="Réalisation"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ama-affiche-800.webp" srcset="/assets/images/ama-affiche-640.webp 640w, /assets/images/ama-affiche-800.webp 800w" sizes="(max-width: 760px) 70vw, 26vw" alt="Ar mor atav" width="800" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="affiche-titre">Ar mor atav</span><span class="affiche-genre">Fiction · 34 min</span><span class="affiche-note">Douarnenez 2017 · Celtic Media Festival 2018</span></a></li><li class="affiche"><a href="/realisation#me-zo-ganet" class="affiche-lien" data-libelle="Réalisation"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/mzg-affiche-800.webp" srcset="/assets/images/mzg-affiche-640.webp 640w, /assets/images/mzg-affiche-800.webp 800w" sizes="(max-width: 760px) 70vw, 26vw" alt="Me ’zo ganet e kreiz ar mor" width="800" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="affiche-titre">Me ’zo ganet e kreiz ar mor</span><span class="affiche-genre">Documentaire · 52 min</span><span class="affiche-note">Douarnenez 2021</span></a></li><li class="affiche"><a href="/realisation#avel-en-o-blev" class="affiche-lien" data-libelle="Réalisation"><figure class="media affiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/avel-affiche-800.webp" srcset="/assets/images/avel-affiche-640.webp 640w, /assets/images/avel-affiche-800.webp 800w" sizes="(max-width: 760px) 70vw, 26vw" alt="Avel en o blev" width="800" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <span class="affiche-titre">Avel en o blev</span><span class="affiche-genre">Documentaire · 52 min</span><span class="affiche-note">France 3 Bretagne, Tébéo</span></a></li>
+    </ul>
+    <div class="presse-court">
+      <p class="sur" lang="br">Kazetennoù · Tele</p>
+      <ul class="presse-liste" data-anime="cascade">
+        <li><strong>France 3 Bretagne</strong> France 3 Bretagne lui consacre une émission de 48 minutes en breton, sous-titrée, le 7 octobre 2017.</li>
+        <li><strong>Films en Bretagne</strong> Films en Bretagne publie son portrait, « rener ar skeudenniñ », le 17 août 2015.</li>
+      </ul>
+      <p><a href="/metier#presse" class="lien-fleche" data-libelle="Le métier">Presse et télévision</a></p>
+    </div>
+  </div>
+</section>
+<section class="fin" id="fin" data-section>
+  <figure class="media fin-media" data-grok data-fx="zoom" data-fx-force="14" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/g-faisceau-mobile-640.webp 640w, /assets/images/grok/g-faisceau-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/g-faisceau-1280.webp" srcset="/assets/images/grok/g-faisceau-640.webp 640w, /assets/images/grok/g-faisceau-1280.webp 1280w, /assets/images/grok/g-faisceau-1600.webp 1600w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur fin-texte">
+    <p class="sur">Mettre en vue</p>
+    <h2 class="fin-titre" lang="br" data-anime="lignes">Lakaat war wel</h2>
+    <p class="fin-p" data-anime>Mettre en vue, mettre en évidence. Un documentaire, une fiction, un film d’entreprise : parlons de la lumière qu’il demande.</p>
+    <p class="fin-actions" data-anime>
+      <a href="/contact" class="bouton" data-libelle="Contact" data-survol="magnetique">Parler d’un tournage</a>
+      <span class="fin-tel">ou appeler le <a href="tel:+33684528472">06 84 52 84 72</a></span>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom">Emmanuel Roy</p>
+      <p>Chef-opérateur de prise de vues<br><span class="breton" lang="br">rener ar skeudenniñ</span></p>
+      <p>Rennes · Paris</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/realisation" data-libelle="Réalisation">Réalisation</a></li><li><a href="/metier" data-libelle="Le métier">Le métier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <ul>
+        <li><a href="tel:+33684528472">06 84 52 84 72</a></li>
+        <li><a href="mailto:roy.emmanuel@kmel.bzh">roy.emmanuel@kmel.bzh</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de démonstration : le formulaire est simulé, rien n’est envoyé.</p><p lang="br">Kenavo ar wech all</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33684528472">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Parler d’un tournage</a>
+</div>
+</body>
+</html>

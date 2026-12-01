@@ -1,0 +1,15 @@
+{
+  "nom": "Emmanuel Roy",
+  "adresse": "https://warwel-maquette.vercel.app",
+  "siteActuel": "royemmanuel.wixsite.com",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "films", "realisation", "metier", "contact"],
+  "actionEntete": { "page": "contact" },
+  "couleurs": { "fond": "#0F1314", "texte": "#EDE8DF", "voile": "#0F1314", "theme": "#0F1314", "ouverture": "#0F1314", "menu": "#0F1314" },
+  "formeVoile": "iris",
+  "contact": { "telephone": "06 84 52 84 72", "telephoneLien": "+33684528472", "email": "roy.emmanuel@kmel.bzh", "adresse": "Rennes · Paris" },
+  "polices": ["/assets/polices/gloock-400.woff2", "/assets/polices/instrument-sans-400.woff2"],
+  "imagePartage": "ouverture-1280.webp",
+  "curseur": false
+}

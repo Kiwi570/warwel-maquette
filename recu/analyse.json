@@ -1,0 +1,8675 @@
+{
+  "dossier": "/Users/paul/Downloads/warwel-recu",
+  "date": "2026-11-30T18:00:15.723Z",
+  "detection": "Vision (macOS) + mesures sharp",
+  "planches": [
+    "planche.jpg",
+    "planche-2.jpg",
+    "planche-3.jpg",
+    "planche-4.jpg",
+    "planche-5.jpg",
+    "planche-6.jpg",
+    "planche-7.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "logo-sombre.png",
+      "nom": "logo-sombre",
+      "drapeau": "logo",
+      "largeur": 114,
+      "hauteur": 100,
+      "ratio": "1.14",
+      "ratio_valeur": 1.14,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 11860,
+      "transparence": true,
+      "sujet": {
+        "x": 4.4,
+        "y": 20.6,
+        "l": 63.2,
+        "h": 51.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        34,
+        47
+      ],
+      "cadrage_css": "34% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "clair",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 72.5,
+        "bruit": 0.7,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "films · bretagne",
+        "blocs": 2,
+        "surface": 80.4,
+        "details": [
+          {
+            "texte": "films",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "bretagne",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8d70adadb9578506",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo-sombre-2.png",
+      "nom": "logo-sombre-2",
+      "drapeau": "logo",
+      "largeur": 1200,
+      "hauteur": 1200,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "png",
+      "poids": 88722,
+      "transparence": true,
+      "sujet": {
+        "x": 15.6,
+        "y": 63.5,
+        "l": 47.5,
+        "h": 22.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        73
+      ],
+      "cadrage_css": "35% 73%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 43.8,
+        "bruit": 0.04,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "Région · BRETAGNE",
+        "blocs": 2,
+        "surface": 24.3,
+        "details": [
+          {
+            "texte": "Région",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BRETAGNE",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "c98fa4789ca50b19",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "logo.jpg",
+      "nom": "logo",
+      "drapeau": "logo",
+      "largeur": 510,
+      "hauteur": 287,
+      "ratio": "16:9",
+      "ratio_valeur": 1.777,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 17563,
+      "transparence": false,
+      "sujet": {
+        "x": 3.5,
+        "y": 2.2,
+        "l": 87,
+        "h": 97.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        43,
+        43
+      ],
+      "cadrage_css": "43% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.06,
+          "ton": "clair",
+          "recouvre_sujet": 0.74
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 54.4,
+        "bruit": 0.5,
+        "compression": 0.84,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "logo",
+        "a_verifier": false,
+        "texte": "brezhoweb",
+        "blocs": 1,
+        "surface": 17.3,
+        "details": [
+          {
+            "texte": "brezhoweb",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "1b581b5a7a3bccab",
+      "drapeaux": [
+        "logo",
+        "texte du logo"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy.png",
+      "nom": "emmanuel-roy",
+      "drapeau": "autre",
+      "largeur": 1600,
+      "hauteur": 970,
+      "ratio": "1.65",
+      "ratio_valeur": 1.649,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 1445340,
+      "transparence": true,
+      "sujet": {
+        "x": 35.4,
+        "y": 5.2,
+        "l": 33.2,
+        "h": 58.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        52,
+        36
+      ],
+      "cadrage_css": "52% 36%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 20.1,
+        "bruit": 1.23,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "464b494915337749",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-2.jpg",
+      "nom": "emmanuel-roy-2",
+      "drapeau": "autre",
+      "largeur": 600,
+      "hauteur": 375,
+      "ratio": "16:10",
+      "ratio_valeur": 1.6,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 71941,
+      "transparence": false,
+      "sujet": {
+        "x": 23.9,
+        "y": 5.2,
+        "l": 56.3,
+        "h": 70.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        28
+      ],
+      "cadrage_css": "44% 28%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 21.8,
+        "bruit": 1.08,
+        "compression": 1.16,
+        "faible": true,
+        "raisons": [
+          "600 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "98980e869acac130",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-3.jpg",
+      "nom": "emmanuel-roy-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 428324,
+      "transparence": false,
+      "sujet": {
+        "x": 43.8,
+        "y": 29.9,
+        "l": 10.5,
+        "h": 30.1,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        39
+      ],
+      "cadrage_css": "49% 39%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.62,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 23.9,
+        "bruit": 0.85,
+        "compression": 1.36,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "0e174a4c6fefd3f1",
+      "drapeaux": [
+        "autre",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-4.jpg",
+      "nom": "emmanuel-roy-4",
+      "drapeau": "autre",
+      "largeur": 800,
+      "hauteur": 534,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 79971,
+      "transparence": false,
+      "sujet": {
+        "x": 11.2,
+        "y": 10.8,
+        "l": 50.1,
+        "h": 89.1,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        27,
+        41
+      ],
+      "cadrage_css": "27% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.06,
+          "ton": "moyen",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 52.2,
+        "bruit": 0.94,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "800 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0d1e1e1b4f2b33a7",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "lann-vraz.jpg",
+      "nom": "lann-vraz",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 434630,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 29.4,
+        "l": 44.1,
+        "h": 38.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        48
+      ],
+      "cadrage_css": "50% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 81.1,
+        "bruit": 1.2,
+        "compression": 1.07,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c0e1ede0e06de9e0",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "stigmategp.jpg",
+      "nom": "stigmategp",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1064,
+      "ratio": "1.88",
+      "ratio_valeur": 1.88,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 175014,
+      "transparence": false,
+      "sujet": {
+        "x": 27.4,
+        "y": 34.7,
+        "l": 55.5,
+        "h": 56.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        49
+      ],
+      "cadrage_css": "44% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "haut",
+          "score": 0.47,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 7.7,
+        "bruit": 0.39,
+        "compression": 1.49,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "707272b074e4b436",
+      "drapeaux": [
+        "autre",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "berlioz-maquillage3.jpg",
+      "nom": "berlioz-maquillage3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1489,
+      "ratio": "4:3",
+      "ratio_valeur": 1.343,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 433418,
+      "transparence": false,
+      "sujet": {
+        "x": 33.1,
+        "y": 15.1,
+        "l": 33.4,
+        "h": 47.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        50,
+        41
+      ],
+      "cadrage_css": "50% 41%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        }
+      ],
+      "qualite": {
+        "nettete": 20.3,
+        "bruit": 1.35,
+        "compression": 1.11,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e4e8f0b0f0c8c811",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "lann-vraz-2.jpg",
+      "nom": "lann-vraz-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 142713,
+      "transparence": false,
+      "sujet": {
+        "x": 39.3,
+        "y": 22.7,
+        "l": 9.2,
+        "h": 16.2,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        44,
+        30
+      ],
+      "cadrage_css": "44% 30%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.92,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.9,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 13.7,
+        "bruit": 0.25,
+        "compression": 1.36,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b5323232521232b2",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "calme droite/gauche/bas"
+      ]
+    },
+    {
+      "fichier": "lann-vraz-3.jpg",
+      "nom": "lann-vraz-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 352950,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0.1,
+        "l": 100,
+        "h": 99.9,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        51,
+        30
+      ],
+      "cadrage_css": "51% 30%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 29,
+        "bruit": 0.71,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d0d0d46c6ef2f1f1",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "lann-vraz-4.jpg",
+      "nom": "lann-vraz-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 302131,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        56,
+        44
+      ],
+      "cadrage_css": "56% 44%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 16.8,
+        "bruit": 0.41,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "•TER 172.8 · El 800 · WB 5500 CC +0 · CLIP CO · • REC · NEEL A111R1QM · BAT 1 24.7V",
+        "blocs": 7,
+        "surface": 4.3,
+        "details": [
+          {
+            "texte": "•TER 172.8",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "El 800",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "WB 5500 CC +0",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CLIP CO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• REC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "NEEL A111R1QM",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "BAT 1 24.7V",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "12888c8c998c8481",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "lann-vraz-5.jpg",
+      "nom": "lann-vraz-5",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1333,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 650078,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 39.2,
+        "l": 74.6,
+        "h": 58.1,
+        "source": "corps"
+      },
+      "visages": 5,
+      "cadrage": [
+        45,
+        57
+      ],
+      "cadrage_css": "45% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 71,
+        "bruit": 1.36,
+        "compression": 1.1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "15425/12 m · 33/1",
+        "blocs": 2,
+        "surface": 0.1,
+        "details": [
+          {
+            "texte": "15425/12 m",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "33/1",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "cd8d16275b535656",
+      "drapeaux": [
+        "autre",
+        "5 visages",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "heureux-comme-edouard.png",
+      "nom": "heureux-comme-edouard",
+      "drapeau": "autre",
+      "largeur": 1100,
+      "hauteur": 688,
+      "ratio": "16:10",
+      "ratio_valeur": 1.599,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 417313,
+      "transparence": true,
+      "sujet": {
+        "x": 41.3,
+        "y": 19.9,
+        "l": 44.2,
+        "h": 67,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        64,
+        41
+      ],
+      "cadrage_css": "64% 41%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 9.2,
+        "bruit": 0.17,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1100 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e2e266f6e6e2b232",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "heureux-comme-edouard-2.png",
+      "nom": "heureux-comme-edouard-2",
+      "drapeau": "autre",
+      "largeur": 1100,
+      "hauteur": 688,
+      "ratio": "16:10",
+      "ratio_valeur": 1.599,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 741238,
+      "transparence": true,
+      "sujet": {
+        "x": 42.9,
+        "y": 17.1,
+        "l": 20.2,
+        "h": 72.7,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        53,
+        51
+      ],
+      "cadrage_css": "53% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 14,
+        "bruit": 0.36,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1100 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d2dededc8a8ecee6",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "noz.jpg",
+      "nom": "noz",
+      "drapeau": "autre",
+      "largeur": 1047,
+      "hauteur": 694,
+      "ratio": "3:2",
+      "ratio_valeur": 1.509,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 124987,
+      "transparence": false,
+      "sujet": {
+        "x": 28.5,
+        "y": 36.4,
+        "l": 47.5,
+        "h": 63.6,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        53,
+        57
+      ],
+      "cadrage_css": "53% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        }
+      ],
+      "qualite": {
+        "nettete": 35.6,
+        "bruit": 0.87,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "1047 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "3975c5d3333d1d17",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "noz-2.jpg",
+      "nom": "noz-2",
+      "drapeau": "autre",
+      "largeur": 1047,
+      "hauteur": 694,
+      "ratio": "3:2",
+      "ratio_valeur": 1.509,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 237483,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 20.6,
+        "l": 66.2,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        35
+      ],
+      "cadrage_css": "54% 35%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.56,
+          "ton": "clair",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 73,
+        "bruit": 2.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1047 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "cedf31e9e91b3727",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "noz-3.jpg",
+      "nom": "noz-3",
+      "drapeau": "autre",
+      "largeur": 1046,
+      "hauteur": 513,
+      "ratio": "2:1",
+      "ratio_valeur": 2.039,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 123618,
+      "transparence": false,
+      "sujet": {
+        "x": 30.8,
+        "y": 27.1,
+        "l": 53.6,
+        "h": 71.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        53
+      ],
+      "cadrage_css": "58% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "bas",
+          "score": 0.05,
+          "ton": "sombre",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 38.9,
+        "bruit": 1.16,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "1046 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b48ea3b312120627",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "heureux-comme-edouard-3.jpg",
+      "nom": "heureux-comme-edouard-3",
+      "drapeau": "autre",
+      "largeur": 960,
+      "hauteur": 540,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 27457,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 83.8,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        22,
+        43
+      ],
+      "cadrage_css": "22% 43%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 7,
+        "bruit": 0.38,
+        "compression": 2.29,
+        "faible": true,
+        "raisons": [
+          "960 px de large",
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "70fe7e7ef66e6a60",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "martyre-st-sebastien.jpg",
+      "nom": "martyre-st-sebastien",
+      "drapeau": "autre",
+      "largeur": 800,
+      "hauteur": 600,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 142144,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 16.2,
+        "l": 54.4,
+        "h": 55.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        43
+      ],
+      "cadrage_css": "53% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "droite",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 47.5,
+        "bruit": 1.58,
+        "compression": 1.08,
+        "faible": true,
+        "raisons": [
+          "800 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e4b40e1f1b172e15",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "baissant-eau.jpg",
+      "nom": "baissant-eau",
+      "drapeau": "autre",
+      "largeur": 802,
+      "hauteur": 537,
+      "ratio": "3:2",
+      "ratio_valeur": 1.493,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 312900,
+      "transparence": false,
+      "sujet": {
+        "x": 8.5,
+        "y": 30.9,
+        "l": 24.8,
+        "h": 53.3,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        21,
+        47
+      ],
+      "cadrage_css": "21% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.67,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 92.2,
+        "bruit": 1.86,
+        "compression": 0.92,
+        "faible": true,
+        "raisons": [
+          "802 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "5213e8f97d617696",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "martyre-st-sebastien-2.jpg",
+      "nom": "martyre-st-sebastien-2",
+      "drapeau": "autre",
+      "largeur": 800,
+      "hauteur": 534,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 77701,
+      "transparence": false,
+      "sujet": {
+        "x": 46.8,
+        "y": 24.6,
+        "l": 39.6,
+        "h": 75.4,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        49,
+        48
+      ],
+      "cadrage_css": "49% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 31.8,
+        "bruit": 0.73,
+        "compression": 1.11,
+        "faible": true,
+        "raisons": [
+          "800 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "36961d1d63cf9f47",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "martyre-st-sebastien-3.jpg",
+      "nom": "martyre-st-sebastien-3",
+      "drapeau": "autre",
+      "largeur": 800,
+      "hauteur": 520,
+      "ratio": "1.54",
+      "ratio_valeur": 1.538,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 101829,
+      "transparence": false,
+      "sujet": {
+        "x": 30.6,
+        "y": 14.8,
+        "l": 69.4,
+        "h": 80.1,
+        "source": "visage"
+      },
+      "visages": 4,
+      "cadrage": [
+        67,
+        53
+      ],
+      "cadrage_css": "67% 53%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "haut",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.03,
+          "ton": "sombre",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.8
+        }
+      ],
+      "qualite": {
+        "nettete": 44.8,
+        "bruit": 1.23,
+        "compression": 1.07,
+        "faible": true,
+        "raisons": [
+          "800 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b31e8e8e81361351",
+      "drapeaux": [
+        "autre",
+        "4 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "baissant-eau-2.jpg",
+      "nom": "baissant-eau-2",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 428,
+      "ratio": "3:2",
+      "ratio_valeur": 1.495,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 155392,
+      "transparence": false,
+      "sujet": {
+        "x": 12.6,
+        "y": 0,
+        "l": 84,
+        "h": 71.2,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        55,
+        34
+      ],
+      "cadrage_css": "55% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 48.2,
+        "bruit": 1.77,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2d6d6496d2db5b5a",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "vous-juger.jpg",
+      "nom": "vous-juger",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 510652,
+      "transparence": false,
+      "sujet": {
+        "x": 4.7,
+        "y": 18.2,
+        "l": 78.3,
+        "h": 80.9,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        43,
+        39
+      ],
+      "cadrage_css": "43% 39%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.71
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 47,
+        "bruit": 1.24,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "97f3a3a6bba36b62",
+      "drapeaux": [
+        "autre",
+        "3 visages"
+      ]
+    },
+    {
+      "fichier": "vous-juger-2.jpg",
+      "nom": "vous-juger-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1019739,
+      "transparence": false,
+      "sujet": {
+        "x": 2.6,
+        "y": 31.2,
+        "l": 72.1,
+        "h": 58.5,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        49
+      ],
+      "cadrage_css": "39% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 70.8,
+        "bruit": 2.71,
+        "compression": 1.14,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "6ff4d6e3d292d3c7",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "football-arme-kgb.jpg",
+      "nom": "football-arme-kgb",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 972342,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 26.5,
+        "l": 88.7,
+        "h": 73,
+        "source": "corps"
+      },
+      "visages": 4,
+      "cadrage": [
+        52,
+        48
+      ],
+      "cadrage_css": "52% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.18,
+          "ton": "clair",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.87
+        }
+      ],
+      "qualite": {
+        "nettete": 126.1,
+        "bruit": 2.08,
+        "compression": 1.09,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c9e15359595b5a5a",
+      "drapeaux": [
+        "autre",
+        "4 visages"
+      ]
+    },
+    {
+      "fichier": "printemps-sous-surveillance.jpg",
+      "nom": "printemps-sous-surveillance",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 365871,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 27.9,
+        "l": 22.1,
+        "h": 25,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        40
+      ],
+      "cadrage_css": "49% 40%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 13.9,
+        "bruit": 0.56,
+        "compression": 1.37,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f8eccc8494cce4ec",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "printemps-sous-surveillance-2.jpg",
+      "nom": "printemps-sous-surveillance-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 569744,
+      "transparence": false,
+      "sujet": {
+        "x": 1.5,
+        "y": 0,
+        "l": 87.6,
+        "h": 72.6,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        45,
+        38
+      ],
+      "cadrage_css": "45% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "sombre",
+          "recouvre_sujet": 0.7
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        }
+      ],
+      "qualite": {
+        "nettete": 29.5,
+        "bruit": 0.93,
+        "compression": 1.21,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "9a46ccc96b595954",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "printemps-sous-surveillance-3.jpg",
+      "nom": "printemps-sous-surveillance-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 801307,
+      "transparence": false,
+      "sujet": {
+        "x": 35.3,
+        "y": 36.8,
+        "l": 41.2,
+        "h": 30.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        53
+      ],
+      "cadrage_css": "56% 53%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 69.2,
+        "bruit": 1.64,
+        "compression": 1.11,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b9e8f4f0c2532387",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "printemps-sous-surveillance-4.jpg",
+      "nom": "printemps-sous-surveillance-4",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 798754,
+      "transparence": false,
+      "sujet": {
+        "x": 7.3,
+        "y": 11.1,
+        "l": 52.7,
+        "h": 88.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        44
+      ],
+      "cadrage_css": "39% 44%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.53
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.73
+        }
+      ],
+      "qualite": {
+        "nettete": 70.5,
+        "bruit": 1.5,
+        "compression": 1.11,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "16941949e1a609cc",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "printemps-sous-surveillance-5.jpg",
+      "nom": "printemps-sous-surveillance-5",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1289,
+      "ratio": "1.55",
+      "ratio_valeur": 1.552,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 506230,
+      "transparence": false,
+      "sujet": {
+        "x": 13.1,
+        "y": 0,
+        "l": 54.8,
+        "h": 90.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        40,
+        44
+      ],
+      "cadrage_css": "40% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.61
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "haut",
+          "score": 0.12,
+          "ton": "sombre",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 23.7,
+        "bruit": 1.44,
+        "compression": 1.29,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "ececec6c66e6a6ca",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "vous-juger-3.jpg",
+      "nom": "vous-juger-3",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 779774,
+      "transparence": false,
+      "sujet": {
+        "x": 23.2,
+        "y": 27.8,
+        "l": 31.3,
+        "h": 66.8,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        39,
+        48
+      ],
+      "cadrage_css": "39% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "gauche",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 65.4,
+        "bruit": 1.7,
+        "compression": 1.12,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b6991d8c9c0bce9d",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "peau-premier-cameraman-guerre.jpg",
+      "nom": "peau-premier-cameraman-guerre",
+      "drapeau": "lieu",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 248290,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 16.7,
+        "l": 79.7,
+        "h": 80.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        53
+      ],
+      "cadrage_css": "50% 53%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.8
+        }
+      ],
+      "qualite": {
+        "nettete": 7.4,
+        "bruit": 0.44,
+        "compression": 1.56,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d8f0fc9e9bdef236",
+      "drapeaux": [
+        "lieu",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "aviation-heritage-14-18.jpg",
+      "nom": "aviation-heritage-14-18",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 208778,
+      "transparence": false,
+      "sujet": {
+        "x": 51.5,
+        "y": 29.4,
+        "l": 22.1,
+        "h": 26.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        43
+      ],
+      "cadrage_css": "63% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 11,
+        "bruit": 0.43,
+        "compression": 1.35,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "68e0d0c44959b170",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "avdj1.jpg",
+      "nom": "avdj1",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1073275,
+      "transparence": false,
+      "sujet": {
+        "x": 11.8,
+        "y": 25,
+        "l": 72.1,
+        "h": 51.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        57
+      ],
+      "cadrage_css": "47% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 29.2,
+        "bruit": 0.53,
+        "compression": 0.99,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c4ccccccc4cccdae",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "balel4.jpg",
+      "nom": "balel4",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 136344,
+      "transparence": false,
+      "sujet": {
+        "x": 0.1,
+        "y": 0.3,
+        "l": 33.4,
+        "h": 98.8,
+        "source": "corps"
+      },
+      "visages": 3,
+      "cadrage": [
+        73,
+        36
+      ],
+      "cadrage_css": "73% 36%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "bas",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.33
+        }
+      ],
+      "qualite": {
+        "nettete": 15.1,
+        "bruit": 0.37,
+        "compression": 1.58,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e8eae8e8e87272f2",
+      "drapeaux": [
+        "autre",
+        "3 visages",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "babel5.jpg",
+      "nom": "babel5",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 161589,
+      "transparence": false,
+      "sujet": {
+        "x": 27.1,
+        "y": 5.7,
+        "l": 24.3,
+        "h": 93.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        35,
+        33
+      ],
+      "cadrage_css": "35% 33%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "bas",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 18.1,
+        "bruit": 0.41,
+        "compression": 1.5,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "33131f1a1a5adadb",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "dernier-secret-yalta.jpg",
+      "nom": "dernier-secret-yalta",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 1468584,
+      "transparence": false,
+      "sujet": {
+        "x": 47.9,
+        "y": 22,
+        "l": 10.2,
+        "h": 54.2,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        55,
+        35
+      ],
+      "cadrage_css": "55% 35%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 56.3,
+        "bruit": 2.01,
+        "compression": 1.23,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "eccce4662dcbdfd6",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "football-arme-kgb-2.jpg",
+      "nom": "football-arme-kgb-2",
+      "drapeau": "autre",
+      "largeur": 1396,
+      "hauteur": 947,
+      "ratio": "3:2",
+      "ratio_valeur": 1.474,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 291460,
+      "transparence": false,
+      "sujet": {
+        "x": 27.9,
+        "y": 17.6,
+        "l": 50,
+        "h": 60.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        51,
+        49
+      ],
+      "cadrage_css": "51% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 60,
+        "bruit": 2.02,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "244252583279e0b1",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "amoureux-marianne.jpg",
+      "nom": "amoureux-marianne",
+      "drapeau": "autre",
+      "largeur": 1200,
+      "hauteur": 675,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 80825,
+      "transparence": false,
+      "sujet": {
+        "x": 22.4,
+        "y": 0,
+        "l": 34.1,
+        "h": 64.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        39,
+        23
+      ],
+      "cadrage_css": "39% 23%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.38,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 12.2,
+        "bruit": 0.49,
+        "compression": 1.37,
+        "faible": true,
+        "raisons": [
+          "1200 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "marque",
+        "a_verifier": true,
+        "texte": "© cybex",
+        "blocs": 1,
+        "surface": 0.4,
+        "details": [
+          {
+            "texte": "© cybex",
+            "niveau": "marque"
+          }
+        ]
+      },
+      "empreinte": "3825d49989492434",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "filigrane ou marque"
+      ]
+    },
+    {
+      "fichier": "babel1.jpg",
+      "nom": "babel1",
+      "drapeau": "autre",
+      "largeur": 1180,
+      "hauteur": 663,
+      "ratio": "16:9",
+      "ratio_valeur": 1.78,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 99137,
+      "transparence": false,
+      "sujet": {
+        "x": 15.3,
+        "y": 10,
+        "l": 77.1,
+        "h": 90,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        56,
+        43
+      ],
+      "cadrage_css": "56% 43%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.55
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.56
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.73
+        },
+        {
+          "cote": "bas",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.77
+        }
+      ],
+      "qualite": {
+        "nettete": 15.7,
+        "bruit": 0.58,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1180 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "af676d25393b3939",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "quand-france-sauve-boat.jpg",
+      "nom": "quand-france-sauve-boat",
+      "drapeau": "autre",
+      "largeur": 1160,
+      "hauteur": 500,
+      "ratio": "21:9",
+      "ratio_valeur": 2.32,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 31154,
+      "transparence": false,
+      "sujet": {
+        "x": 18.4,
+        "y": 25.2,
+        "l": 67,
+        "h": 38.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        45
+      ],
+      "cadrage_css": "47% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0.21
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        }
+      ],
+      "qualite": {
+        "nettete": 13.6,
+        "bruit": 0.43,
+        "compression": 0.92,
+        "faible": true,
+        "raisons": [
+          "1160 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fc7e131cdcd319bc",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "amoureux-marianne-2.jpg",
+      "nom": "amoureux-marianne-2",
+      "drapeau": "autre",
+      "largeur": 930,
+      "hauteur": 620,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 76708,
+      "transparence": false,
+      "sujet": {
+        "x": 20.1,
+        "y": 31.2,
+        "l": 18.4,
+        "h": 44.2,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        44,
+        42
+      ],
+      "cadrage_css": "44% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 36.5,
+        "bruit": 0.81,
+        "compression": 1.18,
+        "faible": true,
+        "raisons": [
+          "930 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c890924ad6a60efc",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "dernier-secret-yalta-2.jpg",
+      "nom": "dernier-secret-yalta-2",
+      "drapeau": "autre",
+      "largeur": 940,
+      "hauteur": 530,
+      "ratio": "16:9",
+      "ratio_valeur": 1.774,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 85600,
+      "transparence": false,
+      "sujet": {
+        "x": 29.7,
+        "y": 51.1,
+        "l": 11.5,
+        "h": 31.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        36,
+        60
+      ],
+      "cadrage_css": "36% 60%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 37,
+        "bruit": 1.01,
+        "compression": 1.13,
+        "faible": true,
+        "raisons": [
+          "940 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "ceecb8d89e94d85f",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "guerre-plein-ciel.jpg",
+      "nom": "guerre-plein-ciel",
+      "drapeau": "autre",
+      "largeur": 805,
+      "hauteur": 453,
+      "ratio": "16:9",
+      "ratio_valeur": 1.777,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 51133,
+      "transparence": false,
+      "sujet": {
+        "x": 38.6,
+        "y": 21.3,
+        "l": 36.1,
+        "h": 78.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        56,
+        47
+      ],
+      "cadrage_css": "56% 47%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.36,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "moyen",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        }
+      ],
+      "qualite": {
+        "nettete": 27.3,
+        "bruit": 0.94,
+        "compression": 1.22,
+        "faible": true,
+        "raisons": [
+          "805 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e2e6d696c6460616",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "avdj4.jpg",
+      "nom": "avdj4",
+      "drapeau": "autre",
+      "largeur": 768,
+      "hauteur": 432,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 120664,
+      "transparence": false,
+      "sujet": {
+        "x": 60.4,
+        "y": 21.3,
+        "l": 38,
+        "h": 78.4,
+        "source": "corps"
+      },
+      "visages": 7,
+      "cadrage": [
+        46,
+        43
+      ],
+      "cadrage_css": "46% 43%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "bas",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.74
+        }
+      ],
+      "qualite": {
+        "nettete": 13.4,
+        "bruit": 0.56,
+        "compression": 1.27,
+        "faible": true,
+        "raisons": [
+          "768 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e3e3c351737a7c7c",
+      "drapeaux": [
+        "autre",
+        "7 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "avdj2.jpg",
+      "nom": "avdj2",
+      "drapeau": "autre",
+      "largeur": 768,
+      "hauteur": 432,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 109772,
+      "transparence": false,
+      "sujet": {
+        "x": 19.3,
+        "y": 6.9,
+        "l": 25.5,
+        "h": 91.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        30,
+        29
+      ],
+      "cadrage_css": "30% 29%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 23.4,
+        "bruit": 0.49,
+        "compression": 1.22,
+        "faible": true,
+        "raisons": [
+          "768 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "6e2e2e1d3c9e9e9e",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "code-origami.jpg",
+      "nom": "code-origami",
+      "drapeau": "autre",
+      "largeur": 700,
+      "hauteur": 394,
+      "ratio": "16:9",
+      "ratio_valeur": 1.777,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 35385,
+      "transparence": false,
+      "sujet": {
+        "x": 43.9,
+        "y": 4.9,
+        "l": 33,
+        "h": 62.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        38
+      ],
+      "cadrage_css": "60% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 31.7,
+        "bruit": 0.45,
+        "compression": 1.33,
+        "faible": true,
+        "raisons": [
+          "700 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "03637a7b49197553",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "amoureux-marianne-3.jpg",
+      "nom": "amoureux-marianne-3",
+      "drapeau": "autre",
+      "largeur": 600,
+      "hauteur": 400,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 28236,
+      "transparence": false,
+      "sujet": {
+        "x": 32.3,
+        "y": 0,
+        "l": 50.8,
+        "h": 81.5,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        58,
+        33
+      ],
+      "cadrage_css": "58% 33%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.38,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        }
+      ],
+      "qualite": {
+        "nettete": 14.7,
+        "bruit": 0.58,
+        "compression": 1.25,
+        "faible": true,
+        "raisons": [
+          "600 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Corina lil",
+        "blocs": 1,
+        "surface": 0.4,
+        "details": [
+          {
+            "texte": "Corina lil",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "accbc320a48692a6",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "printemps-sous-surveillance-6.jpg",
+      "nom": "printemps-sous-surveillance-6",
+      "drapeau": "autre",
+      "largeur": 623,
+      "hauteur": 381,
+      "ratio": "16:10",
+      "ratio_valeur": 1.635,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 225812,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 27.9,
+        "l": 55.9,
+        "h": 45.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        51
+      ],
+      "cadrage_css": "54% 51%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "droite",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 45.9,
+        "bruit": 1.07,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "623 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9ded7555d5d4dcd4",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "printemps-sous-surveillance-7.jpg",
+      "nom": "printemps-sous-surveillance-7",
+      "drapeau": "autre",
+      "largeur": 641,
+      "hauteur": 324,
+      "ratio": "2:1",
+      "ratio_valeur": 1.978,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 27415,
+      "transparence": false,
+      "sujet": {
+        "x": 46.7,
+        "y": 22.7,
+        "l": 43.4,
+        "h": 73.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        66,
+        53
+      ],
+      "cadrage_css": "66% 53%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.71,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.55
+        }
+      ],
+      "qualite": {
+        "nettete": 17.7,
+        "bruit": 0.47,
+        "compression": 1.26,
+        "faible": true,
+        "raisons": [
+          "641 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "1a194c529b5a5c9c",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "corbis-0000170546-003-1728x800.jpg",
+      "nom": "corbis-0000170546-003-1728x800",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 296,
+      "ratio": "2.16",
+      "ratio_valeur": 2.162,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 50611,
+      "transparence": false,
+      "sujet": {
+        "x": 39.5,
+        "y": 17.4,
+        "l": 30.2,
+        "h": 65.5,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        55,
+        47
+      ],
+      "cadrage_css": "55% 47%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "haut",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "bas",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        }
+      ],
+      "qualite": {
+        "nettete": 41.3,
+        "bruit": 1.78,
+        "compression": 1.12,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "494d4d5559755969",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "printemps-sous-surveillance-8.jpg",
+      "nom": "printemps-sous-surveillance-8",
+      "drapeau": "autre",
+      "largeur": 600,
+      "hauteur": 300,
+      "ratio": "2:1",
+      "ratio_valeur": 2,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 71822,
+      "transparence": false,
+      "sujet": {
+        "x": 35.5,
+        "y": 0,
+        "l": 40.3,
+        "h": 100,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        37
+      ],
+      "cadrage_css": "54% 37%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.78,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.53,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 12.7,
+        "bruit": 0.52,
+        "compression": 1.03,
+        "faible": true,
+        "raisons": [
+          "600 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "arta · 1) 13.1",
+        "blocs": 2,
+        "surface": 7.1,
+        "details": [
+          {
+            "texte": "arta",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1) 13.1",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "6262a48484e6ac6c",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "printemps-sous-surveillance-9.jpg",
+      "nom": "printemps-sous-surveillance-9",
+      "drapeau": "autre",
+      "largeur": 450,
+      "hauteur": 255,
+      "ratio": "16:9",
+      "ratio_valeur": 1.765,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 25771,
+      "transparence": false,
+      "sujet": {
+        "x": 34,
+        "y": 16.4,
+        "l": 31.3,
+        "h": 32,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        36
+      ],
+      "cadrage_css": "48% 36%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        }
+      ],
+      "qualite": {
+        "nettete": 23.7,
+        "bruit": 1.03,
+        "compression": 1.19,
+        "faible": true,
+        "raisons": [
+          "450 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "fecebc256148f2f6",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-5.jpg",
+      "nom": "emmanuel-roy-5",
+      "drapeau": "autre",
+      "largeur": 1127,
+      "hauteur": 1130,
+      "ratio": "1:1",
+      "ratio_valeur": 0.997,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 138136,
+      "transparence": false,
+      "sujet": {
+        "x": 30.5,
+        "y": 15.5,
+        "l": 51.5,
+        "h": 71.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        50
+      ],
+      "cadrage_css": "54% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.74,
+          "ton": "clair",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "haut",
+          "score": 0.69,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.66,
+          "ton": "clair",
+          "recouvre_sujet": 0.33
+        },
+        {
+          "cote": "droite",
+          "score": 0.6,
+          "ton": "clair",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 23.6,
+        "bruit": 0.17,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "1127 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "ais · CONS",
+        "blocs": 2,
+        "surface": 3.9,
+        "details": [
+          {
+            "texte": "ais",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONS",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "10a647572b964d02",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme gauche/haut/bas"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-6.jpg",
+      "nom": "emmanuel-roy-6",
+      "drapeau": "autre",
+      "largeur": 735,
+      "hauteur": 735,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 81464,
+      "transparence": false,
+      "sujet": {
+        "x": 36.8,
+        "y": 22.1,
+        "l": 23.5,
+        "h": 45.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        45
+      ],
+      "cadrage_css": "49% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.46,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 22.3,
+        "bruit": 1.24,
+        "compression": 1.36,
+        "faible": true,
+        "raisons": [
+          "735 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9bbbbcde1ebf9fdb",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-7.jpg",
+      "nom": "emmanuel-roy-7",
+      "drapeau": "autre",
+      "largeur": 464,
+      "hauteur": 599,
+      "ratio": "0.77",
+      "ratio_valeur": 0.775,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 293172,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 39.7,
+        "l": 17.6,
+        "h": 17.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        16,
+        49
+      ],
+      "cadrage_css": "16% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 73,
+        "bruit": 1.8,
+        "compression": 1.1,
+        "faible": true,
+        "raisons": [
+          "464 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "1b86eebbbb06ee7e",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "valrhona-singular-story.jpg",
+      "nom": "valrhona-singular-story",
+      "drapeau": "autre",
+      "largeur": 1000,
+      "hauteur": 750,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 163076,
+      "transparence": false,
+      "sujet": {
+        "x": 21,
+        "y": 2,
+        "l": 26.3,
+        "h": 98,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        36
+      ],
+      "cadrage_css": "60% 36%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "gauche",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        }
+      ],
+      "qualite": {
+        "nettete": 51.8,
+        "bruit": 0.86,
+        "compression": 1.08,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "b1952d252c9c9486",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "valrhona-singular-story-2.jpg",
+      "nom": "valrhona-singular-story-2",
+      "drapeau": "autre",
+      "largeur": 1000,
+      "hauteur": 750,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 155904,
+      "transparence": false,
+      "sujet": {
+        "x": 11,
+        "y": 45.1,
+        "l": 40.2,
+        "h": 54.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        35,
+        65
+      ],
+      "cadrage_css": "35% 65%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "bas",
+          "score": 0.13,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        }
+      ],
+      "qualite": {
+        "nettete": 24.8,
+        "bruit": 0.87,
+        "compression": 1.23,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "63233323e3c1e169",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "valrhona-singular-story-3.jpg",
+      "nom": "valrhona-singular-story-3",
+      "drapeau": "autre",
+      "largeur": 1000,
+      "hauteur": 750,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 236279,
+      "transparence": false,
+      "sujet": {
+        "x": 5.8,
+        "y": 29.5,
+        "l": 64.4,
+        "h": 69.7,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        38,
+        50
+      ],
+      "cadrage_css": "38% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.54,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.18
+        },
+        {
+          "cote": "bas",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 58.6,
+        "bruit": 1.56,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "4b4a113636535d5d",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "valrhona-singular-story-4.jpg",
+      "nom": "valrhona-singular-story-4",
+      "drapeau": "autre",
+      "largeur": 1000,
+      "hauteur": 652,
+      "ratio": "3:2",
+      "ratio_valeur": 1.534,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 178872,
+      "transparence": false,
+      "sujet": {
+        "x": 25.6,
+        "y": 1.8,
+        "l": 31.2,
+        "h": 46.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        37
+      ],
+      "cadrage_css": "49% 37%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 50.9,
+        "bruit": 0.76,
+        "compression": 1.18,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Chantelle",
+        "blocs": 1,
+        "surface": 0.8,
+        "details": [
+          {
+            "texte": "Chantelle",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "8a8e8e9e9eb2e0e6",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "valrhona-singular-story-5.jpg",
+      "nom": "valrhona-singular-story-5",
+      "drapeau": "autre",
+      "largeur": 1034,
+      "hauteur": 600,
+      "ratio": "1.72",
+      "ratio_valeur": 1.723,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 348089,
+      "transparence": false,
+      "sujet": {
+        "x": 51.7,
+        "y": 15.3,
+        "l": 12.8,
+        "h": 29,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        58,
+        28
+      ],
+      "cadrage_css": "58% 28%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.76,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        }
+      ],
+      "qualite": {
+        "nettete": 28.7,
+        "bruit": 0.78,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "1034 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f9b8b8bcfc78fc4c",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "valrhona-singular-story-6.jpg",
+      "nom": "valrhona-singular-story-6",
+      "drapeau": "autre",
+      "largeur": 600,
+      "hauteur": 600,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 35696,
+      "transparence": false,
+      "sujet": {
+        "x": 6.7,
+        "y": 29.3,
+        "l": 93.3,
+        "h": 61.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        62
+      ],
+      "cadrage_css": "56% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "clair",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "clair",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0.14,
+          "ton": "clair",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.69
+        }
+      ],
+      "qualite": {
+        "nettete": 59.7,
+        "bruit": 0.47,
+        "compression": 0.97,
+        "faible": true,
+        "raisons": [
+          "600 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "48746acfcd4d7960",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "valrhona-singular-story-7.jpg",
+      "nom": "valrhona-singular-story-7",
+      "drapeau": "autre",
+      "largeur": 770,
+      "hauteur": 450,
+      "ratio": "1.71",
+      "ratio_valeur": 1.711,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 80747,
+      "transparence": false,
+      "sujet": {
+        "x": 12.4,
+        "y": 4,
+        "l": 86.2,
+        "h": 68,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        40
+      ],
+      "cadrage_css": "53% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.76
+        }
+      ],
+      "qualite": {
+        "nettete": 34.3,
+        "bruit": 1.42,
+        "compression": 1.25,
+        "faible": true,
+        "raisons": [
+          "770 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "VALRHONA",
+        "blocs": 1,
+        "surface": 36.2,
+        "details": [
+          {
+            "texte": "VALRHONA",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "939debc4596724b6",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "valrhona-singular-story-8.jpg",
+      "nom": "valrhona-singular-story-8",
+      "drapeau": "autre",
+      "largeur": 851,
+      "hauteur": 315,
+      "ratio": "2.7",
+      "ratio_valeur": 2.702,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 30250,
+      "transparence": false,
+      "sujet": {
+        "x": 9.3,
+        "y": 14.4,
+        "l": 80.6,
+        "h": 77.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        48
+      ],
+      "cadrage_css": "45% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.1,
+          "ton": "clair",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.6
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 50.1,
+        "bruit": 0.46,
+        "compression": 1.22,
+        "faible": true,
+        "raisons": [
+          "851 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "la passion du jouet",
+        "blocs": 1,
+        "surface": 5,
+        "details": [
+          {
+            "texte": "la passion du jouet",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0c0f1b79690b2b2b",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "valrhona-singular-story-9.jpg",
+      "nom": "valrhona-singular-story-9",
+      "drapeau": "autre",
+      "largeur": 624,
+      "hauteur": 248,
+      "ratio": "2.52",
+      "ratio_valeur": 2.516,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 82154,
+      "transparence": false,
+      "sujet": {
+        "x": 2.1,
+        "y": 10,
+        "l": 82.3,
+        "h": 69.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        42,
+        39
+      ],
+      "cadrage_css": "42% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.58,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.09,
+          "ton": "clair",
+          "recouvre_sujet": 0.42
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "clair",
+          "recouvre_sujet": 0.66
+        },
+        {
+          "cote": "haut",
+          "score": 0.01,
+          "ton": "clair",
+          "recouvre_sujet": 0.59
+        }
+      ],
+      "qualite": {
+        "nettete": 39.5,
+        "bruit": 0.3,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "624 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "ACTEON",
+        "blocs": 1,
+        "surface": 35.8,
+        "details": [
+          {
+            "texte": "ACTEON",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "600bb5b493733898",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "ar-mor-atav.jpg",
+      "nom": "ar-mor-atav",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 263816,
+      "transparence": false,
+      "sujet": {
+        "x": 8.8,
+        "y": 5.3,
+        "l": 80.7,
+        "h": 79.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        52
+      ],
+      "cadrage_css": "49% 52%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "gauche",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "haut",
+          "score": 0.34,
+          "ton": "sombre",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 20.8,
+        "bruit": 0.35,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "TITA PRODUCTIONS a ginnig · ME ZO GANET · E KREIZ AR MOR · SUIS · MILIEU DE LA MER · gant EMMANUEL ROY · UN FILM REALISÉ PAR EMMANUEL ROY, CO-PRODUIT PAR TITA P",
+        "blocs": 13,
+        "surface": 10.9,
+        "details": [
+          {
+            "texte": "TITA PRODUCTIONS a ginnig",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ME ZO GANET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "E KREIZ AR MOR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SUIS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MILIEU DE LA MER",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "gant EMMANUEL ROY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "UN FILM REALISÉ PAR EMMANUEL ROY, CO-PRODUIT PAR TITA PRODUCTIONS,",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FRANCE 3 BRETAGNE ET IFREMER, AVEC LE SOUTIEN DE LA RÉGION BRETAGNE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "IIFA •3m",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ifremer",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CONCO",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ANGOA",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "61d4b2b6e870cc64",
+      "drapeaux": [
+        "autre",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "avel-o-blev.jpg",
+      "nom": "avel-o-blev",
+      "drapeau": "autre",
+      "largeur": 1334,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 734059,
+      "transparence": false,
+      "sujet": {
+        "x": 9.5,
+        "y": 0,
+        "l": 79.6,
+        "h": 56.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        25
+      ],
+      "cadrage_css": "49% 25%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.43
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "clair",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.8
+        }
+      ],
+      "qualite": {
+        "nettete": 82.1,
+        "bruit": 2.13,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "MOR · ATAV · EMMANUEL ROY · CANT TIFENN LINEATTE HA MARIE KERMAREC · • HERMANN DECKOUS, AZILIZ BOURGES, LOEIZA BEAUVIR, JAKEZ ANDRÉ, TONY FORICHEUR, AR STROLLAD",
+        "blocs": 12,
+        "surface": 26,
+        "details": [
+          {
+            "texte": "MOR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ATAV",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "EMMANUEL ROY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "CANT TIFENN LINEATTE HA MARIE KERMAREC",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "• HERMANN DECKOUS, AZILIZ BOURGES, LOEIZA BEAUVIR, JAKEZ ANDRÉ, TONY FORICHEUR, AR STROLLAD RHAPSOLDYA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PRODUEREZ: ANNA LINCOLN, SKRIDAOZER: EMMANUEL ROY, SKOAZELLEREZ WAR AR SEVENIN: MAI LINCOLN SKRIPTOUREZ: CHRISTEL GARRY",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "RENER AR SKEUDENNIN: FABRICE RICHARD PENNSONDAPER: JULIEN ABGRALL, KINKLOUREZ: NOÉMIE BOIVIN DILHATAEREZ: MARIE ROSPABE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DREMMLIVOUREZ JOSIANE QUILLIVIC FRAMMEREZ: ANAÏS LEROUX, SONVESKEREZ CORINNE GIGON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SONEREZH GANT DOUR LE POTTIER QUARTET",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PRODUET GANT KALANNA KENBRODUET GANT TÉBÉO, TÉBÉSUD HA TVR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "GANT SOUTEN RANNVRO BREIZH HA DEPARTAMANT PENN-AR-BED, WAR-HANTER GANT AR CNG",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DESIGN: NATHA LIE ROSE RIOU",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0fb633332f0f3713",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-8.jpg",
+      "nom": "emmanuel-roy-8",
+      "drapeau": "autre",
+      "largeur": 1240,
+      "hauteur": 1748,
+      "ratio": "0.71",
+      "ratio_valeur": 0.709,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 522566,
+      "transparence": false,
+      "sujet": {
+        "x": 44,
+        "y": 37.5,
+        "l": 27.5,
+        "h": 25.8,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        58,
+        49
+      ],
+      "cadrage_css": "58% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.38,
+          "ton": "clair",
+          "recouvre_sujet": 0.07
+        }
+      ],
+      "qualite": {
+        "nettete": 37.9,
+        "bruit": 0.27,
+        "compression": 0.99,
+        "faible": true,
+        "raisons": [
+          "1240 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Avel en · en o · o (ger",
+        "blocs": 3,
+        "surface": 10.3,
+        "details": [
+          {
+            "texte": "Avel en",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "en o",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "o (ger",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "6cce0e9b124ea4d8",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "copyright-josiane-quillivic-christel.jpg",
+      "nom": "copyright-josiane-quillivic-christel",
+      "drapeau": "autre",
+      "largeur": 690,
+      "hauteur": 1024,
+      "ratio": "2:3",
+      "ratio_valeur": 0.674,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 197809,
+      "transparence": false,
+      "sujet": {
+        "x": 41.3,
+        "y": 9.5,
+        "l": 32.6,
+        "h": 40.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        27
+      ],
+      "cadrage_css": "56% 27%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        }
+      ],
+      "qualite": {
+        "nettete": 41.8,
+        "bruit": 1.11,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "690 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "4Oe FESTIVAL DOUARNENEZ GOUEL AR · de CINEMA · FILMOU · 18 - 26 ABû: · A VIZ EOST · 2017 · festival-douarnenez.com - 02 98 92 09 21",
+        "blocs": 7,
+        "surface": 8.2,
+        "details": [
+          {
+            "texte": "4Oe FESTIVAL DOUARNENEZ GOUEL AR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "de CINEMA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FILMOU",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "18 - 26 ABû:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A VIZ EOST",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "2017",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "festival-douarnenez.com - 02 98 92 09 21",
+            "niveau": "document"
+          }
+        ]
+      },
+      "empreinte": "472466792d2c1961",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "copyright-josiane-quillivic-christel-2.jpg",
+      "nom": "copyright-josiane-quillivic-christel-2",
+      "drapeau": "autre",
+      "largeur": 620,
+      "hauteur": 858,
+      "ratio": "0.72",
+      "ratio_valeur": 0.723,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 115788,
+      "transparence": false,
+      "sujet": {
+        "x": 50.7,
+        "y": 58.1,
+        "l": 42,
+        "h": 39.4,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        72,
+        70
+      ],
+      "cadrage_css": "72% 70%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "clair",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "bas",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 59.3,
+        "bruit": 0.87,
+        "compression": 1.06,
+        "faible": true,
+        "raisons": [
+          "620 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "FILMOÙ FALTAZI · FICTIONS EN BRETON · Ur programm 3 berr-metrad flmet e Breizh · Brezhoneg istitlet e galleg · Emgav gant ar sevener goude ar skignadenn · Progr",
+        "blocs": 8,
+        "surface": 15.1,
+        "details": [
+          {
+            "texte": "FILMOÙ FALTAZI",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FICTIONS EN BRETON",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Ur programm 3 berr-metrad flmet e Breizh",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Brezhoneg istitlet e galleg",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Emgav gant ar sevener goude ar skignadenn",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Programme de 3 courts tournés en Bretagne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Breton sous-titré en français",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Suivi d'une rencontre avec le réalisateur",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "37175e8b25878565",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "document lisible"
+      ]
+    },
+    {
+      "fichier": "tony.jpg",
+      "nom": "tony",
+      "drapeau": "autre",
+      "largeur": 534,
+      "hauteur": 800,
+      "ratio": "2:3",
+      "ratio_valeur": 0.668,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 269778,
+      "transparence": false,
+      "sujet": {
+        "x": 21.8,
+        "y": 24.5,
+        "l": 50.8,
+        "h": 44.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        44
+      ],
+      "cadrage_css": "47% 44%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.75,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.14
+        },
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0.06
+        }
+      ],
+      "qualite": {
+        "nettete": 27,
+        "bruit": 0.94,
+        "compression": 1.05,
+        "faible": true,
+        "raisons": [
+          "534 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e4eff2b16ccecbcd",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "tifenn-hermann.jpg",
+      "nom": "tifenn-hermann",
+      "drapeau": "autre",
+      "largeur": 800,
+      "hauteur": 534,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 319539,
+      "transparence": false,
+      "sujet": {
+        "x": 22.4,
+        "y": 26,
+        "l": 45.8,
+        "h": 73.5,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        48,
+        49
+      ],
+      "cadrage_css": "48% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.58,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.5,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.15,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        }
+      ],
+      "qualite": {
+        "nettete": 35.7,
+        "bruit": 1.8,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "800 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "2282d69692ba7b6b",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "camion.jpg",
+      "nom": "camion",
+      "drapeau": "autre",
+      "largeur": 800,
+      "hauteur": 534,
+      "ratio": "3:2",
+      "ratio_valeur": 1.498,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 425541,
+      "transparence": false,
+      "sujet": {
+        "x": 70.3,
+        "y": 49.7,
+        "l": 11.6,
+        "h": 50.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        60,
+        61
+      ],
+      "cadrage_css": "60% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        }
+      ],
+      "qualite": {
+        "nettete": 67.8,
+        "bruit": 1.69,
+        "compression": 0.95,
+        "faible": true,
+        "raisons": [
+          "800 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "6342c2719195d307",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "copyright-josiane-quillivic-christel-3.jpg",
+      "nom": "copyright-josiane-quillivic-christel-3",
+      "drapeau": "autre",
+      "largeur": 680,
+      "hauteur": 191,
+      "ratio": "3.56",
+      "ratio_valeur": 3.56,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 77179,
+      "transparence": false,
+      "sujet": {
+        "x": 0.8,
+        "y": 14,
+        "l": 82.6,
+        "h": 40.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        34
+      ],
+      "cadrage_css": "46% 34%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 46.4,
+        "bruit": 0.53,
+        "compression": 1.14,
+        "faible": true,
+        "raisons": [
+          "680 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "PRIZIOU 2013 · 21° édition",
+        "blocs": 2,
+        "surface": 36,
+        "details": [
+          {
+            "texte": "PRIZIOU 2013",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "21° édition",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "53a8aca8d92c2e08",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "copyright-josiane-quillivic-christel-4.jpg",
+      "nom": "copyright-josiane-quillivic-christel-4",
+      "drapeau": "autre",
+      "largeur": 599,
+      "hauteur": 215,
+      "ratio": "2.79",
+      "ratio_valeur": 2.786,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 45453,
+      "transparence": false,
+      "sujet": {
+        "x": 23.5,
+        "y": 29.4,
+        "l": 48.5,
+        "h": 29.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        48,
+        43
+      ],
+      "cadrage_css": "48% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.49,
+          "ton": "clair",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 56.8,
+        "bruit": 0.55,
+        "compression": 0.8,
+        "faible": true,
+        "raisons": [
+          "599 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Zom Bretagne · cinéphare",
+        "blocs": 2,
+        "surface": 32.2,
+        "details": [
+          {
+            "texte": "Zom Bretagne",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "cinéphare",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "0a005b4d33330412",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme bas/haut"
+      ]
+    },
+    {
+      "fichier": "avel-o-blev-2.jpg",
+      "nom": "avel-o-blev-2",
+      "drapeau": "autre",
+      "largeur": 1222,
+      "hauteur": 688,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 627672,
+      "transparence": false,
+      "sujet": {
+        "x": 17.2,
+        "y": 55.4,
+        "l": 64.3,
+        "h": 44.4,
+        "source": "corps"
+      },
+      "visages": 4,
+      "cadrage": [
+        53,
+        57
+      ],
+      "cadrage_css": "53% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "gauche",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "bas",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 40.1,
+        "bruit": 1.04,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "1222 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "99c9cc49724e44cc",
+      "drapeaux": [
+        "autre",
+        "4 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-9.jpg",
+      "nom": "emmanuel-roy-9",
+      "drapeau": "autre",
+      "largeur": 1333,
+      "hauteur": 2000,
+      "ratio": "2:3",
+      "ratio_valeur": 0.667,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 269264,
+      "transparence": false,
+      "sujet": {
+        "x": 28.8,
+        "y": 13.2,
+        "l": 51,
+        "h": 44.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        54,
+        32
+      ],
+      "cadrage_css": "54% 32%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "bas",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        }
+      ],
+      "qualite": {
+        "nettete": 22.7,
+        "bruit": 0.61,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "e0c490c00e9f8325",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-10.jpg",
+      "nom": "emmanuel-roy-10",
+      "drapeau": "autre",
+      "largeur": 1047,
+      "hauteur": 694,
+      "ratio": "3:2",
+      "ratio_valeur": 1.509,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 127206,
+      "transparence": false,
+      "sujet": {
+        "x": 42.3,
+        "y": 0,
+        "l": 49.7,
+        "h": 80.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        67,
+        17
+      ],
+      "cadrage_css": "67% 17%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "sombre",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 43.1,
+        "bruit": 0.85,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "1047 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "cd0d09c9d8682899",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-11.jpg",
+      "nom": "emmanuel-roy-11",
+      "drapeau": "autre",
+      "largeur": 717,
+      "hauteur": 718,
+      "ratio": "1:1",
+      "ratio_valeur": 0.999,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 219316,
+      "transparence": false,
+      "sujet": {
+        "x": 12,
+        "y": 13.3,
+        "l": 63.9,
+        "h": 76.5,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        44,
+        36
+      ],
+      "cadrage_css": "44% 36%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0.4
+        },
+        {
+          "cote": "droite",
+          "score": 0.15,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 64.1,
+        "bruit": 2.33,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "717 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e6068b9b37b2a838",
+      "drapeaux": [
+        "autre",
+        "2 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-12.jpg",
+      "nom": "emmanuel-roy-12",
+      "drapeau": "autre",
+      "largeur": 540,
+      "hauteur": 720,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 70680,
+      "transparence": false,
+      "sujet": {
+        "x": 14.7,
+        "y": 33.8,
+        "l": 55.9,
+        "h": 36.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        52
+      ],
+      "cadrage_css": "44% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.79,
+          "ton": "clair",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "clair",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "clair",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "bas",
+          "score": 0.27,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        }
+      ],
+      "qualite": {
+        "nettete": 97.3,
+        "bruit": 1.13,
+        "compression": 1.04,
+        "faible": true,
+        "raisons": [
+          "540 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "document",
+        "a_verifier": true,
+        "texte": "Aziliz Bourges Erwan Cloarec Marion Gwenn · LANN VRAZ · ur film sevenet gant Soazig Daniellou · Nikel ar Vourc'h. Bob Simon. Gall · Lechoisne, Andre Morvan, Ann",
+        "blocs": 10,
+        "surface": 18.1,
+        "details": [
+          {
+            "texte": "Aziliz Bourges Erwan Cloarec Marion Gwenn",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "LANN VRAZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ur film sevenet gant Soazig Daniellou",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Nikel ar Vourc'h. Bob Simon. Gall",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Lechoisne, Andre Morvan, Anna vassal.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Kiet Beyer, Yann-Edern lourdan. Kaou:",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Langoet: Tony Foricheur, Marie Kermarec.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Boudineau, Loeiza Beauvir, Yann Le Corre.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Katanna",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "Tebeo",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "b0facf15d5d4e8c8",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "document lisible",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-13.jpg",
+      "nom": "emmanuel-roy-13",
+      "drapeau": "autre",
+      "largeur": 480,
+      "hauteur": 640,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 111927,
+      "transparence": false,
+      "sujet": {
+        "x": 24.5,
+        "y": 30.1,
+        "l": 47.4,
+        "h": 50,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        48
+      ],
+      "cadrage_css": "49% 48%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "moyen",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "gauche",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 53.7,
+        "bruit": 1.13,
+        "compression": 1.25,
+        "faible": true,
+        "raisons": [
+          "480 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "f0ec8c8cccd4d8f8",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-14.jpg",
+      "nom": "emmanuel-roy-14",
+      "drapeau": "autre",
+      "largeur": 480,
+      "hauteur": 640,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 108337,
+      "transparence": false,
+      "sujet": {
+        "x": 19.7,
+        "y": 50.1,
+        "l": 50.9,
+        "h": 32.6,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        62
+      ],
+      "cadrage_css": "46% 62%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "moyen",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 58.4,
+        "bruit": 0.94,
+        "compression": 1.34,
+        "faible": true,
+        "raisons": [
+          "480 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "LIOUR · SESAME FILMS · ANDES · 22313 · MOS · 1E95",
+        "blocs": 6,
+        "surface": 9.6,
+        "details": [
+          {
+            "texte": "LIOUR",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "SESAME FILMS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ANDES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "22313",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "MOS",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "1E95",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "e0f8f0c8cc86c4e0",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "claude-debussy.jpg",
+      "nom": "claude-debussy",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 395465,
+      "transparence": false,
+      "sujet": {
+        "x": 54.4,
+        "y": 48.5,
+        "l": 14.7,
+        "h": 22.1,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        62,
+        60
+      ],
+      "cadrage_css": "62% 60%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.62,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "bas",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 50.3,
+        "bruit": 1.05,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c848989878784049",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-2.jpg",
+      "nom": "claude-debussy-2",
+      "drapeau": "autre",
+      "largeur": 1126,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 323507,
+      "transparence": false,
+      "sujet": {
+        "x": 47.6,
+        "y": 62.8,
+        "l": 19.4,
+        "h": 19.1,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        57,
+        69
+      ],
+      "cadrage_css": "57% 69%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.72,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 29.1,
+        "bruit": 0.73,
+        "compression": 0.96,
+        "faible": true,
+        "raisons": [
+          "1126 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "707266dc9d98b81e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-3.jpg",
+      "nom": "claude-debussy-3",
+      "drapeau": "autre",
+      "largeur": 1126,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 459516,
+      "transparence": false,
+      "sujet": {
+        "x": 42.3,
+        "y": 24.9,
+        "l": 26,
+        "h": 39.2,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        53,
+        35
+      ],
+      "cadrage_css": "53% 35%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "clair",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "droite",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 50.1,
+        "bruit": 1.54,
+        "compression": 0.97,
+        "faible": true,
+        "raisons": [
+          "1126 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "d3e4ac39d393b3e7",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-4.jpg",
+      "nom": "claude-debussy-4",
+      "drapeau": "autre",
+      "largeur": 1126,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 260646,
+      "transparence": false,
+      "sujet": {
+        "x": 0.2,
+        "y": 31.7,
+        "l": 86,
+        "h": 41.2,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        44,
+        43
+      ],
+      "cadrage_css": "44% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.41
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        }
+      ],
+      "qualite": {
+        "nettete": 22.5,
+        "bruit": 0.52,
+        "compression": 0.94,
+        "faible": true,
+        "raisons": [
+          "1126 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "585c31701ec1788e",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-5.jpg",
+      "nom": "claude-debussy-5",
+      "drapeau": "autre",
+      "largeur": 1126,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 398822,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 63.4,
+        "l": 39.8,
+        "h": 36.2,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        74
+      ],
+      "cadrage_css": "58% 74%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.6,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "bas",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 61.1,
+        "bruit": 0.78,
+        "compression": 0.97,
+        "faible": true,
+        "raisons": [
+          "1126 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "cfcf9f2f8d0fcf8f",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-6.jpg",
+      "nom": "claude-debussy-6",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 340519,
+      "transparence": false,
+      "sujet": {
+        "x": 62.5,
+        "y": 16.3,
+        "l": 16.8,
+        "h": 83.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        71,
+        38
+      ],
+      "cadrage_css": "71% 38%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.62,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "haut",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 38.4,
+        "bruit": 0.69,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "87451d9513d3c3c3",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-7.jpg",
+      "nom": "claude-debussy-7",
+      "drapeau": "autre",
+      "largeur": 1126,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 325255,
+      "transparence": false,
+      "sujet": {
+        "x": 38.1,
+        "y": 33.6,
+        "l": 17.4,
+        "h": 13.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        47,
+        39
+      ],
+      "cadrage_css": "47% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.01
+        }
+      ],
+      "qualite": {
+        "nettete": 33.2,
+        "bruit": 0.74,
+        "compression": 0.96,
+        "faible": true,
+        "raisons": [
+          "1126 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "a4a414541103401d",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-8.jpg",
+      "nom": "claude-debussy-8",
+      "drapeau": "autre",
+      "largeur": 1126,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 276468,
+      "transparence": false,
+      "sujet": {
+        "x": 51.4,
+        "y": 6.2,
+        "l": 47.3,
+        "h": 35.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        75,
+        21
+      ],
+      "cadrage_css": "75% 21%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.42,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "bas",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "gauche",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 25.3,
+        "bruit": 0.55,
+        "compression": 0.93,
+        "faible": true,
+        "raisons": [
+          "1126 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "c1c08d316070a6a2",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-9.jpg",
+      "nom": "claude-debussy-9",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 319183,
+      "transparence": false,
+      "sujet": {
+        "x": 71.1,
+        "y": 16.5,
+        "l": 23.6,
+        "h": 83.3,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        87,
+        42
+      ],
+      "cadrage_css": "87% 42%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.52,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.12
+        },
+        {
+          "cote": "bas",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "droite",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 17.4,
+        "bruit": 0.82,
+        "compression": 1.38,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "96b293d3d2e2c7cc",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-10.jpg",
+      "nom": "claude-debussy-10",
+      "drapeau": "autre",
+      "largeur": 1126,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 247237,
+      "transparence": false,
+      "sujet": {
+        "x": 26.5,
+        "y": 30.9,
+        "l": 32.4,
+        "h": 39.7,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        51
+      ],
+      "cadrage_css": "45% 51%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "droite",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        }
+      ],
+      "qualite": {
+        "nettete": 15,
+        "bruit": 0.57,
+        "compression": 0.92,
+        "faible": true,
+        "raisons": [
+          "1126 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "30349adfcef818c3",
+      "drapeaux": [
+        "autre",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-11.jpg",
+      "nom": "claude-debussy-11",
+      "drapeau": "autre",
+      "largeur": 1126,
+      "hauteur": 2000,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 328846,
+      "transparence": false,
+      "sujet": {
+        "x": 14.9,
+        "y": 62.3,
+        "l": 47.3,
+        "h": 35.1,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        39,
+        77
+      ],
+      "cadrage_css": "39% 77%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.39,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.44
+        },
+        {
+          "cote": "haut",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.22
+        }
+      ],
+      "qualite": {
+        "nettete": 33.9,
+        "bruit": 0.87,
+        "compression": 0.98,
+        "faible": true,
+        "raisons": [
+          "1126 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "8e4e6c31b6f1f151",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-12.jpg",
+      "nom": "claude-debussy-12",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1140,
+      "ratio": "16:9",
+      "ratio_valeur": 1.754,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 345346,
+      "transparence": false,
+      "sujet": {
+        "x": 28.2,
+        "y": 0,
+        "l": 52,
+        "h": 100,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        45,
+        32
+      ],
+      "cadrage_css": "45% 32%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.42,
+          "ton": "moyen",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "droite",
+          "score": 0.37,
+          "ton": "moyen",
+          "recouvre_sujet": 0.51
+        },
+        {
+          "cote": "bas",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "haut",
+          "score": 0.26,
+          "ton": "moyen",
+          "recouvre_sujet": 0.52
+        }
+      ],
+      "qualite": {
+        "nettete": 22.3,
+        "bruit": 0.83,
+        "compression": 1.3,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "Came Amie",
+        "blocs": 1,
+        "surface": 1,
+        "details": [
+          {
+            "texte": "Came Amie",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "4c4c4e666cacceef",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-13.jpg",
+      "nom": "claude-debussy-13",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1134,
+      "ratio": "16:9",
+      "ratio_valeur": 1.764,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 361400,
+      "transparence": false,
+      "sujet": {
+        "x": 20.6,
+        "y": 1.7,
+        "l": 35.4,
+        "h": 97.7,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        42,
+        39
+      ],
+      "cadrage_css": "42% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.25,
+          "ton": "moyen",
+          "recouvre_sujet": 0.34
+        }
+      ],
+      "qualite": {
+        "nettete": 28.8,
+        "bruit": 0.84,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d0584a4a230b1979",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "claude-debussy-14.jpg",
+      "nom": "claude-debussy-14",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1088,
+      "ratio": "1.84",
+      "ratio_valeur": 1.838,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 473482,
+      "transparence": false,
+      "sujet": {
+        "x": 26.6,
+        "y": 36.4,
+        "l": 6.4,
+        "h": 15.4,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        30,
+        43
+      ],
+      "cadrage_css": "30% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.21,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 70.3,
+        "bruit": 1.46,
+        "compression": 1.11,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "361ebcb4dcffdf75",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "hector-berlioz.jpg",
+      "nom": "hector-berlioz",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 370394,
+      "transparence": false,
+      "sujet": {
+        "x": 40.9,
+        "y": 44.9,
+        "l": 7.7,
+        "h": 13.6,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        45,
+        51
+      ],
+      "cadrage_css": "45% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 28.6,
+        "bruit": 0.61,
+        "compression": 1.43,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "59b00f13e062669e",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "hector-berlioz-2.jpg",
+      "nom": "hector-berlioz-2",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 468406,
+      "transparence": false,
+      "sujet": {
+        "x": 11,
+        "y": 0,
+        "l": 44.2,
+        "h": 63,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        33,
+        28
+      ],
+      "cadrage_css": "33% 28%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.43,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.44
+        }
+      ],
+      "qualite": {
+        "nettete": 13.7,
+        "bruit": 0.78,
+        "compression": 1.51,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "9e8cb7f5d7e33fb3",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible"
+      ]
+    },
+    {
+      "fichier": "hector-berlioz-3.jpg",
+      "nom": "hector-berlioz-3",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 884583,
+      "transparence": false,
+      "sujet": {
+        "x": 45.2,
+        "y": 43,
+        "l": 24.2,
+        "h": 23.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        49
+      ],
+      "cadrage_css": "58% 49%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 44.6,
+        "bruit": 2.58,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "8e23a3a2e9c99c9a",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "hector-berlioz-4.jpg",
+      "nom": "hector-berlioz-4",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 755932,
+      "transparence": false,
+      "sujet": {
+        "x": 46.1,
+        "y": 49.6,
+        "l": 44.8,
+        "h": 38.5,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        58,
+        51
+      ],
+      "cadrage_css": "58% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        },
+        {
+          "cote": "bas",
+          "score": 0.25,
+          "ton": "sombre",
+          "recouvre_sujet": 0.3
+        }
+      ],
+      "qualite": {
+        "nettete": 24.9,
+        "bruit": 2.23,
+        "compression": 0.95,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4f6f696b6b0eb939",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "hector-berlioz-5.jpg",
+      "nom": "hector-berlioz-5",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1500,
+      "ratio": "4:3",
+      "ratio_valeur": 1.333,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 691116,
+      "transparence": false,
+      "sujet": {
+        "x": 33.8,
+        "y": 29.9,
+        "l": 10.6,
+        "h": 32.4,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        39,
+        40
+      ],
+      "cadrage_css": "39% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.37,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        }
+      ],
+      "qualite": {
+        "nettete": 28.5,
+        "bruit": 1.55,
+        "compression": 1.24,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c0c2c2d286f2f19b",
+      "drapeaux": [
+        "autre",
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "hector-berlioz-6.jpg",
+      "nom": "hector-berlioz-6",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 467825,
+      "transparence": false,
+      "sujet": {
+        "x": 13.1,
+        "y": 31.3,
+        "l": 21.3,
+        "h": 46,
+        "source": "corps"
+      },
+      "visages": 1,
+      "cadrage": [
+        25,
+        43
+      ],
+      "cadrage_css": "25% 43%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "haut",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        }
+      ],
+      "qualite": {
+        "nettete": 22.9,
+        "bruit": 0.75,
+        "compression": 0.93,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "c39b85c42a4b93a7",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "hector-berlioz-7.jpg",
+      "nom": "hector-berlioz-7",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 376444,
+      "transparence": false,
+      "sujet": {
+        "x": 18.3,
+        "y": 64.6,
+        "l": 27.1,
+        "h": 14.3,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        33,
+        69
+      ],
+      "cadrage_css": "33% 69%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 42.3,
+        "bruit": 0.7,
+        "compression": 0.91,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "2120d2110199d266",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-15.jpg",
+      "nom": "emmanuel-roy-15",
+      "drapeau": "autre",
+      "largeur": 534,
+      "hauteur": 800,
+      "ratio": "2:3",
+      "ratio_valeur": 0.668,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 91215,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0.3,
+        "l": 98.4,
+        "h": 99.8,
+        "source": "visage"
+      },
+      "visages": 8,
+      "cadrage": [
+        44,
+        49
+      ],
+      "cadrage_css": "44% 49%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.98
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.98
+        }
+      ],
+      "qualite": {
+        "nettete": 30.6,
+        "bruit": 1.12,
+        "compression": 1.12,
+        "faible": true,
+        "raisons": [
+          "534 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "0c3a2ab49b8b86e2",
+      "drapeaux": [
+        "autre",
+        "8 visages",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-16.jpg",
+      "nom": "emmanuel-roy-16",
+      "drapeau": "autre",
+      "largeur": 640,
+      "hauteur": 471,
+      "ratio": "4:3",
+      "ratio_valeur": 1.359,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 166254,
+      "transparence": false,
+      "sujet": {
+        "x": 8.4,
+        "y": 7.5,
+        "l": 42.9,
+        "h": 62.3,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        30,
+        41
+      ],
+      "cadrage_css": "30% 41%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "haut",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "gauche",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.49
+        }
+      ],
+      "qualite": {
+        "nettete": 20.2,
+        "bruit": 1.41,
+        "compression": 1.02,
+        "faible": true,
+        "raisons": [
+          "640 px de large"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "80b0b09090b03070",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "petite",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-17.jpg",
+      "nom": "emmanuel-roy-17",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 462648,
+      "transparence": false,
+      "sujet": {
+        "x": 32.1,
+        "y": 42.5,
+        "l": 40.1,
+        "h": 36.5,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        54,
+        55
+      ],
+      "cadrage_css": "54% 55%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.07
+        },
+        {
+          "cote": "droite",
+          "score": 0.31,
+          "ton": "moyen",
+          "recouvre_sujet": 0.11
+        }
+      ],
+      "qualite": {
+        "nettete": 41.1,
+        "bruit": 1.08,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "ec1db1b15e4ecc56",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-18.jpg",
+      "nom": "emmanuel-roy-18",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 530878,
+      "transparence": false,
+      "sujet": {
+        "x": 7.8,
+        "y": 34.1,
+        "l": 85.7,
+        "h": 58.8,
+        "source": "corps"
+      },
+      "visages": 2,
+      "cadrage": [
+        53,
+        49
+      ],
+      "cadrage_css": "53% 49%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.28,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.18,
+          "ton": "moyen",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "gauche",
+          "score": 0.03,
+          "ton": "moyen",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.68
+        }
+      ],
+      "qualite": {
+        "nettete": 42.5,
+        "bruit": 1.19,
+        "compression": 0.97,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "5031425939397830",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-19.jpg",
+      "nom": "emmanuel-roy-19",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 461516,
+      "transparence": false,
+      "sujet": {
+        "x": 14.9,
+        "y": 14.1,
+        "l": 52.6,
+        "h": 85.3,
+        "source": "visage"
+      },
+      "visages": 2,
+      "cadrage": [
+        41,
+        55
+      ],
+      "cadrage_css": "41% 55%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.26,
+          "ton": "sombre",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "gauche",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 14.1,
+        "bruit": 0.81,
+        "compression": 0.9,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "b6f686cec167dc18",
+      "drapeaux": [
+        "autre",
+        "2 visages"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-20.jpg",
+      "nom": "emmanuel-roy-20",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 486157,
+      "transparence": false,
+      "sujet": {
+        "x": 47.4,
+        "y": 1.1,
+        "l": 40.5,
+        "h": 38.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        63,
+        19
+      ],
+      "cadrage_css": "63% 19%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "haut",
+          "score": 0.07,
+          "ton": "clair",
+          "recouvre_sujet": 0.39
+        }
+      ],
+      "qualite": {
+        "nettete": 28.3,
+        "bruit": 1.01,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "a607dbc2232dd9cb",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-21.jpg",
+      "nom": "emmanuel-roy-21",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 660092,
+      "transparence": false,
+      "sujet": {
+        "x": 19.1,
+        "y": 11.8,
+        "l": 52.9,
+        "h": 32.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        28
+      ],
+      "cadrage_css": "46% 28%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.28,
+          "ton": "sombre",
+          "recouvre_sujet": 0.1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.2,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "haut",
+          "score": 0.09,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 43.2,
+        "bruit": 1.7,
+        "compression": 0.94,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "308e063678d6cce4",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-22.jpg",
+      "nom": "emmanuel-roy-22",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 724561,
+      "transparence": false,
+      "sujet": {
+        "x": 38.2,
+        "y": 10.3,
+        "l": 36.8,
+        "h": 52.9,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        56,
+        38
+      ],
+      "cadrage_css": "56% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.21,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "droite",
+          "score": 0.16,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        },
+        {
+          "cote": "haut",
+          "score": 0.14,
+          "ton": "moyen",
+          "recouvre_sujet": 0.26
+        }
+      ],
+      "qualite": {
+        "nettete": 59.8,
+        "bruit": 1.21,
+        "compression": 0.98,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "124d4d6e30a73d0c",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-23.jpg",
+      "nom": "emmanuel-roy-23",
+      "drapeau": "autre",
+      "largeur": 1500,
+      "hauteur": 2000,
+      "ratio": "3:4",
+      "ratio_valeur": 0.75,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 494829,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 16,
+        "l": 82.8,
+        "h": 84,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        45
+      ],
+      "cadrage_css": "52% 45%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "bas",
+          "score": 0.06,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "haut",
+          "score": 0.04,
+          "ton": "moyen",
+          "recouvre_sujet": 0.45
+        },
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.84
+        }
+      ],
+      "qualite": {
+        "nettete": 23.7,
+        "bruit": 0.95,
+        "compression": 0.96,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "porta · brace",
+        "blocs": 2,
+        "surface": 0.1,
+        "details": [
+          {
+            "texte": "porta",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "brace",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "46c7839319716088",
+      "drapeaux": [
+        "autre",
+        "texte décoratif"
+      ]
+    },
+    {
+      "fichier": "emmanuel-roy-24.jpg",
+      "nom": "emmanuel-roy-24",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1126,
+      "ratio": "16:9",
+      "ratio_valeur": 1.776,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 294188,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 27.5,
+        "h": 51.9,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        8,
+        17
+      ],
+      "cadrage_css": "8% 17%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "haut",
+          "score": 0.11,
+          "ton": "moyen",
+          "recouvre_sujet": 0.28
+        }
+      ],
+      "qualite": {
+        "nettete": 26.5,
+        "bruit": 0.63,
+        "compression": 1.05,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "f0d0d09190d19190",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "tubes-hydrophones.jpg",
+      "nom": "tubes-hydrophones",
+      "drapeau": "autre",
+      "largeur": 2000,
+      "hauteur": 1125,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 133833,
+      "transparence": false,
+      "sujet": {
+        "x": 28.2,
+        "y": 14,
+        "l": 44.1,
+        "h": 75.4,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        46
+      ],
+      "cadrage_css": "50% 46%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.75,
+          "ton": "sombre",
+          "recouvre_sujet": 0.23
+        },
+        {
+          "cote": "gauche",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0.22
+        },
+        {
+          "cote": "haut",
+          "score": 0.71,
+          "ton": "sombre",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "bas",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 7.9,
+        "bruit": 0.31,
+        "compression": 1.42,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "d4b269717169b2b0",
+      "drapeaux": [
+        "autre",
+        "calme droite/gauche/haut/bas"
+      ]
+    },
+    {
+      "fichier": "krismen.jpg",
+      "nom": "krismen",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 309496,
+      "transparence": false,
+      "sujet": {
+        "x": 7.4,
+        "y": 0,
+        "l": 82.9,
+        "h": 100,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        47
+      ],
+      "cadrage_css": "49% 47%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.66,
+          "ton": "sombre",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "haut",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        },
+        {
+          "cote": "gauche",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.82
+        },
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        }
+      ],
+      "qualite": {
+        "nettete": 6.1,
+        "bruit": 0.26,
+        "compression": 2.7,
+        "faible": true,
+        "raisons": [
+          "compression visible"
+        ]
+      },
+      "lisible": false,
+      "empreinte": "e06260606060e0f0",
+      "drapeaux": [
+        "autre",
+        "visage",
+        "compression visible",
+        "calme droite"
+      ]
+    },
+    {
+      "fichier": "strange-world.jpg",
+      "nom": "strange-world",
+      "drapeau": "autre",
+      "largeur": 1920,
+      "hauteur": 1080,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 324817,
+      "transparence": false,
+      "sujet": {
+        "x": 22.1,
+        "y": 23.1,
+        "l": 27.2,
+        "h": 44.8,
+        "source": "saillance"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        42
+      ],
+      "cadrage_css": "37% 42%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.88,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.81,
+          "ton": "sombre",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "bas",
+          "score": 0.8,
+          "ton": "sombre",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 36.8,
+        "bruit": 0.25,
+        "compression": 1.38,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "4020686c62410581",
+      "drapeaux": [
+        "autre",
+        "calme droite/haut/bas"
+      ]
+    },
+    {
+      "fichier": "https-video-wixstatic-com.jpg",
+      "nom": "https-video-wixstatic-com",
+      "drapeau": "autre",
+      "largeur": 1280,
+      "hauteur": 853,
+      "ratio": "3:2",
+      "ratio_valeur": 1.501,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 107551,
+      "transparence": false,
+      "sujet": {
+        "x": 22.2,
+        "y": 4.8,
+        "l": 54.1,
+        "h": 86.7,
+        "source": "visage"
+      },
+      "visages": 1,
+      "cadrage": [
+        49,
+        51
+      ],
+      "cadrage_css": "49% 51%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "gauche",
+          "score": 0.27,
+          "ton": "sombre",
+          "recouvre_sujet": 0.39
+        },
+        {
+          "cote": "droite",
+          "score": 0.23,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "bas",
+          "score": 0.16,
+          "ton": "moyen",
+          "recouvre_sujet": 0.41
+        }
+      ],
+      "qualite": {
+        "nettete": 14.6,
+        "bruit": 0.6,
+        "compression": 1.38,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": false,
+      "empreinte": "a6f8d0729989ecf0",
+      "drapeaux": [
+        "autre",
+        "visage"
+      ]
+    },
+    {
+      "fichier": "me-zo-ganet-e.jpg",
+      "nom": "me-zo-ganet-e",
+      "drapeau": "autre",
+      "largeur": 528,
+      "hauteur": 760,
+      "ratio": "0.69",
+      "ratio_valeur": 0.695,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 94471,
+      "transparence": false,
+      "sujet": {
+        "x": 37.9,
+        "y": 39.5,
+        "l": 30.5,
+        "h": 40.1,
+        "source": "corps"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        52
+      ],
+      "cadrage_css": "53% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.29,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.24,
+          "ton": "moyen",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.23,
+          "ton": "moyen",
+          "recouvre_sujet": 0.02
+        },
+        {
+          "cote": "bas",
+          "score": 0.17,
+          "ton": "moyen",
+          "recouvre_sujet": 0.13
+        }
+      ],
+      "qualite": {
+        "nettete": 72.7,
+        "bruit": 1.44,
+        "compression": 1.16,
+        "faible": true,
+        "raisons": [
+          "528 px de large"
+        ]
+      },
+      "lisible": {
+        "niveau": "decoratif",
+        "a_verifier": false,
+        "texte": "eme · ESTYAL DE 4. COULA · DOUARNENEZ · FILMS - DÉBATS - EXPOS - CONCERTS. · PEUPLES ET LUTTES EN GRÈCE · POBLOU HA STOURMOU E GRES · 21-28 AOÛT · A VIZ EOS 202",
+        "blocs": 8,
+        "surface": 13.5,
+        "details": [
+          {
+            "texte": "eme",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "ESTYAL DE 4. COULA",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "DOUARNENEZ",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "FILMS - DÉBATS - EXPOS - CONCERTS.",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "PEUPLES ET LUTTES EN GRÈCE",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "POBLOU HA STOURMOU E GRES",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "21-28 AOÛT",
+            "niveau": "decoratif"
+          },
+          {
+            "texte": "A VIZ EOS 2021",
+            "niveau": "decoratif"
+          }
+        ]
+      },
+      "empreinte": "2c8c8306accccede",
+      "drapeaux": [
+        "autre",
+        "petite",
+        "texte décoratif"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+ "commun": {
+  "navigation": "Navigation principale",
+  "menu": "Menu",
+  "fermer": "Fermer",
+  "langueAutre": "Autre langue",
+  "actionEntete": "Parler d’un tournage",
+  "appeler": "Appeler",
+  "sommaire": "Le site",
+  "confort": "Contact",
+  "retourHaut": "Retour en haut",
+  "maquette": "Maquette de démonstration : le formulaire est simulé, rien n’est envoyé.",
+  "evitement": "Aller au contenu",
+  "mentionIa": "Illustration générée",
+  "pause": "Pause",
+  "lecture": "Lecture",
+  "introLigne": "rener ar skeudenniñ",
+  "metier": "Chef-opérateur de prise de vues",
+  "breton": "rener ar skeudenniñ",
+  "villes": "Rennes · Paris",
+  "legal": "Mentions légales · Politique de confidentialité : à compléter",
+  "ecrire": "Écrire",
+  "ecrireAide": "Adresse à copier",
+  "voirFilm": "Voir le film",
+  "nouvelOnglet": "(nouvel onglet)",
+  "finTitre": "Lakaat war wel",
+  "finTexte": "Mettre en vue, mettre en évidence. Un documentaire, une fiction, un film d’entreprise : parlons de la lumière qu’il demande.",
+  "finBouton": "Parler d’un tournage",
+  "finAppel": "ou appeler le",
+  "finBr": "Kenavo ar wech all",
+  "finSur": "Mettre en vue"
+ },
+ "pages": {
+  "accueil": {
+   "titre": "Emmanuel Roy, chef-opérateur : documentaire, fiction, corporate",
+   "description": "Emmanuel Roy, chef-opérateur de prise de vues à Rennes et Paris : documentaires pour ARTE, France 2, France 5, fictions en breton, films d’entreprise.",
+   "nav": "Accueil",
+   "partageAlt": "Emmanuel Roy, chef-opérateur : deux silhouettes à contre-jour devant une fenêtre",
+   "accroche": "Mettre en lumière"
+  },
+  "films": {
+   "titre": "Films · Filmoù : la filmographie d’Emmanuel Roy",
+   "description": "Documentaires, fictions, films d’entreprise et captations : la filmographie complète d’Emmanuel Roy, chef-opérateur, de 1993 à aujourd’hui.",
+   "nav": "Films",
+   "partageAlt": "Filmographie d’Emmanuel Roy",
+   "accroche": "Toute la filmographie"
+  },
+  "realisation": {
+   "titre": "Réalisation · Seviñ : les films d’Emmanuel Roy",
+   "description": "Ar mor atav, Me ’zo ganet e kreiz ar mor, Avel en o blev : les films réalisés par Emmanuel Roy, et ses projets en écriture.",
+   "nav": "Réalisation",
+   "partageAlt": "Les films réalisés par Emmanuel Roy",
+   "accroche": "Ses films, ses projets"
+  },
+  "metier": {
+   "titre": "Le métier · Micher : l’approche d’Emmanuel Roy, chef-opérateur",
+   "description": "La lumière, le cadre, la réactivité : la façon de travailler d’Emmanuel Roy, son parcours depuis Louis-Lumière, la presse.",
+   "nav": "Le métier",
+   "partageAlt": "Une caméra sur trépied au crépuscule",
+   "accroche": "La lumière, le cadre"
+  },
+  "contact": {
+   "titre": "Contact · Skrivañ din : Emmanuel Roy, chef-opérateur",
+   "description": "Parler d’un tournage avec Emmanuel Roy, chef-opérateur à Rennes et Paris : téléphone, e-mail, formulaire.",
+   "nav": "Contact",
+   "partageAlt": "Un faisceau de lumière dans le noir",
+   "accroche": "Parler d’un tournage"
+  },
+  "404": {
+   "titre": "Hors champ : Emmanuel Roy",
+   "description": "Cette page n’existe pas ou plus.",
+   "nav": "Page introuvable",
+   "partageAlt": "Page introuvable",
+   "accroche": "Hors champ"
+  }
+ },
+ "accueil": {
+  "hero": {
+   "sur": "Chef-opérateur de prise de vues · Rennes, Paris",
+   "titre1": "Mettre",
+   "titre2": "en",
+   "titreMot": "lumière",
+   "br": "rener ar skeudenniñ — lakaat war wel",
+   "texte": "Documentaires pour ARTE, France 2 et France 5, fictions en breton, films d’entreprise : l’image d’un projet, de A à Z, au service du propos d’un autre.",
+   "action": "Parler d’un tournage",
+   "voir": "Voir les films",
+   "info": "Tourne en breton, en français et en anglais",
+   "aide": "Déplacez la souris : la lumière suit.",
+   "alt": "Deux femmes en costume d’époque, à contre-jour devant une fenêtre, dans une pièce sombre"
+  },
+  "manifeste": {
+   "sur": "Micher · le métier",
+   "titre": "« La prise de vues impersonnelle, purement informative, ne m’intéresse pas. »",
+   "texte": "Formé à l’école Louis-Lumière, j’ai gardé de la fiction le goût de la lumière, et je l’emporte en documentaire : c’est la même boîte à outils. Donner un point de vue à une image, même quand il faut aller vite.",
+   "lien": "Ma façon de travailler",
+   "signature": "Emmanuel Roy"
+  },
+  "plein": {
+   "g": "Lakaat",
+   "d": "war wel",
+   "legende": "War wel : « en vue, en évidence », en breton. Lakaat war wel : mettre en évidence, montrer.",
+   "alt": "Une rangée de pins et son reflet parfait dans un étang, à l’aube"
+  },
+  "selection": {
+   "sur": "Dibab filmoù · sélection",
+   "titre": "Six films, six lumières",
+   "texte": "Kaboul, Moscou, la Grand-Chambre du Parlement de Bretagne, un bassin de lotus : quelques films où il tenait la caméra.",
+   "tout": "Toute la filmographie",
+   "region": "Sélection de films, défilement horizontal",
+   "aide": "Faites glisser"
+  },
+  "chiffres": {
+   "sur": "Depuis 1993",
+   "titre": "Trente ans de tournages",
+   "docs": "documentaires",
+   "fictions": "fictions",
+   "chaines": "chaînes de télévision",
+   "pays": "pays de tournage",
+   "aide": "Comptés dans sa filmographie."
+  },
+  "terrain": {
+   "sur": "Au pied, partout",
+   "titre": "Poser le cadre, où que ce soit",
+   "texte": "Il préfère le travail « au pied » : la caméra sur trépied oblige à anticiper, à comprendre le réel avant de le filmer. Poser un cadre, c’est déjà une vision du monde. L’épaule, oui, quand elle est choisie.",
+   "lieux": "Quelques lieux de tournage"
+  },
+  "projecteur": {
+   "sur": "Rééclairer",
+   "titre": "Rééclairer le lieu",
+   "texte": "En documentaire aussi, il rééclaire parfois radicalement le lieu d’une interview pour lui donner une atmosphère. À vous : déplacez le projecteur.",
+   "aide": "Déplacez la lumière sur la scène",
+   "aideTactile": "Faites glisser la lumière du doigt",
+   "toutEclairer": "Tout éclairer",
+   "eteindre": "Rééteindre",
+   "alt": "Une veillée dans un salon à lustre, éclairée à la bougie",
+   "poignee": "Projecteur : flèches du clavier pour le déplacer"
+  },
+  "realisation": {
+   "sur": "Seviñ · réalisation",
+   "titre": "Ses propres films",
+   "texte": "Il écrit et réalise aussi, en breton d’abord. Trois films, des festivals, et deux projets en écriture.",
+   "lien": "Ses films et ses projets"
+  },
+  "presse": {
+   "sur": "Kazetennoù · Tele",
+   "titre": "On en parle",
+   "bali": "France 3 Bretagne lui consacre une émission de 48 minutes en breton, sous-titrée, le 7 octobre 2017.",
+   "fbe": "Films en Bretagne publie son portrait, « rener ar skeudenniñ », le 17 août 2015.",
+   "lien": "Presse et télévision"
+  }
+ },
+ "films": {
+  "sur": "Filmoù",
+  "titre": "Films",
+  "texte": "Documentaires, fictions, films d’entreprise, captations : toute la filmographie, de son premier court métrage en 1993 à aujourd’hui.",
+  "action": "Parler d’un tournage",
+  "info": "{n} films, de 1993 à 2020",
+  "avoir": "À voir",
+  "avoirTexte": "Quelques films dont un extrait est en ligne.",
+  "index": "Toute la filmographie",
+  "filtres": "Filtrer par genre",
+  "tous": "Tous",
+  "documentaire": "Documentaire",
+  "fiction": "Fiction",
+  "corporate": "Corporate et publicité",
+  "captation": "Captations et scène",
+  "reportage": "Reportages et magazines",
+  "recherche": "Chercher un titre, un réalisateur, une chaîne",
+  "resultats": "{n} films",
+  "aucun": "Aucun film ne correspond : essayez un autre mot.",
+  "annee": "Année",
+  "titreCol": "Titre",
+  "real": "Réalisation",
+  "diffusion": "Diffusion, production",
+  "role": "Rôle",
+  "sansAnnee": "—",
+  "bandeau": "Images de ses tournages",
+  "clients": "Ils lui ont confié leur image",
+  "clientsTexte": "Films d’entreprise et publicités, d’après son CV :"
+ },
+ "realisation": {
+  "sur": "Seviñ · réalisation",
+  "titre": "Ses propres films",
+  "texte": "Écrire, réaliser, en breton d’abord : une fiction, deux documentaires, des portraits, et deux projets en écriture.",
+  "action": "Parler d’un projet",
+  "info": "Sélectionné à Douarnenez en 2017 et 2021",
+  "ama": {
+   "titre": "Ar mor atav",
+   "genre": "Fiction · 34 min · Scope, couleur",
+   "texte": "Tifenn gagne sa vie dans un abattoir après avoir renoncé à ses études. Chaque matin, elle nage dans la mer pour laver ses nuits. Le jour où la mer est souillée par le fioul, elle rencontre Francine, une vieille femme qui nage là elle aussi. Francine se souvient de sa jeunesse pendant la guerre ; Tifenn, elle, doit faire des choix.",
+   "credits": "Écrit et réalisé par Emmanuel Roy · Image Fabrice Richard · Production Kalanna (Anna Lincoln), Tébéo, TébéSud, TVR · Avec le soutien de la Région Bretagne, du Département du Finistère et du CNC",
+   "langues": "Breton et français, sous-titres français et anglais",
+   "festivals": "Festivals",
+   "teaser": "Le making-of"
+  },
+  "mzg": {
+   "titre": "Me ’zo ganet e kreiz ar mor",
+   "genre": "Documentaire · 52 min",
+   "texte": "Des scientifiques des grands fonds, qui restent largement inexplorés, travaillent avec une compagnie de théâtre de Brest pour partager leurs recherches. Le film suit ce voyage commun, des abysses jusqu’à la scène.",
+   "credits": "Réalisation Emmanuel Roy · Production Tita B (Laurence Ansquer), France Télévisions · Musique Romain Dubois · Avec la Région Bretagne, le CNC, la PROCIREP-ANGOA",
+   "lieux": "Bretagne, Açores, Colombie-Britannique · breton, français, anglais",
+   "voir": "Voir le film"
+  },
+  "avel": {
+   "titre": "Avel en o blev",
+   "genre": "Documentaire · 52 min et 4 portraits de 13 min",
+   "texte": "Quatre jeunes chanteuses qui chantent en breton : Rozenn Talec, Gaël Lorcy, Faustine Audebert et Morwenn Le Normand. Quatre chemins vers la même langue, entre tradition et création.",
+   "credits": "Réalisation Emmanuel Roy · Production Kalanna (Anna Lincoln) · Montage Claude Le Gloux",
+   "diffusion": "France 3 Bretagne (Bali Breizh), juin 2016 · Tébéo, TébéSud, TVR, 5 mai 2017",
+   "voir": "Voir un extrait"
+  },
+  "coreal": {
+   "titre": "Coréalisations",
+   "texte": "Avant ses propres films, des documentaires à quatre mains :"
+  },
+  "ecriture": {
+   "sur": "O vezañ skrivet · en écriture",
+   "titre": "Deux projets sur la table",
+   "alt": "Un carnet ouvert et une lampe sur un bureau, la nuit, devant une fenêtre mouillée",
+   "amrhein": {
+    "titre": "Am Rhein",
+    "genre": "Long métrage · soutenu par la Fondation Beaumarchais",
+    "texte": "Été 1919. La France occupe une partie de l’Allemagne avec des troupes coloniales. Le capitaine Lucien Kempf doit démêler le vrai du faux dans une campagne raciste contre les soldats noirs. Il enquête sur le viol et le meurtre d’une jeune paysanne : un tirailleur sénégalais est accablé par les indices, puis les hypothèses s’effondrent une à une."
+   },
+   "glas": {
+    "titre": "Glas evel ar marv",
+    "genre": "Série · 10 épisodes de 10 min · soutenue par la Région Bretagne, France 3 et Brezhoweb",
+    "texte": "Erell revient du Canada et retrouve la ferme de ses parents, sur la côte. La disparition d’un jeune réfugié soudanais la plonge dans une enquête qui révèle les tensions de la communauté, pendant qu’elle affronte les difficultés de sa propre vie."
+   },
+   "avant": "Il a déjà coécrit Noli me tangere et Landes avec François-Xavier Vives, et suivi un atelier d’écriture de série en breton (Lann Vraz)."
+  }
+ },
+ "metier": {
+  "sur": "Micher · le métier",
+  "titre": "La lumière, le cadre",
+  "texte": "Directeur de la photographie, du documentaire à la fiction en passant par le film d’entreprise : façonner l’image d’un projet de A à Z, tout en servant le propos d’un autre.",
+  "action": "Parler d’un tournage",
+  "info": "Formé à l’école Louis-Lumière",
+  "foi": {
+   "titre": "Profession de foi",
+   "p1": "Je suis un chef-opérateur polyvalent. Le documentaire est mon domaine principal, mais je n’ai jamais quitté la fiction : de l’école Louis-Lumière, j’ai gardé le goût de la lumière, et je le transpose au documentaire. Les deux genres partagent la même boîte à outils, et l’évolution du matériel a rendu la frontière plus poreuse encore.",
+   "p2": "J’aime façonner l’image d’un projet de A à Z, tout en servant le propos d’un autre. J’ai besoin de donner un sens à mes images : la prise de vues impersonnelle, purement informative, ne m’intéresse pas.",
+   "p3": "Chaque tournage est une petite aventure, humaine, technique et esthétique, au carrefour des passions."
+  },
+  "methode": {
+   "titre": "Trois façons de tenir l’image",
+   "lumiere": "La lumière",
+   "lumiereTexte": "Donner un point de vue et une esthétique, même en documentaire : rééclairer radicalement le lieu d’une interview pour lui donner une atmosphère.",
+   "cadre": "Le cadre",
+   "cadreTexte": "Travailler au pied, sur trépied : anticiper, comprendre le réel, et poser des cadres, c’est-à-dire une vision du monde. La caméra à l’épaule seulement quand elle est choisie, jamais par facilité ou par mode.",
+   "vite": "La réactivité",
+   "viteTexte": "Concilier l’esthétique et la rapidité, et arbitrer à chaque situation : le réel n’attend pas."
+  },
+  "formats": {
+   "titre": "Du 35 mm au numérique",
+   "texte": "Il a connu le 35 mm et le Super 16 quand ces formats existaient encore. Depuis le numérique, il choisit l’outil selon le projet : il n’existe pas de caméra idéale en toutes circonstances.",
+   "alt": "Un opérateur à l’œilleton d’une caméra 35 mm, en noir et blanc"
+  },
+  "parcours": {
+   "titre": "Parcours",
+   "formation": "Formation",
+   "langues": "Langues",
+   "transmettre": "Transmettre et écrire"
+  },
+  "presse": {
+   "titre": "Presse et télévision · Kazetennoù - Tele",
+   "texte": "Articles et émissions consacrés à son travail."
+  }
+ },
+ "contact": {
+  "sur": "Skrivañ din · m’écrire",
+  "titre": "Parler d’un tournage",
+  "texte": "Un documentaire, une fiction, un film d’entreprise, en Bretagne ou ailleurs : quelques lignes sur le projet, les dates, le lieu, et je vous rappelle.",
+  "info": "Basé à Rennes et à Paris",
+  "tel": "Téléphone",
+  "email": "E-mail",
+  "ou": "Où",
+  "form": {
+   "titre": "Le projet",
+   "nom": "Votre nom",
+   "email": "Votre e-mail",
+   "tel": "Téléphone (facultatif)",
+   "type": "Type de film",
+   "doc": "Documentaire",
+   "fiction": "Fiction",
+   "corporate": "Film d’entreprise ou publicité",
+   "captation": "Captation, scène",
+   "autre": "Autre",
+   "dates": "Dates ou période de tournage (facultatif)",
+   "lieu": "Lieu de tournage (facultatif)",
+   "langue": "Langue de tournage",
+   "fr": "Français",
+   "br": "Breton",
+   "en": "Anglais",
+   "plusieurs": "Plusieurs langues",
+   "message": "Quelques mots sur le projet",
+   "envoyer": "Envoyer (simulé)",
+   "donnees": "Vos données servent seulement à répondre à votre demande. Politique de confidentialité : à compléter."
+  }
+ },
+ "introuvable": {
+  "titre": "Hors champ",
+  "texte": "Cette page est sortie du cadre. Le reste du site, lui, est bien éclairé.",
+  "retour": "Revenir à l’accueil",
+  "alt": "Un trépied sans caméra et une petite lampe posée sur un plateau vide"
+ }
+}

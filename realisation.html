@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réalisation · Seviñ : les films d’Emmanuel Roy</title>
+<meta name="description" content="Ar mor atav, Me ’zo ganet e kreiz ar mor, Avel en o blev : les films réalisés par Emmanuel Roy, et ses projets en écriture.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://warwel-maquette.vercel.app/realisation">
+<style>:root{--fond:#0F1314;--texte:#EDE8DF;--voile-fond:#0F1314;--ouverture-fond:#0F1314;--menu-fond:#0F1314}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#0F1314">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Emmanuel Roy">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Réalisation · Seviñ : les films d’Emmanuel Roy">
+<meta property="og:description" content="Ar mor atav, Me ’zo ganet e kreiz ar mor, Avel en o blev : les films réalisés par Emmanuel Roy, et ses projets en écriture.">
+<meta property="og:url" content="https://warwel-maquette.vercel.app/realisation">
+<meta property="og:image" content="https://warwel-maquette.vercel.app/assets/partage/realisation-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Les films réalisés par Emmanuel Roy">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Roy","jobTitle":"Chef-opérateur de prise de vues","telephone":"+33684528472","email":"roy.emmanuel@kmel.bzh","knowsLanguage":["br","fr","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"École nationale supérieure Louis-Lumière"},"workLocation":[{"@type":"Place","name":"Rennes"},{"@type":"Place","name":"Paris"}]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Réalisation</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Emmanuel Roy</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne" lang="br">rener ar skeudenniñ</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Emmanuel Roy, accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo.svg" alt="" width="32" height="32"><span class="entete-nom">Emmanuel Roy<small>Chef-opérateur de prise de vues</small></span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/realisation" data-libelle="Réalisation" aria-current="page">Réalisation</a></li><li><a href="/metier" data-libelle="Le métier">Le métier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact">Parler d’un tournage</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/films" class="menu-lien" data-libelle="Films">Films</a></li><li style="--i:2"><a href="/realisation" class="menu-lien" data-libelle="Réalisation" aria-current="page">Réalisation</a></li><li style="--i:3"><a href="/metier" class="menu-lien" data-libelle="Le métier">Le métier</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+33684528472">Appeler 06 84 52 84 72</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="tete-real" id="debut">
+  <div class="tete-real-texte">
+    <p class="sur" lang="br">Seviñ · réalisation</p>
+    <h1 class="tete-real-titre"><span class="ligne-masque"><span class="tete-ligne">Ses propres films</span></span></h1>
+    <p class="tete-p masque-ecran-tres-bas">Écrire, réaliser, en breton d’abord : une fiction, deux documentaires, des portraits, et deux projets en écriture.</p>
+    <p class="tete-actions"><a href="/contact" class="bouton" data-libelle="Contact" data-action-principale>Parler d’un projet</a></p>
+    <p class="tete-info" data-info-cle>Sélectionné à Douarnenez en 2017 et 2021</p>
+    <ul class="tete-sommaire masque-ecran-bas">
+      <li><a href="#ar-mor-atav">Ar mor atav</a></li>
+      <li><a href="#me-zo-ganet">Me ’zo ganet e kreiz ar mor</a></li>
+      <li><a href="#avel-en-o-blev">Avel en o blev</a></li>
+      <li><a href="#ecriture">O vezañ skrivet · en écriture</a></li>
+    </ul>
+  </div>
+  <div class="tete-real-image" data-iris-centre>
+    <figure class="media tete-real-media" style="--cadrage:57% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/mzg-abysses-mobile-640.webp 640w, /assets/images/mzg-abysses-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 50vw">
+    <img src="/assets/images/mzg-abysses-1280.webp" srcset="/assets/images/mzg-abysses-640.webp 640w, /assets/images/mzg-abysses-1280.webp 1280w, /assets/images/mzg-abysses-1920.webp 1920w, /assets/images/mzg-abysses-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 50vw" alt="Une méduse lumineuse dans le noir des grands fonds" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    <span class="tete-ombre" data-effet="exposition-page" aria-hidden="true"></span>
+  </div>
+</section>
+<section class="film theme-papier" id="ar-mor-atav">
+  <div class="conteneur film-grille">
+    <div class="film-affiche"><figure class="media affiche-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ama-affiche-800.webp" srcset="/assets/images/ama-affiche-640.webp 640w, /assets/images/ama-affiche-800.webp 800w" sizes="(max-width: 760px) 70vw, 28vw" alt="Affiche d’Ar mor atav" width="800" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="film-texte">
+      <p class="sur">Fiction · 34 min · Scope, couleur</p>
+      <h2 lang="br" data-anime="lignes">Ar mor atav</h2>
+      <p data-anime>Tifenn gagne sa vie dans un abattoir après avoir renoncé à ses études. Chaque matin, elle nage dans la mer pour laver ses nuits. Le jour où la mer est souillée par le fioul, elle rencontre Francine, une vieille femme qui nage là elle aussi. Francine se souvient de sa jeunesse pendant la guerre ; Tifenn, elle, doit faire des choix.</p>
+      <p class="film-credits" data-anime>Écrit et réalisé par Emmanuel Roy · Image Fabrice Richard · Production Kalanna (Anna Lincoln), Tébéo, TébéSud, TVR · Avec le soutien de la Région Bretagne, du Département du Finistère et du CNC</p>
+      <p class="film-credits" data-anime>Breton et français, sous-titres français et anglais</p>
+      <h3 class="film-sous" data-anime>Festivals</h3>
+      <ul class="festivals" data-anime="cascade"><li>Festival de cinéma de Douarnenez 2017 : sélection Dreistdibab Breizh, Grand Cru de Bretagne</li><li>Prizioù 2018 : 3e prix, catégorie kleweled (audiovisuel)</li><li>Celtic Media Festival 2018, Llanelli (pays de Galles) : sélectionné et nommé, catégorie Single Drama</li><li>Best of courts métrages Bretagne 2017-2018</li></ul>
+      <p data-anime><a class="lien-video" href="https://www.youtube.com/watch?v=l_8t8UjDZQE" target="_blank" rel="noopener">Le making-of<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    </div>
+  </div>
+  <ul class="conteneur photos-film" data-anime="cascade">
+    <li><figure class="media photo-film" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ama-tifenn-800.webp" srcset="/assets/images/ama-tifenn-640.webp 640w, /assets/images/ama-tifenn-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Ar mor atav : Tifenn et Hermann, en blouses blanches" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+    <li><figure class="media photo-film" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ama-camion-800.webp" srcset="/assets/images/ama-camion-640.webp 640w, /assets/images/ama-camion-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Ar mor atav : un camion et une fumée noire, l’équipe à distance" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+    <li><figure class="media photo-film" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/ama-tony-800.webp" srcset="/assets/images/ama-tony-640.webp 640w, /assets/images/ama-tony-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Ar mor atav : un comédien en chemise dans un bureau" width="800" height="1067" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+  </ul>
+</section>
+<section class="film film--nuit" id="me-zo-ganet">
+  <div class="conteneur film-grille film-grille--inverse">
+    <div class="film-texte">
+      <p class="sur">Documentaire · 52 min</p>
+      <h2 lang="br" data-anime="lignes">Me ’zo ganet e kreiz ar mor</h2>
+      <p data-anime>Des scientifiques des grands fonds, qui restent largement inexplorés, travaillent avec une compagnie de théâtre de Brest pour partager leurs recherches. Le film suit ce voyage commun, des abysses jusqu’à la scène.</p>
+      <p class="film-credits" data-anime>Réalisation Emmanuel Roy · Production Tita B (Laurence Ansquer), France Télévisions · Musique Romain Dubois · Avec la Région Bretagne, le CNC, la PROCIREP-ANGOA</p>
+      <p class="film-credits" data-anime>Bretagne, Açores, Colombie-Britannique · breton, français, anglais</p>
+      <ul class="festivals" data-anime="cascade"><li>Festival de cinéma de Douarnenez 2021 : Dreistdibab Breizh, Grand Cru de Bretagne</li></ul>
+      <p data-anime><a class="lien-video" href="https://www.youtube.com/watch?v=suIdHbDqWV0" target="_blank" rel="noopener">Voir le film<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+    </div>
+    <div class="viseur "><figure class="media film-grande" data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/mzg-hydrophones-1168.webp" srcset="/assets/images/mzg-hydrophones-800.webp 800w, /assets/images/mzg-hydrophones-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 40vw" alt="Un anneau bleu lumineux : les tubes des hydrophones vus de l’intérieur" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+  </div>
+  <ul class="conteneur photos-film" data-anime="cascade">
+    <li><figure class="media photo-film photo-film--affiche" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/mzg-affiche-800.webp" srcset="/assets/images/mzg-affiche-640.webp 640w, /assets/images/mzg-affiche-800.webp 800w" sizes="(max-width: 760px) 60vw, 20vw" alt="Affiche de Me ’zo ganet e kreiz ar mor" width="800" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+    <li><figure class="media photo-film" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/mzg-krismen-800.webp" srcset="/assets/images/mzg-krismen-640.webp 640w, /assets/images/mzg-krismen-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Un comédien au casque, visage dans la pénombre" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+    <li><figure class="media photo-film" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/mzg-entretien-800.webp" srcset="/assets/images/mzg-entretien-640.webp 640w, /assets/images/mzg-entretien-800.webp 800w" sizes="(max-width: 760px) 90vw, 30vw" alt="Jennifer Qatuwas Brown, souriante, devant la forêt" width="800" height="600" loading="lazy" decoding="async">
+  </picture>
+</figure></li>
+  </ul>
+</section>
+<section class="film theme-papier" id="avel-en-o-blev">
+  <div class="conteneur film-grille">
+    <div class="film-affiche"><figure class="media affiche-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/avel-affiche-800.webp" srcset="/assets/images/avel-affiche-640.webp 640w, /assets/images/avel-affiche-800.webp 800w" sizes="(max-width: 760px) 70vw, 28vw" alt="Affiche d’Avel en o blev" width="800" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    <div class="film-texte">
+      <p class="sur">Documentaire · 52 min et 4 portraits de 13 min</p>
+      <h2 lang="br" data-anime="lignes">Avel en o blev</h2>
+      <p data-anime>Quatre jeunes chanteuses qui chantent en breton : Rozenn Talec, Gaël Lorcy, Faustine Audebert et Morwenn Le Normand. Quatre chemins vers la même langue, entre tradition et création.</p>
+      <p class="film-credits" data-anime>Réalisation Emmanuel Roy · Production Kalanna (Anna Lincoln) · Montage Claude Le Gloux</p>
+      <p class="film-credits" data-anime>France 3 Bretagne (Bali Breizh), juin 2016 · Tébéo, TébéSud, TVR, 5 mai 2017</p>
+      <p data-anime><a class="lien-video" href="https://www.youtube.com/watch?v=UwMTprM3PLA" target="_blank" rel="noopener">Voir un extrait<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
+      <figure class="media avel-portraits" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/avel-portraits-800.webp" srcset="/assets/images/avel-portraits-640.webp 640w, /assets/images/avel-portraits-800.webp 800w" sizes="(max-width: 760px) 90vw, 40vw" alt="Avel en o blev : quatre portraits des chanteuses" width="800" height="450" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </div>
+  </div>
+  <div class="conteneur coreal">
+    <h3 data-anime="lignes">Coréalisations</h3>
+    <p data-anime>Avant ses propres films, des documentaires à quatre mains :</p>
+    <ol class="coreal-liste" data-anime="cascade"><li><span class="coreal-annee">2010</span><strong>Chasse en Pays Coursayre</strong><span>Documentaire 52 min, avec Pierre Vidal · Seasons</span></li><li><span class="coreal-annee">2009</span><strong>Zocato, carnet de chasse</strong><span>Documentaire 52 min, avec Frédéric Caule · France 3 Aquitaine, Seasons</span></li><li><span class="coreal-annee">2008</span><strong>L’Âme du Mont-Saint-Michel</strong><span>Documentaire 52 min, avec Jean-Baptiste Béïs · KTO</span></li><li><span class="coreal-annee">2003</span><strong>Longines, Evidenza</strong><span>Clip publicitaire 1 min 30 · Foire de Bâle</span></li></ol>
+  </div>
+</section>
+<section class="ecriture" id="ecriture">
+  <div class="conteneur ecriture-grille">
+    <div class="ecriture-image">
+      <figure class="media ecriture-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:45% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/g-ecriture-mobile-640.webp 640w, /assets/images/grok/g-ecriture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 45vw">
+    <img src="/assets/images/grok/g-ecriture-1168.webp" srcset="/assets/images/grok/g-ecriture-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 45vw" alt="Un carnet ouvert et une lampe sur un bureau, la nuit, devant une fenêtre mouillée" width="1168" height="730" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <div>
+      <p class="sur" lang="br" data-anime>O vezañ skrivet · en écriture</p>
+      <h2 data-anime="lignes">Deux projets sur la table</h2>
+      <ul class="projets" data-anime="cascade">
+        <li class="projet"><h3>Am Rhein</h3><p class="projet-genre">Long métrage · soutenu par la Fondation Beaumarchais</p><p>Été 1919. La France occupe une partie de l’Allemagne avec des troupes coloniales. Le capitaine Lucien Kempf doit démêler le vrai du faux dans une campagne raciste contre les soldats noirs. Il enquête sur le viol et le meurtre d’une jeune paysanne : un tirailleur sénégalais est accablé par les indices, puis les hypothèses s’effondrent une à une.</p></li>
+        <li class="projet"><h3 lang="br">Glas evel ar marv</h3><p class="projet-genre">Série · 10 épisodes de 10 min · soutenue par la Région Bretagne, France 3 et Brezhoweb</p><p>Erell revient du Canada et retrouve la ferme de ses parents, sur la côte. La disparition d’un jeune réfugié soudanais la plonge dans une enquête qui révèle les tensions de la communauté, pendant qu’elle affronte les difficultés de sa propre vie.</p></li>
+      </ul>
+      <p class="ecriture-avant" data-anime>Il a déjà coécrit Noli me tangere et Landes avec François-Xavier Vives, et suivi un atelier d’écriture de série en breton (Lann Vraz).</p>
+    </div>
+  </div>
+</section>
+<section class="fin" id="fin" data-section>
+  <figure class="media fin-media" data-grok data-fx="zoom" data-fx-force="14" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/g-faisceau-mobile-640.webp 640w, /assets/images/grok/g-faisceau-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/g-faisceau-1280.webp" srcset="/assets/images/grok/g-faisceau-640.webp 640w, /assets/images/grok/g-faisceau-1280.webp 1280w, /assets/images/grok/g-faisceau-1600.webp 1600w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur fin-texte">
+    <p class="sur">Mettre en vue</p>
+    <h2 class="fin-titre" lang="br" data-anime="lignes">Lakaat war wel</h2>
+    <p class="fin-p" data-anime>Mettre en vue, mettre en évidence. Un documentaire, une fiction, un film d’entreprise : parlons de la lumière qu’il demande.</p>
+    <p class="fin-actions" data-anime>
+      <a href="/contact" class="bouton" data-libelle="Contact" data-survol="magnetique">Parler d’un tournage</a>
+      <span class="fin-tel">ou appeler le <a href="tel:+33684528472">06 84 52 84 72</a></span>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-nom">Emmanuel Roy</p>
+      <p>Chef-opérateur de prise de vues<br><span class="breton" lang="br">rener ar skeudenniñ</span></p>
+      <p>Rennes · Paris</p>
+    </div>
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/films" data-libelle="Films">Films</a></li><li><a href="/realisation" data-libelle="Réalisation" aria-current="page">Réalisation</a></li><li><a href="/metier" data-libelle="Le métier">Le métier</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <ul>
+        <li><a href="tel:+33684528472">06 84 52 84 72</a></li>
+        <li><a href="mailto:roy.emmanuel@kmel.bzh">roy.emmanuel@kmel.bzh</a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales · Politique de confidentialité : à compléter</p><p>Maquette de démonstration : le formulaire est simulé, rien n’est envoyé.</p><p lang="br">Kenavo ar wech all</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33684528472">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Parler d’un tournage</a>
+</div>
+</body>
+</html>

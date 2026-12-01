@@ -1,0 +1,3135 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/contact-fr.jpg",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/films-fr.jpg",
+      "etape": "fichiers",
+      "page": "films.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/accueil-fr.jpg",
+      "etape": "fichiers",
+      "page": "index.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/metier-fr.jpg",
+      "etape": "fichiers",
+      "page": "metier.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/realisation-fr.jpg",
+      "etape": "fichiers",
+      "page": "realisation.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-texte:nth-of-type(3) > p.hero-actions.hero-suite:nth-of-type(4) > a.bouton:nth-of-type(1) « Parler d’un tournage »",
+      "lieux": [
+        "844×390 normal",
+        "390×844 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-texte:nth-of-type(3) > p.hero-info.hero-suite:nth-of-type(5) « Tourne en breton, en français et en anglais »",
+      "lieux": [
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#chiffres > div.conteneur:nth-of-type(1) > p.chiffres-aide « Comptés dans sa filmographie. »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "55 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Films »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "81 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Réalisation »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "70 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Le métier »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "60 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "107 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « 06 84 52 84 72 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "186 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(2) > a « roy.emmanuel@kmel.bzh »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "109 × 40 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(3) > a « Retour en haut »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "camera-35 (3/5, faible, 38 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.viseur.manifeste-viseur:nth-of-type(2) > figure.media.manifeste-media > picture > img « Un opérateur à l’œilleton d’une caméra 35 mm, en n »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "avel-affiche (3/5, faible, 58 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "a.affiche-lien > figure.media.affiche-media > picture > img « Avel en o blev »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.92:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-texte:nth-of-type(3) > p.sur.hero-sur:nth-of-type(1) « CHEF-OPÉRATEUR DE PRISE DE VUES · RENNES, PARIS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.10:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-texte:nth-of-type(3) > p.sur.hero-sur:nth-of-type(1) « CHEF-OPÉRATEUR DE PRISE DE VUES · RENNES, PARIS »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": ".chiffres-aide",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "55 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Films »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "81 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Réalisation »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "70 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Le métier »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "60 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "107 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « 06 84 52 84 72 »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "186 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(2) > a « roy.emmanuel@kmel.bzh »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "109 × 40 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(3) > a « Retour en haut »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs",
+        "390×844 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.tete-404-texte > p:nth-of-type(3) > a.bouton « Revenir à l’accueil »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.tete-404-texte > p:nth-of-type(3) « Revenir à l’accueil »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "55 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Films »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "81 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Réalisation »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "70 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Le métier »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "60 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "107 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « 06 84 52 84 72 »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "186 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(2) > a « roy.emmanuel@kmel.bzh »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "109 × 40 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(3) > a « Retour en haut »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.61:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#formulaire > div.conteneur.contact-grille > form.formulaire > p.mention-donnees:nth-of-type(1) « Vos données servent seulement à répondre à votre d »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "lann-vraz-tournage (3/5, faible, 38 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "aside.contact-aside > figure.media.contact-media > picture > img « Tournage parmi les tables à huîtres, en cirés jaun »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec form.formulaire > div.champ-ligne:nth-of-type(3) > div.champ:nth-of-type(2) > label « Lieu de tournage (facultatif) »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "form.formulaire > div.champ-ligne:nth-of-type(3) > div.champ:nth-of-type(1) > label « Dates ou période de tournage (facultatif) »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".mention-donnees",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.tete-contact-texte > p.tete-info:nth-of-type(4) « Basé à Rennes et à Paris »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-amoureux-de-marianne > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-a-vous-de-juger > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-les-rumeurs-de-babel > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-l-ile-de-lumiere-quand-la-france-sauvait-les-boa > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-aviation-l-heritage-de-14-18 > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-un-monde-en-plis-le-code-origami > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-genocide-armenien-le-spectre-de-1915 > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-lann-vraz > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-printemps-sous-surveillance > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-secrets-de-plantes-l-ortie-le-lotus > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-un-danseur-dans-la-maison-de-dieu > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-traverser > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-les-sepulteurs > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-au-baissant-de-l-eau > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-valrhona-a-singular-story > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte sous 12 px",
+      "detail": "0.0 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li#f-chantelle > span.lf-video:nth-of-type(6) > a.lien-video « ▶ (nouvel onglet) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tete-films-texte:nth-of-type(1) > h1.tete-films-titre > span.ligne-masque > span.tete-ligne « Films »",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-films-texte:nth-of-type(1) > p.sur « FILMOÙ »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.conteneur.tete-films-texte:nth-of-type(1) > div.tete-films-bas > p.tete-p.masque-ecran-tres-bas:nth-of-type(1) « Documentaires, fictions, films d’entreprise, capta »",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tete-films-texte:nth-of-type(1) > h1.tete-films-titre > span.ligne-masque > span.tete-ligne « Films »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ul.avoir-grille.fx-fini > li.avoir-carte:nth-of-type(1) > p.avoir-real:nth-of-type(2) « Negar Zoka · France 3 Bretagne »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ul.avoir-grille.fx-fini > li.avoir-carte:nth-of-type(2) > p.avoir-real:nth-of-type(2) « Brigitte Chevet · France 3 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ul.avoir-grille.fx-fini > li.avoir-carte:nth-of-type(3) > p.avoir-real:nth-of-type(2) « Brigitte Chevet · France 3 Bretagne »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ul.avoir-grille.fx-fini > li.avoir-carte:nth-of-type(4) > p.avoir-real:nth-of-type(2) « Jean-Baptiste Lucchini et Nicolas Jallot · RMC Déc »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ul.avoir-grille.fx-fini > li.avoir-carte:nth-of-type(5) > p.avoir-real:nth-of-type(2) « François-Xavier Vives · France 5 »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ul.avoir-grille.fx-fini > li.avoir-carte:nth-of-type(6) > p.avoir-real:nth-of-type(2) « Soazig Daniellou · Kalanna »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ul.avoir-grille.fx-fini > li.avoir-carte:nth-of-type(7) > p.avoir-real:nth-of-type(2) « François-Xavier Vives · ARTE »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > ul.avoir-grille.fx-fini > li.avoir-carte:nth-of-type(8) > p.avoir-real:nth-of-type(2) « Romain Dussaulx · Grand Angle »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "55 × 40 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 40 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Films »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "81 × 40 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Réalisation »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "70 × 40 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Le métier »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "60 × 40 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "107 × 40 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « 06 84 52 84 72 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "186 × 40 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(2) > a « roy.emmanuel@kmel.bzh »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "109 × 40 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(3) > a « Retour en haut »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": ".avoir-carte:nth-child(1) > .avoir-real ; .avoir-carte:nth-child(2) > .avoir-real ; .avoir-carte:nth-child(3) > .avoir-real",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ul.avoir-grille > li.avoir-carte:nth-of-type(1) > p.avoir-real:nth-of-type(2) « Negar Zoka · France 3 Bretagne »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ul.avoir-grille > li.avoir-carte:nth-of-type(2) > p.avoir-real:nth-of-type(2) « Brigitte Chevet · France 3 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ul.avoir-grille > li.avoir-carte:nth-of-type(3) > p.avoir-real:nth-of-type(2) « Brigitte Chevet · France 3 Bretagne »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ul.avoir-grille > li.avoir-carte:nth-of-type(4) > p.avoir-real:nth-of-type(2) « Jean-Baptiste Lucchini et Nicolas Jallot · RMC Déc »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ul.avoir-grille > li.avoir-carte:nth-of-type(5) > p.avoir-real:nth-of-type(2) « François-Xavier Vives · France 5 »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ul.avoir-grille > li.avoir-carte:nth-of-type(6) > p.avoir-real:nth-of-type(2) « Soazig Daniellou · Kalanna »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ul.avoir-grille > li.avoir-carte:nth-of-type(7) > p.avoir-real:nth-of-type(2) « François-Xavier Vives · ARTE »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur > ul.avoir-grille > li.avoir-carte:nth-of-type(8) > p.avoir-real:nth-of-type(2) « Romain Dussaulx · Grand Angle »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.frise > li.frise-item:nth-of-type(1) > span.frise-texte:nth-of-type(2) > small « 1860, sur l’extrême horizon »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.frise > li.frise-item:nth-of-type(2) > span.frise-texte:nth-of-type(2) > small « Blanche Neige et Dame Trude, Les Égyptiens »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.frise > li.frise-item:nth-of-type(3) > span.frise-texte:nth-of-type(2) > small « Le Mont perdu, Noli me tangere, Heureux qui comme  »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.frise > li.frise-item:nth-of-type(4) > span.frise-texte:nth-of-type(2) > small « Au baissant de l’eau »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.frise > li.frise-item:nth-of-type(5) > span.frise-texte:nth-of-type(2) > small « Traverser »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.frise > li.frise-item:nth-of-type(6) > span.frise-texte:nth-of-type(2) > small « Distro Gwenn, Lann Vraz (Panasonic AF101) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "ol.frise > li.frise-item:nth-of-type(7) > span.frise-texte:nth-of-type(2) > small « Ar mor atav (image Fabrice Richard) »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "55 × 40 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 40 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Films »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "81 × 40 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Réalisation »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "70 × 40 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Le métier »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "60 × 40 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "107 × 40 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « 06 84 52 84 72 »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "186 × 40 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(2) > a « roy.emmanuel@kmel.bzh »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "109 × 40 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(3) > a « Retour en haut »",
+      "lieux": [
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "lann-vraz-equipe (3/5, faible, 50 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.viseur.foi-viseur:nth-of-type(2) > figure.media.foi-media > picture > img « L’équipe et la caméra sur trépied au bord de la me »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "lann-vraz-tournage (3/5, faible, 49 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.viseur > figure.media.methode-media > picture > img « Tournage parmi les tables à huîtres, en cirés jaun »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "cd-verger (4/5, faible, 38 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div > figure.media.presse-media > picture > img « Tournage dans un verger : réflecteurs, fumée et un »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.83:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-metier-texte > p.sur:nth-of-type(1) « MICHER · LE MÉTIER »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.tete-metier-texte > p.tete-actions:nth-of-type(3) > span.tete-info « Formé à l’école Louis-Lumière »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".frise-item:nth-child(1) > .frise-texte > small ; .frise-item:nth-child(2) > .frise-texte > small ; .frise-item:nth-child(3) > .frise-texte > small",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "55 × 40 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(1) > a « Accueil »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "40 × 40 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(2) > a « Films »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "81 × 40 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(3) > a « Réalisation »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "70 × 40 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(4) > a « Le métier »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "60 × 40 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "nav > ul > li:nth-of-type(5) > a « Contact »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "107 × 40 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(1) > a « 06 84 52 84 72 »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "186 × 40 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(2) > a « roy.emmanuel@kmel.bzh »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "zone tactile sous 44 px",
+      "detail": "109 × 40 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div:nth-of-type(2) > ul > li:nth-of-type(3) > a « Retour en haut »",
+      "lieux": [
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#ar-mor-atav > div.conteneur.film-grille > div.film-texte:nth-of-type(2) > p.film-credits:nth-of-type(3) « Écrit et réalisé par Emmanuel Roy · Image Fabrice  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#ar-mor-atav > div.conteneur.film-grille > div.film-texte:nth-of-type(2) > p.film-credits:nth-of-type(4) « Breton et français, sous-titres français et anglai »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#avel-en-o-blev > div.conteneur.film-grille:nth-of-type(1) > div.film-texte:nth-of-type(2) > p.film-credits:nth-of-type(3) « Réalisation Emmanuel Roy · Production Kalanna (Ann »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#avel-en-o-blev > div.conteneur.film-grille:nth-of-type(1) > div.film-texte:nth-of-type(2) > p.film-credits:nth-of-type(4) « France 3 Bretagne (Bali Breizh), juin 2016 · Tébéo »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.coreal:nth-of-type(2) > ol.coreal-liste.fx-fini > li:nth-of-type(1) > span:nth-of-type(2) « Documentaire 52 min, avec Pierre Vidal · Seasons »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.coreal:nth-of-type(2) > ol.coreal-liste.fx-fini > li:nth-of-type(2) > span:nth-of-type(2) « Documentaire 52 min, avec Frédéric Caule · France  »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.coreal:nth-of-type(2) > ol.coreal-liste.fx-fini > li:nth-of-type(3) > span:nth-of-type(2) « Documentaire 52 min, avec Jean-Baptiste Béïs · KTO »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.conteneur.coreal:nth-of-type(2) > ol.coreal-liste.fx-fini > li:nth-of-type(4) > span:nth-of-type(2) « Clip publicitaire 1 min 30 · Foire de Bâle »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal",
+        "390×844 sansWebgl",
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "mzg-hydrophones (4/5, faible, 63 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.viseur:nth-of-type(2) > figure.media.film-grande > picture > img « Un anneau bleu lumineux : les tubes des hydrophone »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "avel-affiche (3/5, faible, 73 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.film-affiche:nth-of-type(1) > figure.media.affiche-media > picture > img « Affiche d’Avel en o blev »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "mzg-hydrophones (4/5, faible, 40 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.viseur:nth-of-type(2) > figure.media.film-grande > picture > img « Un anneau bleu lumineux : les tubes des hydrophone »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "avel-affiche (3/5, faible, 34 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.film-affiche:nth-of-type(1) > figure.media.affiche-media > picture > img « Affiche d’Avel en o blev »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "avel-portraits (3/5, faible, 30 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.film-texte:nth-of-type(2) > figure.media.avel-portraits > picture > img « Avel en o blev : quatre portraits des chanteuses »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : color-contrast",
+      "detail": "Elements must meet minimum color contrast ratio thresholds",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "#ar-mor-atav > .film-grille.conteneur > .film-texte > .film-credits.vu[data-anime=\"\"]:nth-child(4) ; #ar-mor-atav > .film-grille.conteneur > .film-texte > .film-credits.vu[data-anime=\"\"]:nth-child(5) ; #avel-en-o-blev > .film-grille.conteneur > .film-texte > .film-credits.vu[data-anime=\"\"]:nth-child(4)",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.coreal:nth-of-type(2) > ol.coreal-liste > li:nth-of-type(1) > span:nth-of-type(2) « Documentaire 52 min, avec Pierre Vidal · Seasons »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.coreal:nth-of-type(2) > ol.coreal-liste > li:nth-of-type(2) > span:nth-of-type(2) « Documentaire 52 min, avec Frédéric Caule · France  »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.coreal:nth-of-type(2) > ol.coreal-liste > li:nth-of-type(3) > span:nth-of-type(2) « Documentaire 52 min, avec Jean-Baptiste Béïs · KTO »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.75:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.coreal:nth-of-type(2) > ol.coreal-liste > li:nth-of-type(4) > span:nth-of-type(2) « Clip publicitaire 1 min 30 · Foire de Bâle »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.bandeau > ul.bandeau-piste > li",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ul.bandeau-piste > li > figure.media.bandeau-media",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Tournage dans un verger : réflecteurs, f »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Une caméra sur rail devant des nénuphars »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Un entretien filmé dans un intérieur, l’ »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « L’équipe filme sur une terrasse face aux »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Une femme en robe rouge dans une loge, e »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/ → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « La caméra sur trépied devant un mur de p »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/contact → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.bandeau > ul.bandeau-piste > li",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/contact → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ul.bandeau-piste > li > figure.media.bandeau-media",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/contact → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Tournage dans un verger : réflecteurs, f »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/contact → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Une caméra sur rail devant des nénuphars »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/contact → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Un entretien filmé dans un intérieur, l’ »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/contact → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « L’équipe filme sur une terrasse face aux »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/contact → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Une femme en robe rouge dans une loge, e »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/contact → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « La caméra sur trépied devant un mur de p »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/metier → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.bandeau > ul.bandeau-piste > li",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/metier → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ul.bandeau-piste > li > figure.media.bandeau-media",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/metier → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Tournage dans un verger : réflecteurs, f »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/metier → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Une caméra sur rail devant des nénuphars »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/metier → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Un entretien filmé dans un intérieur, l’ »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/metier → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « L’équipe filme sur une terrasse face aux »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/metier → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Une femme en robe rouge dans une loge, e »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/metier → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « La caméra sur trépied devant un mur de p »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/realisation → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.bandeau > ul.bandeau-piste > li",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/realisation → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ul.bandeau-piste > li > figure.media.bandeau-media",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/realisation → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Tournage dans un verger : réflecteurs, f »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/realisation → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Une caméra sur rail devant des nénuphars »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/realisation → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Un entretien filmé dans un intérieur, l’ »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/realisation → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « L’équipe filme sur une terrasse face aux »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/realisation → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « Une femme en robe rouge dans une loge, e »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/realisation → /films",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "figure.media.bandeau-media > picture > img « La caméra sur trépied devant un mur de p »",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 4 px (à 4 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "section#war-wel > div > p.plein-mots:nth-of-type(1) « Lakaat war wel »",
+      "lieux": [
+        "1000×560 épinglé",
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 4 px (à 50 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "section#war-wel > div > p.plein-mots:nth-of-type(1) « Lakaat war wel »",
+      "lieux": [
+        "1000×560 épinglé",
+        "1366×768 épinglé"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ne tient pas dans l’écran",
+      "detail": "coupé en bas de 4 px (à 96 % de la scène)",
+      "etape": "ecran",
+      "page": "/",
+      "taille": "1000×560",
+      "mode": "épinglé",
+      "selecteur": "section#war-wel > div > p.plein-mots:nth-of-type(1) « Lakaat war wel »",
+      "lieux": [
+        "1000×560 épinglé",
+        "1366×768 épinglé"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.hero-texte:nth-of-type(3) > p.sur.hero-sur:nth-of-type(1) « CHEF-OPÉRATEUR DE PRISE DE VUES · RENNES, PARIS »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#manifeste > div.conteneur.manifeste-grille > div:nth-of-type(1) > p.sur:nth-of-type(1) « MICHER · LE MÉTIER »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#selection > div.conteneur.selection-tete:nth-of-type(1) > div:nth-of-type(1) > p.sur « DIBAB FILMOÙ · SÉLECTION »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#terrain > div.conteneur.terrain-grille > div.terrain-texte > p.sur:nth-of-type(1) « AU PIED, PARTOUT »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur > div.sevin-tete:nth-of-type(1) > div:nth-of-type(1) > p.sur « SEVIÑ · RÉALISATION »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#realisation > div.conteneur > div.presse-court:nth-of-type(2) > p.sur:nth-of-type(1) « KAZETENNOÙ · TELE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > figure.media.fin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > div.conteneur.fin-texte > p.sur:nth-of-type(1) « METTRE EN VUE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.tete-404-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.tete-contact-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-contact-texte > p.sur:nth-of-type(1) « SKRIVAÑ DIN · M’ÉCRIRE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > figure.media.fin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > div.conteneur.fin-texte > p.sur:nth-of-type(1) « METTRE EN VUE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/films",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#index « Toute la filmographie Tous 83 Documentaire 51 Fict »",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal",
+        "390×844 sansWebgl",
+        "390×844 sansJs",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.tete-metier-texte > p.sur:nth-of-type(1) « MICHER · LE MÉTIER »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > figure.media.fin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/metier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > div.conteneur.fin-texte > p.sur:nth-of-type(1) « METTRE EN VUE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.tete-real-texte:nth-of-type(1) > p.sur:nth-of-type(1) « SEVIÑ · RÉALISATION »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#ar-mor-atav > div.conteneur.film-grille > div.film-texte:nth-of-type(2) > p.sur:nth-of-type(1) « FICTION · 34 MIN · SCOPE, COULEUR »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#me-zo-ganet > div.conteneur.film-grille > div.film-texte:nth-of-type(1) > p.sur:nth-of-type(1) « DOCUMENTAIRE · 52 MIN »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#avel-en-o-blev > div.conteneur.film-grille:nth-of-type(1) > div.film-texte:nth-of-type(2) > p.sur:nth-of-type(1) « DOCUMENTAIRE · 52 MIN ET 4 PORTRAITS DE 13 MIN »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.ecriture-grille > div.ecriture-image:nth-of-type(1) > figure.media.ecriture-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#ecriture > div.conteneur.ecriture-grille > div:nth-of-type(2) > p.sur:nth-of-type(1) « O VEZAÑ SKRIVET · EN ÉCRITURE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > figure.media.fin-media > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.8 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/realisation",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > div.conteneur.fin-texte > p.sur:nth-of-type(1) « METTRE EN VUE »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (7.6 %), voir comparaisons/rechargement-*.png",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (6.6 %), voir comparaisons/rechargement-contact-*.png",
+      "etape": "parcours",
+      "page": "/contact",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (7.1 %), voir comparaisons/rechargement-metier-*.png",
+      "etape": "parcours",
+      "page": "/metier",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "projecteur : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.scene-nuit",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 3,
+    "mesures": 36,
+    "films d’ouverture": 10,
+    "films de transition": 10,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 14,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 5,
+    "tient dans l’écran": 2,
+    "fluidité": 10,
+    "défilement selon l’appareil": 5,
+    "mouvement": 10,
+    "effets du plan": 9,
+    "souris immobile": 6,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 4 étape(s) notée(s), 34 min de travail pour 115 min de budget, 6 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /, /contact, /films, /metier, /realisation.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture / (1366×768) : 2766 ms depuis le premier octet",
+    "Ouverture /contact (1366×768) : 2660 ms depuis le premier octet",
+    "Ouverture /films (1366×768) : 2629 ms depuis le premier octet",
+    "Ouverture /metier (1366×768) : 2567 ms depuis le premier octet",
+    "Ouverture /realisation (1366×768) : 2594 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2814 ms depuis le premier octet",
+    "Ouverture /contact (390×844) : 2679 ms depuis le premier octet",
+    "Ouverture /films (390×844) : 2595 ms depuis le premier octet",
+    "Ouverture /metier (390×844) : 2583 ms depuis le premier octet",
+    "Ouverture /realisation (390×844) : 2539 ms depuis le premier octet",
+    "bords de l’écran / 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 408 images d’intro, 36 de voile et 111 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /films : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /metier : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /realisation : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 422, tâche la plus longue 0 ms",
+    "Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 130, tâche la plus longue 0 ms",
+    "Fluidité /films 1366×768 (molette) : 0 % d'images lentes sur 482, tâche la plus longue 0 ms",
+    "Fluidité /metier 1366×768 (molette) : 0 % d'images lentes sur 326, tâche la plus longue 0 ms",
+    "Fluidité /realisation 1366×768 (molette) : 0 % d'images lentes sur 344, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1371, tâche la plus longue 0 ms",
+    "Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1342, tâche la plus longue 0 ms",
+    "Fluidité /films 390×844 (doigt) : 0 % d'images lentes sur 1345, tâche la plus longue 0 ms",
+    "Fluidité /metier 390×844 (doigt) : 0 % d'images lentes sur 1341, tâche la plus longue 0 ms",
+    "Fluidité /realisation 390×844 (doigt) : 0 % d'images lentes sur 1348, tâche la plus longue 0 ms",
+    "Vitesse / : 0.52 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.30 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /films : 0.42 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /metier : 0.33 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /realisation : 0.31 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 5 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en iris"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

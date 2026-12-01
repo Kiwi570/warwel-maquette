@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Emmanuel Roy",
+  "jobTitle": "Chef-opérateur de prise de vues",
+  "telephone": "+33684528472",
+  "email": "roy.emmanuel@kmel.bzh",
+  "knowsLanguage": ["br", "fr", "en"],
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "École nationale supérieure Louis-Lumière" },
+  "workLocation": [{ "@type": "Place", "name": "Rennes" }, { "@type": "Place", "name": "Paris" }]
+}
