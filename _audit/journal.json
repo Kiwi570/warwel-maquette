@@ -87,6 +87,118 @@
       "effetsRetires": [],
       "grilleDispenses": {},
       "notes": "Images Grok reçues à 19 h 14 pendant la construction. La plupart du temps d'audit est du temps machine (passes de 10 à 17 min)."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "films",
+        "realisation"
+      ],
+      "etapes": [
+        {
+          "etape": "audit complet et audit d'expérience (demande de l'utilisateur)",
+          "budget": 45,
+          "debut": "2026-12-01T13:48:41+01:00",
+          "fin": "2026-12-01T14:13:00+01:00"
+        },
+        {
+          "etape": "construction v2 : ouverture-jeu, fiches films et lecteur, carte, jeu du cadre",
+          "budget": 75,
+          "debut": "2026-12-01T14:15:00+01:00",
+          "fin": "2026-12-01T14:23:55+01:00"
+        },
+        {
+          "etape": "audit rapide, corrections, audit standard, passe des formats, aperçu",
+          "budget": 30,
+          "debut": "2026-12-01T14:23:55+01:00",
+          "fin": "2026-12-01T15:18:48+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T15:18:48+01:00",
+          "fin": "2026-12-01T15:18:48+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "choix des améliorations",
+          "debut": "2026-12-01T14:13:00+01:00",
+          "fin": "2026-12-01T14:15:00+01:00"
+        }
+      ],
+      "allersRetours": 1,
+      "modules": [],
+      "audit": {
+        "niveau": "standard + passe des formats",
+        "echecsPremierPassage": 40,
+        "relances": 2,
+        "corrections": [
+          "points de la carte remplacés par une liste de lieux (zones tactiles, recouvrements)",
+          "étiquettes de la carte en display none : elles élargissaient la page sur téléphone",
+          "fiche : image créée à l'ouverture",
+          "cartes de la sélection : lien vers la fiche sur la page Films (lien profond)"
+        ]
+      },
+      "effetsRetires": [
+        "projecteur (remplacé par le jeu du cadre)"
+      ],
+      "grilleDispenses": {},
+      "notes": ""
+    },
+    {
+      "version": 3,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "films",
+        "realisation",
+        "metier",
+        "commun"
+      ],
+      "etapes": [
+        {
+          "etape": "construction v3 : voix « je », filmographie par décennie, rythme de l'accueil, photo du manifeste",
+          "budget": 60,
+          "debut": "2026-12-01T15:20:00+01:00",
+          "fin": "2026-12-01T15:33:31+01:00"
+        },
+        {
+          "etape": "audit rapide, audit standard, passe des formats, aperçu",
+          "budget": 40,
+          "debut": "2026-12-01T15:33:31+01:00",
+          "fin": "2026-12-01T16:10:14+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-01T16:10:14+01:00",
+          "fin": "2026-12-01T16:10:14+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "choix de la suite",
+          "debut": "2026-12-01T15:18:30+01:00",
+          "fin": "2026-12-01T15:20:00+01:00"
+        }
+      ],
+      "allersRetours": 0,
+      "modules": [],
+      "audit": {
+        "niveau": "standard + passe des formats",
+        "echecsPremierPassage": 1,
+        "relances": 1,
+        "corrections": [
+          "compte « 1 film » par décennie : attribut data-modele-un (data-modele-1 ne passe pas dans dataset)",
+          "décennies en div et non en section (contrôle « section sans visuel »)"
+        ]
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": "Accueil de 12,3 à environ 9,7 écrans sur ordinateur (1440×900), pied de page compris."
     }
   ]
 }

@@ -84,27 +84,34 @@
    "texte": "Documentaires pour ARTE, France 2 et France 5, fictions en breton, films d’entreprise : l’image d’un projet, de A à Z, au service du propos d’un autre.",
    "action": "Parler d’un tournage",
    "voir": "Voir les films",
-   "info": "Tourne en breton, en français et en anglais",
+   "info": "Je tourne en breton, en français et en anglais",
    "aide": "Déplacez la souris : la lumière suit.",
-   "alt": "Deux femmes en costume d’époque, à contre-jour devant une fenêtre, dans une pièce sombre"
+   "alt": "Deux femmes en costume d’époque, à contre-jour devant une fenêtre, dans une pièce sombre",
+   "jeu": "Déplacez la lumière",
+   "jeuTactile": "Faites glisser la lumière",
+   "toutEclairer": "Tout éclairer",
+   "eteindre": "Rééteindre",
+   "poignee": "Lumière : flèches du clavier pour la déplacer"
   },
   "manifeste": {
    "sur": "Micher · le métier",
    "titre": "« La prise de vues impersonnelle, purement informative, ne m’intéresse pas. »",
    "texte": "Formé à l’école Louis-Lumière, j’ai gardé de la fiction le goût de la lumière, et je l’emporte en documentaire : c’est la même boîte à outils. Donner un point de vue à une image, même quand il faut aller vite.",
    "lien": "Ma façon de travailler",
-   "signature": "Emmanuel Roy"
+   "signature": "Emmanuel Roy",
+   "alt": "Un entretien filmé dans un intérieur : au premier plan, l’image cadrée sur le moniteur de la caméra",
+   "legende": "Le Dissident du KGB, ARTE : l’entretien et son cadre, sur le moniteur."
   },
   "plein": {
-   "g": "Lakaat",
-   "d": "war wel",
+   "g": "War",
+   "d": "wel",
    "legende": "War wel : « en vue, en évidence », en breton. Lakaat war wel : mettre en évidence, montrer.",
    "alt": "Une rangée de pins et son reflet parfait dans un étang, à l’aube"
   },
   "selection": {
    "sur": "Dibab filmoù · sélection",
    "titre": "Six films, six lumières",
-   "texte": "Kaboul, Moscou, la Grand-Chambre du Parlement de Bretagne, un bassin de lotus : quelques films où il tenait la caméra.",
+   "texte": "Kaboul, Moscou, la Grand-Chambre du Parlement de Bretagne, un bassin de lotus : quelques films où je tenais la caméra.",
    "tout": "Toute la filmographie",
    "region": "Sélection de films, défilement horizontal",
    "aide": "Faites glisser"
@@ -116,43 +123,47 @@
    "fictions": "fictions",
    "chaines": "chaînes de télévision",
    "pays": "pays de tournage",
-   "aide": "Comptés dans sa filmographie."
+   "aide": "Comptés dans ma filmographie."
   },
   "terrain": {
    "sur": "Au pied, partout",
    "titre": "Poser le cadre, où que ce soit",
-   "texte": "Il préfère le travail « au pied » : la caméra sur trépied oblige à anticiper, à comprendre le réel avant de le filmer. Poser un cadre, c’est déjà une vision du monde. L’épaule, oui, quand elle est choisie.",
-   "lieux": "Quelques lieux de tournage"
-  },
-  "projecteur": {
-   "sur": "Rééclairer",
-   "titre": "Rééclairer le lieu",
-   "texte": "En documentaire aussi, il rééclaire parfois radicalement le lieu d’une interview pour lui donner une atmosphère. À vous : déplacez le projecteur.",
-   "aide": "Déplacez la lumière sur la scène",
-   "aideTactile": "Faites glisser la lumière du doigt",
-   "toutEclairer": "Tout éclairer",
-   "eteindre": "Rééteindre",
-   "alt": "Une veillée dans un salon à lustre, éclairée à la bougie",
-   "poignee": "Projecteur : flèches du clavier pour le déplacer"
+   "texte": "Je préfère le travail « au pied » : la caméra sur trépied oblige à anticiper, à comprendre le réel avant de le filmer. Poser un cadre, c’est déjà une vision du monde. L’épaule, oui, quand elle est choisie.",
+   "lieux": "Quelques lieux de tournage",
+   "carte": "Carte des tournages",
+   "carteAide": "Touchez ou survolez un lieu : son point s’allume sur la carte, avec le film.",
+   "carteAlt": "Carte du monde"
   },
   "realisation": {
    "sur": "Seviñ · réalisation",
-   "titre": "Ses propres films",
-   "texte": "Il écrit et réalise aussi, en breton d’abord. Trois films, des festivals, et deux projets en écriture.",
-   "lien": "Ses films et ses projets"
+   "titre": "Mes propres films",
+   "texte": "J’écris et je réalise aussi, en breton d’abord. Trois films, des festivals, et deux projets en écriture.",
+   "lien": "Mes films et mes projets"
   },
   "presse": {
    "sur": "Kazetennoù · Tele",
    "titre": "On en parle",
-   "bali": "France 3 Bretagne lui consacre une émission de 48 minutes en breton, sous-titrée, le 7 octobre 2017.",
-   "fbe": "Films en Bretagne publie son portrait, « rener ar skeudenniñ », le 17 août 2015.",
+   "bali": "Une émission de 48 minutes en breton, sous-titrée, consacrée à ma vie et à mon travail, le 7 octobre 2017.",
+   "fbe": "Mon portrait, « rener ar skeudenniñ », par Nathalie Marcault, le 17 août 2015.",
    "lien": "Presse et télévision"
+  },
+  "cadre": {
+   "sur": "À vous de cadrer",
+   "titre": "Un plan, quatre formats",
+   "texte": "J’ai tourné en 35 mm, en Super 16, en HD ; Ar mor atav, mon film, est en Scope. Choisissez le format : le cadre se pose sur la même veillée.",
+   "alt": "Une veillée dans un salon à lustre, éclairée à la bougie",
+   "formats": "Formats",
+   "aide": "Le cadre change aussi en défilant.",
+   "f137": "35 mm classique",
+   "f166": "Super 16",
+   "f178": "HD 16:9",
+   "f239": "Scope"
   }
  },
  "films": {
   "sur": "Filmoù",
   "titre": "Films",
-  "texte": "Documentaires, fictions, films d’entreprise, captations : toute la filmographie, de son premier court métrage en 1993 à aujourd’hui.",
+  "texte": "Documentaires, fictions, films d’entreprise, captations : toute ma filmographie, de mon premier court métrage en 1993 à aujourd’hui.",
   "action": "Parler d’un tournage",
   "info": "{n} films, de 1993 à 2020",
   "avoir": "À voir",
@@ -174,13 +185,21 @@
   "diffusion": "Diffusion, production",
   "role": "Rôle",
   "sansAnnee": "—",
-  "bandeau": "Images de ses tournages",
-  "clients": "Ils lui ont confié leur image",
-  "clientsTexte": "Films d’entreprise et publicités, d’après son CV :"
+  "bandeau": "Images de mes tournages",
+  "clients": "Ils m’ont confié leur image",
+  "clientsTexte": "Films d’entreprise et publicités, pour :",
+  "decennies": "Aller à une décennie",
+  "annees": "Années",
+  "sansDate": "Sans date",
+  "sansDateTitre": "Films sans date",
+  "nFilms": "{n} films",
+  "nFilm": "{n} film",
+  "details": "Détails : {titre}",
+  "chaine": "Diffusion"
  },
  "realisation": {
   "sur": "Seviñ · réalisation",
-  "titre": "Ses propres films",
+  "titre": "Mes propres films",
   "texte": "Écrire, réaliser, en breton d’abord : une fiction, deux documentaires, des portraits, et deux projets en écriture.",
   "action": "Parler d’un projet",
   "info": "Sélectionné à Douarnenez en 2017 et 2021",
@@ -211,7 +230,7 @@
   },
   "coreal": {
    "titre": "Coréalisations",
-   "texte": "Avant ses propres films, des documentaires à quatre mains :"
+   "texte": "Avant mes propres films, des documentaires à quatre mains :"
   },
   "ecriture": {
    "sur": "O vezañ skrivet · en écriture",
@@ -227,7 +246,7 @@
     "genre": "Série · 10 épisodes de 10 min · soutenue par la Région Bretagne, France 3 et Brezhoweb",
     "texte": "Erell revient du Canada et retrouve la ferme de ses parents, sur la côte. La disparition d’un jeune réfugié soudanais la plonge dans une enquête qui révèle les tensions de la communauté, pendant qu’elle affronte les difficultés de sa propre vie."
    },
-   "avant": "Il a déjà coécrit Noli me tangere et Landes avec François-Xavier Vives, et suivi un atelier d’écriture de série en breton (Lann Vraz)."
+   "avant": "J’ai déjà coécrit Noli me tangere et Landes avec François-Xavier Vives, et suivi un atelier d’écriture de série en breton (Lann Vraz)."
   }
  },
  "metier": {
@@ -253,7 +272,7 @@
   },
   "formats": {
    "titre": "Du 35 mm au numérique",
-   "texte": "Il a connu le 35 mm et le Super 16 quand ces formats existaient encore. Depuis le numérique, il choisit l’outil selon le projet : il n’existe pas de caméra idéale en toutes circonstances.",
+   "texte": "J’ai connu le 35 mm et le Super 16 quand ces formats existaient encore. Depuis le numérique, je choisis l’outil selon le projet : il n’existe pas de caméra idéale en toutes circonstances.",
    "alt": "Un opérateur à l’œilleton d’une caméra 35 mm, en noir et blanc"
   },
   "parcours": {
@@ -264,7 +283,7 @@
   },
   "presse": {
    "titre": "Presse et télévision · Kazetennoù - Tele",
-   "texte": "Articles et émissions consacrés à son travail."
+   "texte": "Articles et émissions consacrés à mon travail."
   }
  },
  "contact": {
@@ -303,5 +322,17 @@
   "texte": "Cette page est sortie du cadre. Le reste du site, lui, est bien éclairé.",
   "retour": "Revenir à l’accueil",
   "alt": "Un trépied sans caméra et une petite lampe posée sur un plateau vide"
+ },
+ "fiche": {
+  "fermer": "Fermer",
+  "lire": "Lire l’extrait",
+  "lireAide": "La vidéo se charge depuis {source} quand vous cliquez.",
+  "sansExtrait": "Pas d’extrait en ligne pour ce film.",
+  "ailleurs": "Voir sur {source}",
+  "role": "Rôle",
+  "real": "Réalisation",
+  "diffusion": "Diffusion, production",
+  "duree": "Durée",
+  "ouvrir": "Ouvrir la fiche"
  }
 }

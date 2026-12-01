@@ -1,6 +1,6 @@
 /* Films · Filmoù : grand titre puis bandeau d'images, films à voir, filmographie complète filtrable, clients. */
 import { html } from '../../outils/gabarit.mjs';
-import { fin, slug, video } from '../gabarits/blocs.mjs';
+import { fin, slug, video, fiche, fiches } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'films', fichier: 'films', imagePartage: 'avdj1-1280.webp' };
 
@@ -14,11 +14,33 @@ const BANDEAU = [
 ];
 
 const GENRES = ['documentaire', 'fiction', 'corporate', 'captation', 'reportage'];
+const riche = (f) => !!(f.synopsis || f.video || f.image);
 
 export default (c) => {
   const films = [...c.donnees.films].sort((a, b) => (b.annee ?? 0) - (a.annee ?? 0));
   const avoir = films.filter((f) => f.video && f.image);
   const compte = films.length;
+  const groupes = [2020, 2010, 2000, 1990, null].map((d) => ({
+    d, id: d ? `d-${d}` : 'd-sans-date',
+    films: films.filter((f) => (d ? f.annee && Math.floor(f.annee / 10) * 10 === d : !f.annee)),
+  })).filter((g) => g.films.length);
+  const nb = (n) => c.s(n > 1 ? 'films.nFilms' : 'films.nFilm', { n });
+  const ligne = (f) => {
+    const k = slug(f.titre);
+    const chaine = f.diffusion.split(' · ')[0];
+    return html`<li class="ligne-film" id="f-${k}" data-genre="${f.genre}" data-cherche="${[f.titre, f.realisation, f.diffusion, f.annee || '', f.note || ''].join(' ')}">
+            <span class="lf-annee">${f.annee || c.s('films.sansAnnee')}</span>
+            <span class="lf-titre">${riche(f) ? html`<button type="button" class="lf-fiche" data-fiche="${k}">${f.titre}</button>` : html`<strong>${f.titre}</strong>`}${f.note ? html`<small>${f.note}</small>` : ''}</span>
+            <span class="lf-chaine" aria-hidden="true">${chaine}${f.duree && f.duree !== '—' ? ` · ${f.duree}` : ''}</span>
+            <span class="lf-details" id="det-${k}">
+              <span class="lf-real" data-etiquette="${c.s('films.real')}">${f.realisation}</span>
+              <span class="lf-diff" data-etiquette="${c.s('films.diffusion')}">${f.diffusion}</span>
+              <span class="lf-role" data-etiquette="${c.s('films.role')}">${f.role || ''}${f.duree && f.duree !== '—' ? html`<small>${f.duree}</small>` : ''}</span>
+            </span>
+            <span class="lf-video">${f.video ? html`<button type="button" class="lf-lire" data-fiche="${k}" aria-label="${c.s('fiche.lire')} : ${f.titre}"></button>` : ''}</span>
+            <button type="button" class="lf-plus" aria-expanded="false" aria-controls="det-${k}" aria-label="${c.s('films.details', { titre: f.titre })}"></button>
+          </li>`;
+  };
   return html`
 <section class="tete-films" id="debut">
   <div class="conteneur tete-films-texte">
@@ -44,11 +66,13 @@ export default (c) => {
     </div>
     <ul class="avoir-grille" data-anime="cascade">
       ${avoir.map((f) => html`<li class="avoir-carte">
-        ${c.media({ nom: f.image, alt: f.titre, classe: 'avoir-media', sizes: '(max-width: 760px) 90vw, 25vw' })}
-        <p class="avoir-genre">${c.t('films.' + f.genre)}${f.annee ? ` · ${f.annee}` : ''}</p>
-        <h3 class="avoir-titre">${f.titre}</h3>
-        <p class="avoir-real">${f.realisation} · ${f.diffusion.split(' · ')[0]}</p>
-        ${video(c, f.video)}
+        <button type="button" class="avoir-bouton" data-fiche="${slug(f.titre)}">
+          <span class="avoir-image">${c.media({ nom: f.image, alt: f.titre, classe: 'avoir-media', sizes: '(max-width: 760px) 90vw, 25vw' })}<span class="avoir-lire" aria-hidden="true"></span></span>
+          <span class="avoir-genre">${c.t('films.' + f.genre)}${f.annee ? ` · ${f.annee}` : ''}</span>
+          <span class="avoir-titre">${f.titre}</span>
+          <span class="avoir-real">${f.realisation} · ${f.diffusion.split(' · ')[0]}</span>
+          <span class="avoir-action">${c.t('fiche.lire')}</span>
+        </button>
       </li>`)}
     </ul>
   </div>
@@ -67,16 +91,17 @@ export default (c) => {
         <p class="index-compte" role="status" data-compte data-modele="${c.s('films.resultats')}">${c.t('films.resultats', { n: compte })}</p>
       </div>
     </div>
-    <ol class="liste-films" data-liste>
-      ${films.map((f) => html`<li class="ligne-film" id="f-${slug(f.titre)}" data-genre="${f.genre}" data-cherche="${[f.titre, f.realisation, f.diffusion, f.annee || '', f.note || ''].join(' ')}">
-        <span class="lf-annee">${f.annee || c.s('films.sansAnnee')}</span>
-        <span class="lf-titre"><strong>${f.titre}</strong>${f.note ? html`<small>${f.note}</small>` : ''}</span>
-        <span class="lf-real">${f.realisation}</span>
-        <span class="lf-diff">${f.diffusion}</span>
-        <span class="lf-role">${f.role || ''}${f.duree && f.duree !== '—' ? html`<small>${f.duree}</small>` : ''}</span>
-        <span class="lf-video">${video(c, f.video, null, f.titre)}</span>
-      </li>`)}
-    </ol>
+    <nav class="sauts" aria-label="${c.s('films.decennies')}" data-sauts>
+      ${groupes.map((g) => html`<a class="saut" href="#${g.id}" data-saut="${g.id}">${g.d ?? c.t('films.sansDate')}<span data-saut-n>${g.films.length}</span></a>`)}
+    </nav>
+    <div class="decennies" data-liste>
+      ${groupes.map((g) => html`<div class="decennie" id="${g.id}" role="group" aria-labelledby="${g.id}-t" data-decennie>
+        <h3 class="decennie-titre" id="${g.id}-t">${g.d ? html`<span class="decennie-sur">${c.t('films.annees')}</span><span class="decennie-an">${g.d}</span>` : html`<span class="decennie-an decennie-an--mot">${c.t('films.sansDateTitre')}</span>`}<span class="decennie-n" data-decennie-n data-modele="${c.s('films.nFilms')}" data-modele-un="${c.s('films.nFilm')}">${nb(g.films.length)}</span></h3>
+        <ol class="liste-films">
+          ${g.films.map((f) => ligne(f))}
+        </ol>
+      </div>`)}
+    </div>
     <p class="index-aucun" data-aucun hidden>${c.t('films.aucun')}</p>
   </div>
 </section>
@@ -93,5 +118,6 @@ export default (c) => {
 </section>
 
 ${fin(c)}
+${fiches(c, films.filter(riche).map((f) => fiche(c, f)))}
 `;
 };

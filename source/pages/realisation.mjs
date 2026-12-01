@@ -1,7 +1,7 @@
 /* Réalisation · Seviñ : ouverture scindée (les grands fonds de Me 'zo ganet), Ar mor atav, Me 'zo ganet,
    Avel en o blev et coréalisations, projets en écriture, appel final. */
 import { html } from '../../outils/gabarit.mjs';
-import { fin, video, viseur } from '../gabarits/blocs.mjs';
+import { fin, video, viseur, fiche, fiches, slug } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'realisation', fichier: 'realisation', imagePartage: 'mzg-abysses-1280.webp' };
 
@@ -39,7 +39,7 @@ export default (c) => {
       <p class="film-credits" data-anime>${c.t('realisation.ama.langues')}</p>
       <h3 class="film-sous" data-anime>${c.t('realisation.ama.festivals')}</h3>
       <ul class="festivals" data-anime="cascade">${R.festivals_ama.map((f) => html`<li>${f}</li>`)}</ul>
-      <p data-anime>${video(c, 'https://www.youtube.com/watch?v=l_8t8UjDZQE', c.t('realisation.ama.teaser'))}</p>
+      <p data-anime><button type="button" class="lien-video" data-fiche="ar-mor-atav">${c.t('realisation.ama.teaser')}</button></p>
     </div>
   </div>
   <ul class="conteneur photos-film" data-anime="cascade">
@@ -58,7 +58,7 @@ export default (c) => {
       <p class="film-credits" data-anime>${c.t('realisation.mzg.credits')}</p>
       <p class="film-credits" data-anime>${c.t('realisation.mzg.lieux')}</p>
       <ul class="festivals" data-anime="cascade">${R.festivals_mzg.map((f) => html`<li>${f}</li>`)}</ul>
-      <p data-anime>${video(c, 'https://www.youtube.com/watch?v=suIdHbDqWV0', c.t('realisation.mzg.voir'))}</p>
+      <p data-anime><button type="button" class="lien-video" data-fiche="me-zo-ganet-e-kreiz-ar-mor">${c.t('realisation.mzg.voir')}</button></p>
     </div>
     ${viseur(c, c.media({ nom: 'mzg-hydrophones', alt: 'Un anneau bleu lumineux : les tubes des hydrophones vus de l’intérieur', classe: 'film-grande', sizes: '(max-width: 760px) 90vw, 40vw', attrs: 'data-fx="zoom"' }))}
   </div>
@@ -78,7 +78,7 @@ export default (c) => {
       <p data-anime>${c.t('realisation.avel.texte')}</p>
       <p class="film-credits" data-anime>${c.t('realisation.avel.credits')}</p>
       <p class="film-credits" data-anime>${c.t('realisation.avel.diffusion')}</p>
-      <p data-anime>${video(c, 'https://www.youtube.com/watch?v=UwMTprM3PLA', c.t('realisation.avel.voir'))}</p>
+      <p data-anime><button type="button" class="lien-video" data-fiche="avel-en-o-blev">${c.t('realisation.avel.voir')}</button></p>
       ${c.media({ nom: 'avel-portraits', alt: 'Avel en o blev : quatre portraits des chanteuses', classe: 'avel-portraits', sizes: '(max-width: 760px) 90vw, 40vw' })}
     </div>
   </div>
@@ -107,5 +107,10 @@ export default (c) => {
 </section>
 
 ${fin(c)}
+${fiches(c, [
+  fiche(c, { titre: c.s('realisation.ama.titre'), genreTexte: c.s('realisation.ama.genre'), annee: 2016, realisation: 'Emmanuel Roy', diffusion: 'Kalanna · Tébéo · TébéSud · TVR', role: 'Écriture et réalisation (image Fabrice Richard)', duree: '34 min', synopsis: c.s('realisation.ama.texte'), image: 'ama-tifenn', video: 'https://www.youtube.com/watch?v=l_8t8UjDZQE' }),
+  fiche(c, { titre: c.s('realisation.mzg.titre'), genreTexte: c.s('realisation.mzg.genre'), realisation: 'Emmanuel Roy', diffusion: 'Tita B · France Télévisions', role: 'Réalisation', duree: '52 min', synopsis: c.s('realisation.mzg.texte'), image: 'mzg-abysses', video: 'https://www.youtube.com/watch?v=suIdHbDqWV0' }),
+  fiche(c, { titre: c.s('realisation.avel.titre'), genreTexte: c.s('realisation.avel.genre'), realisation: 'Emmanuel Roy', diffusion: 'Kalanna · France 3 Bretagne · Tébéo · TébéSud · TVR', role: 'Réalisation', duree: '52 min et 4 × 13 min', synopsis: c.s('realisation.avel.texte'), image: 'avel-portraits', video: 'https://www.youtube.com/watch?v=UwMTprM3PLA' }),
+])}
 `;
 };

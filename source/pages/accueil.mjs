@@ -1,8 +1,8 @@
-/* Accueil : « La lumière ». Ouverture qui s'expose sous un halo, manifeste, plein écran « Lakaat war wel »,
-   sélection de six films en travelling, chiffres et diffuseurs, mur des tournages, projecteur à déplacer,
-   ses propres films, appel final. Chaque section a au moins un effet au défilement. */
+/* Accueil : « La lumière ». Ouverture-jeu (la lumière se promène), manifeste, plein écran « War wel »,
+   sélection de six films en travelling, chiffres et diffuseurs, terrain et carte des tournages, jeu du cadre,
+   mes propres films, appel final. Viser 9 écrans. Chaque section a au moins un effet au défilement. */
 import { html } from '../../outils/gabarit.mjs';
-import { viseur, fin, slug } from '../gabarits/blocs.mjs';
+import { viseur, fin, slug, fiche, fiches } from '../gabarits/blocs.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'ouverture-1280.webp' };
 
@@ -18,16 +18,12 @@ const SELECTION = [
 const TERRAIN = [
   { image: 'kgb-neige', legende: 'Russie · Le Dissident du KGB', alt: 'Tournage dans la neige, en Russie', cadrage: '50% 50%' },
   { image: 'afghanistan-toit', legende: 'Kaboul · Afghanistan, l’héritage des French Doctors', alt: 'Interview d’un médecin sur un toit de Kaboul, caméra sur trépied', cadrage: '45% 55%' },
-  { image: 'plantes-japon', legende: 'Japon · Secrets de plantes', alt: 'La caméra parmi les feuilles de lotus, au Japon', cadrage: '50% 40%' },
-  { image: 'kgb-entretien', legende: 'Entretien · Le Dissident du KGB', alt: 'Un entretien filmé dans un intérieur, l’image sur le moniteur', cadrage: '45% 50%' },
-  { image: 'plantes-pilier', legende: 'Secrets de plantes', alt: 'Une caméra sur grue devant un pilier de pierre sculpté', cadrage: '55% 45%' },
-  { image: 'afghanistan-kaboul', legende: 'Kaboul · Afghanistan, l’héritage des French Doctors', alt: 'L’équipe filme sur une terrasse face aux collines de Kaboul', cadrage: '50% 55%' },
 ];
 
 export default (c) => {
   const films = c.donnees.films;
   const nb = (g) => films.filter((f) => f.genre === g).length;
-  const pays = c.donnees.lieux.flatMap((l) => l.pays.split(', ')).length;
+  const pays = c.donnees.lieux.pays.flatMap((l) => l.pays.split(', ')).length;
   const chaines = c.donnees.diffuseurs.length;
   const affiches = [
     { image: 'ama-affiche', ancre: 'ar-mor-atav', titre: 'Ar mor atav', genre: 'Fiction · 34 min', note: 'Douarnenez 2017 · Celtic Media Festival 2018' },
@@ -37,8 +33,13 @@ export default (c) => {
   return html`
 <section class="hero" id="debut" data-gouttiere="#0F1314">
   ${c.media({ nom: 'ouverture', alt: c.s('accueil.hero.alt') , cadrage: '42% 45%', cadrageMobile: '45% 45%', priorite: true, classe: 'hero-media', sizes: '100vw' })}
-  <div class="hero-lumiere" data-effet="exposition" data-souris aria-hidden="true"><span class="hero-ombre"></span><span class="halo" data-iris-centre="disque"></span></div>
+  <div class="hero-lumiere" data-effet="exposition" data-souris data-grille="manipuler" aria-hidden="true"><span class="hero-ombre"></span><span class="hero-chaud"></span><span class="halo" data-iris-centre="disque"></span></div>
   <div class="poussiere" data-effet="poussiere" data-audit-ignorer aria-hidden="true">${Array.from({ length: 16 }, (_, i) => html`<i style="--x:${(i * 6.1 + 2).toFixed(1)}%;--y:${(i * 37) % 90}%;--t:${(i % 3) + 2}px;--d:${9 + (i % 5) * 2.2}s;--r:${(-i * 1.3).toFixed(1)}s;--dx:${10 + (i % 4) * 6}px"></i>`)}</div>
+  <button type="button" class="hero-poignee" aria-label="${c.s('accueil.hero.poignee')}"><span></span></button>
+  <div class="hero-jeu hero-suite">
+    <p class="hero-jeu-aide"><span class="aide-souris">${c.t('accueil.hero.jeu')}</span><span class="aide-doigt">${c.t('accueil.hero.jeuTactile')}</span></p>
+    <button type="button" class="bouton bouton--contour hero-tout" aria-pressed="false" data-texte-oui="${c.s('accueil.hero.eteindre')}" data-texte-non="${c.s('accueil.hero.toutEclairer')}">${c.t('accueil.hero.toutEclairer')}</button>
+  </div>
   <div class="hero-texte">
     <p class="sur hero-sur masque-ecran-tres-bas">${c.t('accueil.hero.sur')}</p>
     <h1 class="hero-titre"><span class="ligne-masque"><span class="hero-ligne">${c.t('accueil.hero.titre1')}</span></span><span class="ligne-masque"><span class="hero-ligne">${c.t('accueil.hero.titre2')} <em>${c.t('accueil.hero.titreMot')}</em></span></span></h1>
@@ -60,11 +61,14 @@ export default (c) => {
       <p class="manifeste-p" data-anime>${c.t('accueil.manifeste.texte')}</p>
       <p class="manifeste-signe" data-anime><span>${c.t('accueil.manifeste.signature')}</span> ${c.lien('metier', { classe: 'lien-fleche', texte: c.t('accueil.manifeste.lien') })}</p>
     </div>
-    ${viseur(c, c.media({ nom: 'camera-35', alt: c.s('metier.formats.alt'), cadrage: '40% 45%', classe: 'manifeste-media', sizes: '(max-width: 760px) 90vw, 32vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' }), 'manifeste-viseur')}
+    <figure class="manifeste-figure">
+      ${viseur(c, c.media({ nom: 'kgb-entretien', alt: c.s('accueil.manifeste.alt'), cadrage: '40% 50%', classe: 'manifeste-media', sizes: '(max-width: 760px) 90vw, 36vw', attrs: 'data-fx="parallaxe" data-fx-force="6"' }), 'manifeste-viseur')}
+      <figcaption class="manifeste-legende">${c.t('accueil.manifeste.legende')}</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="plein" id="war-wel" data-fx="plein-ecran" data-fx-depart="inset(18% 22% 18% 22% round 4px)" style="--fx-longueur: 170svh">
+<section class="plein" id="war-wel" data-fx="plein-ecran" data-fx-depart="inset(9% 12% 9% 12% round 4px)" style="--fx-longueur: 135svh">
   <div data-collant>
     ${c.media({ nom: 'pins', alt: c.s('accueil.plein.alt'), cadrage: '50% 50%', sizes: '100vw', classe: 'plein-media' })}
     <p class="plein-mots" aria-hidden="true"><span data-fx-ecarte="g">${c.t('accueil.plein.g')}</span><span data-fx-ecarte="d">${c.t('accueil.plein.d')}</span></p>
@@ -86,7 +90,7 @@ export default (c) => {
   <div class="travelling" data-galerie tabindex="0" role="region" aria-label="${c.s('accueil.selection.region')}">
     <ol class="travelling-piste" data-effet="travelling">
       ${SELECTION.map((f) => html`<li class="film-carte">
-        ${c.lien('films', { ancre: 'f-' + slug(f.titre), classe: 'film-lien', texte: html`${c.media({ nom: f.image, alt: f.titre, cadrage: f.cadrage, classe: 'film-media', sizes: '(max-width: 760px) 78vw, 30vw' })}<span class="film-voile" aria-hidden="true"></span>
+        ${c.lien('films', { ancre: 'f-' + slug(f.titre), params: 'fiche=' + slug(f.titre), classe: 'film-lien', texte: html`${c.media({ nom: f.image, alt: f.titre, cadrage: f.cadrage, classe: 'film-media', sizes: '(max-width: 760px) 78vw, 30vw' })}<span class="film-voile" aria-hidden="true"></span>
         <span class="film-texte"><span class="film-genre">${f.genre}</span><span class="film-titre">${f.titre}</span><span class="film-real">${f.real} · ${f.diff}</span></span>` })}
       </li>`)}
     </ol>
@@ -118,57 +122,71 @@ export default (c) => {
 
 <section class="terrain" id="terrain">
   <div class="conteneur terrain-grille">
-    <div class="terrain-texte">
-      <p class="sur" data-anime>${c.t('accueil.terrain.sur')}</p>
-      <h2 data-anime="lignes">${c.t('accueil.terrain.titre')}</h2>
-      <p data-anime>${c.t('accueil.terrain.texte')}</p>
-      <h3 class="terrain-sous" data-anime>${c.t('accueil.terrain.lieux')}</h3>
-      <ul class="lieux" data-anime="cascade">${c.donnees.lieux.map((l) => html`<li><strong>${l.pays}</strong>${l.lieu ? html` <span>${l.lieu}</span>` : ''}</li>`)}</ul>
+    <div class="terrain-gauche">
+      <div class="terrain-texte">
+        <p class="sur" data-anime>${c.t('accueil.terrain.sur')}</p>
+        <h2 data-anime="lignes">${c.t('accueil.terrain.titre')}</h2>
+        <p data-anime>${c.t('accueil.terrain.texte')}</p>
+      </div>
+      <ul class="mur">
+        ${TERRAIN.map((t, i) => html`<li class="mur-item mur-item--${i + 1}">
+          ${viseur(c, c.media({ nom: t.image, alt: t.alt, cadrage: t.cadrage, classe: 'mur-media', sizes: '(max-width: 760px) 45vw, 18vw', attrs: 'data-fx="vitesse" data-fx-force="2"' }))}
+          <p class="mur-legende">${t.legende}</p>
+        </li>`)}
+      </ul>
     </div>
-    <ul class="mur">
-      ${TERRAIN.map((t, i) => html`<li class="mur-item mur-item--${i + 1}">
-        ${viseur(c, c.media({ nom: t.image, alt: t.alt, cadrage: t.cadrage, classe: 'mur-media', sizes: '(max-width: 760px) 45vw, 18vw', attrs: 'data-fx="vitesse" data-fx-force="2"' }))}
-        <p class="mur-legende">${t.legende}</p>
-      </li>`)}
-    </ul>
+    <div class="carte" data-effet="carte">
+      <h3 class="carte-titre">${c.t('accueil.terrain.carte')}</h3>
+      <div class="carte-fond">
+        <img class="carte-monde" src="/assets/images/carte-monde.svg" alt="" width="1000" height="367" loading="lazy" decoding="async">
+        <ul class="carte-points" aria-hidden="true">
+          ${c.donnees.lieux.points.map((p, i) => html`<li class="carte-point${p.lon > -10 ? ' carte-point--gauche' : ''}" data-point="${i}" style="--x:${((p.lon + 180) / 360 * 100).toFixed(2)}%;--y:${((76 - p.lat) / 132 * 100).toFixed(2)}%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>${p.pays}</strong> ${p.lieu}<em>${p.film}</em></span>
+          </li>`)}
+        </ul>
+      </div>
+      <ul class="carte-lieux">
+        ${c.donnees.lieux.points.map((p, i) => html`<li><button type="button" class="carte-lieu" data-lieu="${i}" aria-pressed="false"><strong>${p.pays}</strong> <span>${p.lieu}</span></button></li>`)}
+      </ul>
+      <p class="carte-aide">${c.t('accueil.terrain.carteAide')}</p>
+    </div>
   </div>
 </section>
 
-<section class="projecteur" id="reeclairer">
-  <div class="conteneur projecteur-tete">
-    <div>
-      <p class="sur" data-anime>${c.t('accueil.projecteur.sur')}</p>
-      <h2 data-anime="lignes">${c.t('accueil.projecteur.titre')}</h2>
+<section class="cadre-jeu" id="cadre">
+  <div class="conteneur cadre-grille">
+    <div class="cadre-tete">
+      <p class="sur" data-anime>${c.t('accueil.cadre.sur')}</p>
+      <h2 data-anime="lignes">${c.t('accueil.cadre.titre')}</h2>
+      <p data-anime>${c.t('accueil.cadre.texte')}</p>
+      <div class="cadre-formats" role="group" aria-label="${c.s('accueil.cadre.formats')}">
+        ${[['1.37', 'f137'], ['1.66', 'f166'], ['1.78', 'f178'], ['2.39', 'f239']].map(([r, k], i) => html`<button type="button" class="cadre-format" data-ratio="${r}" aria-pressed="${i === 0 ? 'true' : 'false'}"><strong>${r.replace('.', ',')}</strong><span>${c.t('accueil.cadre.' + k)}</span></button>`)}
+      </div>
+      <p class="cadre-aide">${c.t('accueil.cadre.aide')}</p>
     </div>
-    <p data-anime>${c.t('accueil.projecteur.texte')}</p>
-  </div>
-  <div class="conteneur">
-    <div class="scene" data-scene-projecteur data-effet="projecteur" data-souris data-grille="manipuler">
-      ${c.media({ nom: 'veillee', alt: c.s('accueil.projecteur.alt'), cadrage: '55% 50%', classe: 'scene-media', sizes: '(max-width: 760px) 100vw, 1240px' })}
-      <div class="scene-nuit" aria-hidden="true"></div>
-      <button type="button" class="scene-poignee" aria-label="${c.s('accueil.projecteur.poignee')}"><span></span></button>
+    <div class="cadre-scene" data-cadre data-effet="cadre" data-grille="manipuler">
+      ${c.media({ nom: 'veillee', alt: c.s('accueil.cadre.alt'), cadrage: '55% 50%', classe: 'cadre-media', sizes: '(max-width: 1100px) 100vw, 860px' })}
+      <span class="cadre-coins" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <p class="cadre-ratio" aria-hidden="true">1,37</p>
     </div>
-    <p class="scene-pied"><span class="scene-aide scene-aide--souris">${c.t('accueil.projecteur.aide')}</span><span class="scene-aide scene-aide--doigt">${c.t('accueil.projecteur.aideTactile')}</span>
-      <button type="button" class="bouton bouton--contour scene-tout" aria-pressed="false" data-texte-oui="${c.s('accueil.projecteur.eteindre')}" data-texte-non="${c.s('accueil.projecteur.toutEclairer')}">${c.t('accueil.projecteur.toutEclairer')}</button></p>
   </div>
 </section>
 
 <section class="sevin theme-papier" id="realisation">
   <div class="conteneur">
+    <div class="sevin-grille">
     <div class="sevin-tete">
-      <div>
-        <p class="sur" lang="br" data-anime>${c.t('accueil.realisation.sur')}</p>
-        <h2 data-anime="lignes">${c.t('accueil.realisation.titre')}</h2>
-      </div>
-      <div>
-        <p data-anime>${c.t('accueil.realisation.texte')}</p>
-        <p data-anime>${c.lien('realisation', { classe: 'lien-fleche', texte: c.t('accueil.realisation.lien') })}</p>
-      </div>
+      <p class="sur" lang="br" data-anime>${c.t('accueil.realisation.sur')}</p>
+      <h2 data-anime="lignes">${c.t('accueil.realisation.titre')}</h2>
+      <p data-anime>${c.t('accueil.realisation.texte')}</p>
+      <p data-anime>${c.lien('realisation', { classe: 'lien-fleche', texte: c.t('accueil.realisation.lien') })}</p>
     </div>
     <ul class="affiches" data-anime="cascade">
       ${affiches.map((a) => html`<li class="affiche">${c.lien('realisation', { ancre: a.ancre, classe: 'affiche-lien', texte: html`${c.media({ nom: a.image, alt: c.s('realisation.' + (a.ancre === 'ar-mor-atav' ? 'ama' : a.ancre === 'me-zo-ganet' ? 'mzg' : 'avel') + '.titre'), cadrage: '50% 50%', classe: 'affiche-media', sizes: '(max-width: 760px) 70vw, 26vw' })}
         <span class="affiche-titre">${a.titre}</span><span class="affiche-genre">${a.genre}</span><span class="affiche-note">${a.note}</span>` })}</li>`)}
     </ul>
+    </div>
     <div class="presse-court">
       <p class="sur" lang="br">${c.t('accueil.presse.sur')}</p>
       <ul class="presse-liste" data-anime="cascade">

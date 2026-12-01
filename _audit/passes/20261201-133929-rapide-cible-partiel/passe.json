@@ -1,0 +1,17 @@
+{
+ "id": "20261201-133929-rapide-cible-partiel",
+ "date": "2026-12-01T13:44:08.223Z",
+ "niveau": "rapide",
+ "pages": "/,/films,/realisation",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours"
+ ],
+ "version": "2",
+ "echecs": 1,
+ "aRegarder": 7,
+ "nonLances": 1,
+ "manquants": 1,
+ "statut": "échecs"
+}

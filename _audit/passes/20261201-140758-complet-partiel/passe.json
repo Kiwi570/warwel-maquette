@@ -1,0 +1,16 @@
+{
+ "id": "20261201-140758-complet-partiel",
+ "date": "2026-12-01T14:14:45.664Z",
+ "niveau": "complet",
+ "pages": "toutes",
+ "etapes": [
+  "mesures",
+  "ecran"
+ ],
+ "version": "2",
+ "echecs": 0,
+ "aRegarder": 8,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

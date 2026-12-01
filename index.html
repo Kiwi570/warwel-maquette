@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/gloock-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#0F1314">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -111,8 +111,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/ouverture-1280.webp" srcset="/assets/images/ouverture-640.webp 640w, /assets/images/ouverture-1280.webp 1280w, /assets/images/ouverture-1920.webp 1920w, /assets/images/ouverture-2560.webp 2560w" sizes="100vw" alt="Deux femmes en costume d’époque, à contre-jour devant une fenêtre, dans une pièce sombre" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
-  <div class="hero-lumiere" data-effet="exposition" data-souris aria-hidden="true"><span class="hero-ombre"></span><span class="halo" data-iris-centre="disque"></span></div>
+  <div class="hero-lumiere" data-effet="exposition" data-souris data-grille="manipuler" aria-hidden="true"><span class="hero-ombre"></span><span class="hero-chaud"></span><span class="halo" data-iris-centre="disque"></span></div>
   <div class="poussiere" data-effet="poussiere" data-audit-ignorer aria-hidden="true"><i style="--x:2.0%;--y:0%;--t:2px;--d:9s;--r:0.0s;--dx:10px"></i><i style="--x:8.1%;--y:37%;--t:3px;--d:11.2s;--r:-1.3s;--dx:16px"></i><i style="--x:14.2%;--y:74%;--t:4px;--d:13.4s;--r:-2.6s;--dx:22px"></i><i style="--x:20.3%;--y:21%;--t:2px;--d:15.600000000000001s;--r:-3.9s;--dx:28px"></i><i style="--x:26.4%;--y:58%;--t:3px;--d:17.8s;--r:-5.2s;--dx:10px"></i><i style="--x:32.5%;--y:5%;--t:4px;--d:9s;--r:-6.5s;--dx:16px"></i><i style="--x:38.6%;--y:42%;--t:2px;--d:11.2s;--r:-7.8s;--dx:22px"></i><i style="--x:44.7%;--y:79%;--t:3px;--d:13.4s;--r:-9.1s;--dx:28px"></i><i style="--x:50.8%;--y:26%;--t:4px;--d:15.600000000000001s;--r:-10.4s;--dx:10px"></i><i style="--x:56.9%;--y:63%;--t:2px;--d:17.8s;--r:-11.7s;--dx:16px"></i><i style="--x:63.0%;--y:10%;--t:3px;--d:9s;--r:-13.0s;--dx:22px"></i><i style="--x:69.1%;--y:47%;--t:4px;--d:11.2s;--r:-14.3s;--dx:28px"></i><i style="--x:75.2%;--y:84%;--t:2px;--d:13.4s;--r:-15.6s;--dx:10px"></i><i style="--x:81.3%;--y:31%;--t:3px;--d:15.600000000000001s;--r:-16.9s;--dx:16px"></i><i style="--x:87.4%;--y:68%;--t:4px;--d:17.8s;--r:-18.2s;--dx:22px"></i><i style="--x:93.5%;--y:15%;--t:2px;--d:9s;--r:-19.5s;--dx:28px"></i></div>
+  <button type="button" class="hero-poignee" aria-label="Lumière : flèches du clavier pour la déplacer"><span></span></button>
+  <div class="hero-jeu hero-suite">
+    <p class="hero-jeu-aide"><span class="aide-souris">Déplacez la lumière</span><span class="aide-doigt">Faites glisser la lumière</span></p>
+    <button type="button" class="bouton bouton--contour hero-tout" aria-pressed="false" data-texte-oui="Rééteindre" data-texte-non="Tout éclairer">Tout éclairer</button>
+  </div>
   <div class="hero-texte">
     <p class="sur hero-sur masque-ecran-tres-bas">Chef-opérateur de prise de vues · Rennes, Paris</p>
     <h1 class="hero-titre"><span class="ligne-masque"><span class="hero-ligne">Mettre</span></span><span class="ligne-masque"><span class="hero-ligne">en <em>lumière</em></span></span></h1>
@@ -122,7 +127,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <a href="/contact" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Parler d’un tournage</a>
       <a href="/films" class="lien-fleche" data-libelle="Films">Voir les films</a>
     </p>
-    <p class="hero-info hero-suite" data-info-cle>Tourne en breton, en français et en anglais</p>
+    <p class="hero-info hero-suite" data-info-cle>Je tourne en breton, en français et en anglais</p>
   </div>
 </section>
 <section class="manifeste theme-papier" id="manifeste">
@@ -133,21 +138,24 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="manifeste-p" data-anime>Formé à l’école Louis-Lumière, j’ai gardé de la fiction le goût de la lumière, et je l’emporte en documentaire : c’est la même boîte à outils. Donner un point de vue à une image, même quand il faut aller vite.</p>
       <p class="manifeste-signe" data-anime><span>Emmanuel Roy</span> <a href="/metier" class="lien-fleche" data-libelle="Le métier">Ma façon de travailler</a></p>
     </div>
-    <div class="viseur manifeste-viseur"><figure class="media manifeste-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:40% 45%">
+    <figure class="manifeste-figure">
+      <div class="viseur manifeste-viseur"><figure class="media manifeste-media" data-fx="parallaxe" data-fx-force="6" style="--cadrage:40% 50%">
   <picture>
-    <img src="/assets/images/camera-35-800.webp" srcset="/assets/images/camera-35-640.webp 640w, /assets/images/camera-35-800.webp 800w" sizes="(max-width: 760px) 90vw, 32vw" alt="Un opérateur à l’œilleton d’une caméra 35 mm, en noir et blanc" width="800" height="600" loading="lazy" decoding="async">
+    <img src="/assets/images/kgb-entretien-1600.webp" srcset="/assets/images/kgb-entretien-1024.webp 1024w, /assets/images/kgb-entretien-1168.webp 1168w, /assets/images/kgb-entretien-1600.webp 1600w" sizes="(max-width: 760px) 90vw, 36vw" alt="Un entretien filmé dans un intérieur : au premier plan, l’image cadrée sur le moniteur de la caméra" width="1600" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
+      <figcaption class="manifeste-legende">Le Dissident du KGB, ARTE : l’entretien et son cadre, sur le moniteur.</figcaption>
+    </figure>
   </div>
 </section>
-<section class="plein" id="war-wel" data-fx="plein-ecran" data-fx-depart="inset(18% 22% 18% 22% round 4px)" style="--fx-longueur: 170svh">
+<section class="plein" id="war-wel" data-fx="plein-ecran" data-fx-depart="inset(9% 12% 9% 12% round 4px)" style="--fx-longueur: 135svh">
   <div data-collant>
     <figure class="media plein-media" style="--cadrage:50% 50%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/pins-mobile-640.webp 640w" sizes="100vw">
     <img src="/assets/images/pins-1280.webp" srcset="/assets/images/pins-640.webp 640w, /assets/images/pins-1280.webp 1280w, /assets/images/pins-1920.webp 1920w, /assets/images/pins-2560.webp 2560w" sizes="100vw" alt="Une rangée de pins et son reflet parfait dans un étang, à l’aube" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <p class="plein-mots" aria-hidden="true"><span data-fx-ecarte="g">Lakaat</span><span data-fx-ecarte="d">war wel</span></p>
+    <p class="plein-mots" aria-hidden="true"><span data-fx-ecarte="g">War</span><span data-fx-ecarte="d">wel</span></p>
     <p class="plein-legende" data-fx-apres>War wel : « en vue, en évidence », en breton. Lakaat war wel : mettre en évidence, montrer.</p>
   </div>
 </section>
@@ -158,49 +166,49 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 data-anime="lignes">Six films, six lumières</h2>
     </div>
     <div>
-      <p data-anime>Kaboul, Moscou, la Grand-Chambre du Parlement de Bretagne, un bassin de lotus : quelques films où il tenait la caméra.</p>
+      <p data-anime>Kaboul, Moscou, la Grand-Chambre du Parlement de Bretagne, un bassin de lotus : quelques films où je tenais la caméra.</p>
       <p data-anime><a href="/films" class="lien-fleche" data-libelle="Films">Toute la filmographie</a></p>
     </div>
   </div>
   <div class="travelling" data-galerie tabindex="0" role="region" aria-label="Sélection de films, défilement horizontal">
     <ol class="travelling-piste" data-effet="travelling">
       <li class="film-carte">
-        <a href="/films#f-lann-vraz" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:50% 35%">
+        <a href="/films?fiche=lann-vraz#f-lann-vraz" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:50% 35%">
   <picture>
     <img src="/assets/images/lann-vraz-megaphone-1600.webp" srcset="/assets/images/lann-vraz-megaphone-1024.webp 1024w, /assets/images/lann-vraz-megaphone-1168.webp 1168w, /assets/images/lann-vraz-megaphone-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 30vw" alt="Lann Vraz" width="1600" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure><span class="film-voile" aria-hidden="true"></span>
         <span class="film-texte"><span class="film-genre">Fiction · 2012</span><span class="film-titre">Lann Vraz</span><span class="film-real">Soazig Daniellou · France Télévisions · Kalanna</span></span></a>
       </li><li class="film-carte">
-        <a href="/films#f-afghanistan-l-heritage-des-french-doctors" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:70% 55%">
+        <a href="/films?fiche=afghanistan-l-heritage-des-french-doctors#f-afghanistan-l-heritage-des-french-doctors" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:70% 55%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/afghanistan-epave-mobile-640.webp 640w, /assets/images/afghanistan-epave-mobile-1080.webp 1080w" sizes="(max-width: 760px) 78vw, 30vw">
     <img src="/assets/images/afghanistan-epave-1280.webp" srcset="/assets/images/afghanistan-epave-640.webp 640w, /assets/images/afghanistan-epave-1280.webp 1280w, /assets/images/afghanistan-epave-1920.webp 1920w, /assets/images/afghanistan-epave-2560.webp 2560w" sizes="(max-width: 760px) 78vw, 30vw" alt="Afghanistan, l’héritage des French Doctors" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure><span class="film-voile" aria-hidden="true"></span>
         <span class="film-texte"><span class="film-genre">Documentaire · 2018</span><span class="film-titre">Afghanistan, l’héritage des French Doctors</span><span class="film-real">Nicolas Jallot · France 2</span></span></a>
       </li><li class="film-carte">
-        <a href="/films#f-a-vous-de-juger" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:50% 62%">
+        <a href="/films?fiche=a-vous-de-juger#f-a-vous-de-juger" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:50% 62%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/avdj1-mobile-640.webp 640w, /assets/images/avdj1-mobile-1080.webp 1080w" sizes="(max-width: 760px) 78vw, 30vw">
     <img src="/assets/images/avdj1-1280.webp" srcset="/assets/images/avdj1-640.webp 640w, /assets/images/avdj1-1280.webp 1280w, /assets/images/avdj1-1920.webp 1920w, /assets/images/avdj1-2560.webp 2560w" sizes="(max-width: 760px) 78vw, 30vw" alt="À vous de juger" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure><span class="film-voile" aria-hidden="true"></span>
         <span class="film-texte"><span class="film-genre">Documentaire · 2019</span><span class="film-titre">À vous de juger</span><span class="film-real">Brigitte Chevet · France 3</span></span></a>
       </li><li class="film-carte">
-        <a href="/films#f-le-dissident-du-kgb" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:52% 45%">
+        <a href="/films?fiche=le-dissident-du-kgb#f-le-dissident-du-kgb" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:52% 45%">
   <picture>
     <img src="/assets/images/kgb-place-rouge-1600.webp" srcset="/assets/images/kgb-place-rouge-1024.webp 1024w, /assets/images/kgb-place-rouge-1168.webp 1168w, /assets/images/kgb-place-rouge-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 30vw" alt="Le Dissident du KGB" width="1600" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure><span class="film-voile" aria-hidden="true"></span>
         <span class="film-texte"><span class="film-genre">Documentaire · 2009</span><span class="film-titre">Le Dissident du KGB</span><span class="film-real">Nicolas Jallot · ARTE</span></span></a>
       </li><li class="film-carte">
-        <a href="/films#f-secrets-de-plantes-l-ortie-le-lotus" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:60% 30%">
+        <a href="/films?fiche=secrets-de-plantes-l-ortie-le-lotus#f-secrets-de-plantes-l-ortie-le-lotus" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:60% 30%">
   <picture>
     <img src="/assets/images/plantes-lotus-1600.webp" srcset="/assets/images/plantes-lotus-1024.webp 1024w, /assets/images/plantes-lotus-1168.webp 1168w, /assets/images/plantes-lotus-1600.webp 1600w" sizes="(max-width: 760px) 78vw, 30vw" alt="Secrets de plantes : L’ortie, Le lotus" width="1600" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure><span class="film-voile" aria-hidden="true"></span>
         <span class="film-texte"><span class="film-genre">Documentaire · 2008</span><span class="film-titre">Secrets de plantes : L’ortie, Le lotus</span><span class="film-real">François-Xavier Vives · ARTE</span></span></a>
       </li><li class="film-carte">
-        <a href="/films#f-le-martyre-de-saint-sebastien-debussy" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:61% 60%">
+        <a href="/films?fiche=le-martyre-de-saint-sebastien-debussy#f-le-martyre-de-saint-sebastien-debussy" class="film-lien" data-libelle="Films"><figure class="media film-media" style="--cadrage:61% 60%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/cd-abbaye-mobile-640.webp 640w, /assets/images/cd-abbaye-mobile-1080.webp 1080w" sizes="(max-width: 760px) 78vw, 30vw">
     <img src="/assets/images/cd-abbaye-1280.webp" srcset="/assets/images/cd-abbaye-640.webp 640w, /assets/images/cd-abbaye-1280.webp 1280w, /assets/images/cd-abbaye-1920.webp 1920w, /assets/images/cd-abbaye-2560.webp 2560w" sizes="(max-width: 760px) 78vw, 30vw" alt="Le Martyre de saint Sébastien (Debussy)" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
@@ -223,7 +231,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <li><strong class="chiffre" data-compteur="21">21</strong><span>chaînes de télévision</span></li>
       <li><strong class="chiffre" data-compteur="17">17</strong><span>pays de tournage</span></li>
     </ul>
-    <p class="chiffres-aide">Comptés dans sa filmographie.</p>
+    <p class="chiffres-aide">Comptés dans ma filmographie.</p>
   </div>
   <div class="ruban-section" data-visuel>
     <div class="ruban" id="ruban-chaines" data-boucle-css data-ruban>
@@ -234,93 +242,126 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="terrain" id="terrain">
   <div class="conteneur terrain-grille">
-    <div class="terrain-texte">
-      <p class="sur" data-anime>Au pied, partout</p>
-      <h2 data-anime="lignes">Poser le cadre, où que ce soit</h2>
-      <p data-anime>Il préfère le travail « au pied » : la caméra sur trépied oblige à anticiper, à comprendre le réel avant de le filmer. Poser un cadre, c’est déjà une vision du monde. L’épaule, oui, quand elle est choisie.</p>
-      <h3 class="terrain-sous" data-anime>Quelques lieux de tournage</h3>
-      <ul class="lieux" data-anime="cascade"><li><strong>Afghanistan</strong> <span>Kaboul, vallée du Panjshir</span></li><li><strong>Russie</strong> <span>Moscou, Perm</span></li><li><strong>États-Unis</strong></li><li><strong>Géorgie</strong> <span>De Tbilissi à Poti</span></li><li><strong>Turquie</strong> <span>Est du pays</span></li><li><strong>Japon</strong> <span>Tokyo</span></li><li><strong>Inde</strong></li><li><strong>Australie</strong></li><li><strong>Allemagne</strong></li><li><strong>Grande-Bretagne</strong></li><li><strong>Italie</strong></li><li><strong>Portugal</strong> <span>Açores</span></li><li><strong>Canada</strong> <span>Colombie-Britannique</span></li><li><strong>Bulgarie, Macédoine, Albanie</strong></li><li><strong>France</strong> <span>de la Bretagne au Mont-Blanc, jusqu’à Bourail en Nouvelle-Calédonie</span></li></ul>
-    </div>
-    <ul class="mur">
-      <li class="mur-item mur-item--1">
-        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
+    <div class="terrain-gauche">
+      <div class="terrain-texte">
+        <p class="sur" data-anime>Au pied, partout</p>
+        <h2 data-anime="lignes">Poser le cadre, où que ce soit</h2>
+        <p data-anime>Je préfère le travail « au pied » : la caméra sur trépied oblige à anticiper, à comprendre le réel avant de le filmer. Poser un cadre, c’est déjà une vision du monde. L’épaule, oui, quand elle est choisie.</p>
+      </div>
+      <ul class="mur">
+        <li class="mur-item mur-item--1">
+          <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/kgb-neige-1600.webp" srcset="/assets/images/kgb-neige-1024.webp 1024w, /assets/images/kgb-neige-1168.webp 1168w, /assets/images/kgb-neige-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="Tournage dans la neige, en Russie" width="1600" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
-        <p class="mur-legende">Russie · Le Dissident du KGB</p>
-      </li><li class="mur-item mur-item--2">
-        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:45% 55%">
+          <p class="mur-legende">Russie · Le Dissident du KGB</p>
+        </li><li class="mur-item mur-item--2">
+          <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:45% 55%">
   <picture>
     <img src="/assets/images/afghanistan-toit-1600.webp" srcset="/assets/images/afghanistan-toit-1024.webp 1024w, /assets/images/afghanistan-toit-1168.webp 1168w, /assets/images/afghanistan-toit-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="Interview d’un médecin sur un toit de Kaboul, caméra sur trépied" width="1600" height="2000" loading="lazy" decoding="async">
   </picture>
 </figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
-        <p class="mur-legende">Kaboul · Afghanistan, l’héritage des French Doctors</p>
-      </li><li class="mur-item mur-item--3">
-        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 40%">
-  <picture>
-    <img src="/assets/images/plantes-japon-1600.webp" srcset="/assets/images/plantes-japon-1024.webp 1024w, /assets/images/plantes-japon-1168.webp 1168w, /assets/images/plantes-japon-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="La caméra parmi les feuilles de lotus, au Japon" width="1600" height="2000" loading="lazy" decoding="async">
-  </picture>
-</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
-        <p class="mur-legende">Japon · Secrets de plantes</p>
-      </li><li class="mur-item mur-item--4">
-        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:45% 50%">
-  <picture>
-    <img src="/assets/images/kgb-entretien-1600.webp" srcset="/assets/images/kgb-entretien-1024.webp 1024w, /assets/images/kgb-entretien-1168.webp 1168w, /assets/images/kgb-entretien-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="Un entretien filmé dans un intérieur, l’image sur le moniteur" width="1600" height="2000" loading="lazy" decoding="async">
-  </picture>
-</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
-        <p class="mur-legende">Entretien · Le Dissident du KGB</p>
-      </li><li class="mur-item mur-item--5">
-        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:55% 45%">
-  <picture>
-    <img src="/assets/images/plantes-pilier-1600.webp" srcset="/assets/images/plantes-pilier-1024.webp 1024w, /assets/images/plantes-pilier-1168.webp 1168w, /assets/images/plantes-pilier-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="Une caméra sur grue devant un pilier de pierre sculpté" width="1600" height="2000" loading="lazy" decoding="async">
-  </picture>
-</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
-        <p class="mur-legende">Secrets de plantes</p>
-      </li><li class="mur-item mur-item--6">
-        <div class="viseur "><figure class="media mur-media" data-fx="vitesse" data-fx-force="2" style="--cadrage:50% 55%">
-  <picture>
-    <img src="/assets/images/afghanistan-kaboul-1600.webp" srcset="/assets/images/afghanistan-kaboul-1024.webp 1024w, /assets/images/afghanistan-kaboul-1168.webp 1168w, /assets/images/afghanistan-kaboul-1600.webp 1600w" sizes="(max-width: 760px) 45vw, 18vw" alt="L’équipe filme sur une terrasse face aux collines de Kaboul" width="1600" height="2000" loading="lazy" decoding="async">
-  </picture>
-</figure><span class="coins" data-effet="viseur" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>
-        <p class="mur-legende">Kaboul · Afghanistan, l’héritage des French Doctors</p>
-      </li>
-    </ul>
+          <p class="mur-legende">Kaboul · Afghanistan, l’héritage des French Doctors</p>
+        </li>
+      </ul>
+    </div>
+    <div class="carte" data-effet="carte">
+      <h3 class="carte-titre">Carte des tournages</h3>
+      <div class="carte-fond">
+        <img class="carte-monde" src="/assets/images/carte-monde.svg" alt="" width="1000" height="367" loading="lazy" decoding="async">
+        <ul class="carte-points" aria-hidden="true">
+          <li class="carte-point carte-point--gauche" data-point="0" style="--x:69.21%;--y:31.42%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Afghanistan</strong> Kaboul, vallée du Panjshir<em>Afghanistan, l’héritage des French Doctors</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="1" style="--x:60.45%;--y:15.34%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Russie</strong> Moscou, Perm<em>Le Dissident du KGB</em></span>
+          </li><li class="carte-point" data-point="2" style="--x:30.26%;--y:25.48%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>États-Unis</strong> Boston<em>Un monde en plis · Le Dissident du KGB</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="3" style="--x:62.44%;--y:25.97%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Géorgie</strong> De Tbilissi à Poti<em>Football, arme du KGB</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="4" style="--x:61.47%;--y:28.03%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Turquie</strong> Est du pays<em>Génocide arménien, le spectre de 1915</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="5" style="--x:88.80%;--y:30.55%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Japon</strong> Tokyo<em>Secrets de plantes · Un monde en plis</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="6" style="--x:71.45%;--y:35.90%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Inde</strong> New Delhi<em>Secrets de plantes</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="7" style="--x:90.42%;--y:70.45%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Australie</strong> Forêts pluviales<em>Secrets de plantes</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="8" style="--x:51.97%;--y:19.14%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Allemagne</strong> Bonn<em>Secrets de plantes · Actéon</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="9" style="--x:49.92%;--y:18.58%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Grande-Bretagne</strong> Londres, Kew<em>Secrets de plantes</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="10" style="--x:53.47%;--y:25.00%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Italie</strong> Sites de production<em>Actéon</em></span>
+          </li><li class="carte-point" data-point="11" style="--x:42.87%;--y:28.98%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Portugal</strong> Açores<em>Me ’zo ganet e kreiz ar mor</em></span>
+          </li><li class="carte-point" data-point="12" style="--x:15.73%;--y:20.89%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Canada</strong> Colombie-Britannique<em>Me ’zo ganet e kreiz ar mor</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="13" style="--x:55.95%;--y:25.76%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>Balkans</strong> Bulgarie, Macédoine, Albanie<em>Conflit au Kosovo (ARTE, 1999)</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="14" style="--x:48.75%;--y:20.92%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>France</strong> Bretagne<em>Lann Vraz, Noz, Ar mor atav, Avel en o blev…</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="15" style="--x:51.91%;--y:22.86%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>France</strong> Massif du Mont-Blanc<em>En immersion dans le massif du Mont-Blanc</em></span>
+          </li><li class="carte-point carte-point--gauche" data-point="16" style="--x:95.97%;--y:73.92%">
+            <span class="carte-pastille"></span>
+            <span class="carte-etiquette"><strong>France</strong> Bourail, Nouvelle-Calédonie<em>Un jour en fête, la foire de Bourail</em></span>
+          </li>
+        </ul>
+      </div>
+      <ul class="carte-lieux">
+        <li><button type="button" class="carte-lieu" data-lieu="0" aria-pressed="false"><strong>Afghanistan</strong> <span>Kaboul, vallée du Panjshir</span></button></li><li><button type="button" class="carte-lieu" data-lieu="1" aria-pressed="false"><strong>Russie</strong> <span>Moscou, Perm</span></button></li><li><button type="button" class="carte-lieu" data-lieu="2" aria-pressed="false"><strong>États-Unis</strong> <span>Boston</span></button></li><li><button type="button" class="carte-lieu" data-lieu="3" aria-pressed="false"><strong>Géorgie</strong> <span>De Tbilissi à Poti</span></button></li><li><button type="button" class="carte-lieu" data-lieu="4" aria-pressed="false"><strong>Turquie</strong> <span>Est du pays</span></button></li><li><button type="button" class="carte-lieu" data-lieu="5" aria-pressed="false"><strong>Japon</strong> <span>Tokyo</span></button></li><li><button type="button" class="carte-lieu" data-lieu="6" aria-pressed="false"><strong>Inde</strong> <span>New Delhi</span></button></li><li><button type="button" class="carte-lieu" data-lieu="7" aria-pressed="false"><strong>Australie</strong> <span>Forêts pluviales</span></button></li><li><button type="button" class="carte-lieu" data-lieu="8" aria-pressed="false"><strong>Allemagne</strong> <span>Bonn</span></button></li><li><button type="button" class="carte-lieu" data-lieu="9" aria-pressed="false"><strong>Grande-Bretagne</strong> <span>Londres, Kew</span></button></li><li><button type="button" class="carte-lieu" data-lieu="10" aria-pressed="false"><strong>Italie</strong> <span>Sites de production</span></button></li><li><button type="button" class="carte-lieu" data-lieu="11" aria-pressed="false"><strong>Portugal</strong> <span>Açores</span></button></li><li><button type="button" class="carte-lieu" data-lieu="12" aria-pressed="false"><strong>Canada</strong> <span>Colombie-Britannique</span></button></li><li><button type="button" class="carte-lieu" data-lieu="13" aria-pressed="false"><strong>Balkans</strong> <span>Bulgarie, Macédoine, Albanie</span></button></li><li><button type="button" class="carte-lieu" data-lieu="14" aria-pressed="false"><strong>France</strong> <span>Bretagne</span></button></li><li><button type="button" class="carte-lieu" data-lieu="15" aria-pressed="false"><strong>France</strong> <span>Massif du Mont-Blanc</span></button></li><li><button type="button" class="carte-lieu" data-lieu="16" aria-pressed="false"><strong>France</strong> <span>Bourail, Nouvelle-Calédonie</span></button></li>
+      </ul>
+      <p class="carte-aide">Touchez ou survolez un lieu : son point s’allume sur la carte, avec le film.</p>
+    </div>
   </div>
 </section>
-<section class="projecteur" id="reeclairer">
-  <div class="conteneur projecteur-tete">
-    <div>
-      <p class="sur" data-anime>Rééclairer</p>
-      <h2 data-anime="lignes">Rééclairer le lieu</h2>
+<section class="cadre-jeu" id="cadre">
+  <div class="conteneur cadre-grille">
+    <div class="cadre-tete">
+      <p class="sur" data-anime>À vous de cadrer</p>
+      <h2 data-anime="lignes">Un plan, quatre formats</h2>
+      <p data-anime>J’ai tourné en 35 mm, en Super 16, en HD ; Ar mor atav, mon film, est en Scope. Choisissez le format : le cadre se pose sur la même veillée.</p>
+      <div class="cadre-formats" role="group" aria-label="Formats">
+        <button type="button" class="cadre-format" data-ratio="1.37" aria-pressed="true"><strong>1,37</strong><span>35 mm classique</span></button><button type="button" class="cadre-format" data-ratio="1.66" aria-pressed="false"><strong>1,66</strong><span>Super 16</span></button><button type="button" class="cadre-format" data-ratio="1.78" aria-pressed="false"><strong>1,78</strong><span>HD 16:9</span></button><button type="button" class="cadre-format" data-ratio="2.39" aria-pressed="false"><strong>2,39</strong><span>Scope</span></button>
+      </div>
+      <p class="cadre-aide">Le cadre change aussi en défilant.</p>
     </div>
-    <p data-anime>En documentaire aussi, il rééclaire parfois radicalement le lieu d’une interview pour lui donner une atmosphère. À vous : déplacez le projecteur.</p>
-  </div>
-  <div class="conteneur">
-    <div class="scene" data-scene-projecteur data-effet="projecteur" data-souris data-grille="manipuler">
-      <figure class="media scene-media" style="--cadrage:55% 50%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/veillee-mobile-640.webp 640w, /assets/images/veillee-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 1240px">
-    <img src="/assets/images/veillee-1280.webp" srcset="/assets/images/veillee-640.webp 640w, /assets/images/veillee-1280.webp 1280w, /assets/images/veillee-1920.webp 1920w, /assets/images/veillee-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 1240px" alt="Une veillée dans un salon à lustre, éclairée à la bougie" width="1280" height="720" loading="lazy" decoding="async">
+    <div class="cadre-scene" data-cadre data-effet="cadre" data-grille="manipuler">
+      <figure class="media cadre-media" style="--cadrage:55% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/veillee-mobile-640.webp 640w, /assets/images/veillee-mobile-1080.webp 1080w" sizes="(max-width: 1100px) 100vw, 860px">
+    <img src="/assets/images/veillee-1280.webp" srcset="/assets/images/veillee-640.webp 640w, /assets/images/veillee-1280.webp 1280w, /assets/images/veillee-1920.webp 1920w, /assets/images/veillee-2560.webp 2560w" sizes="(max-width: 1100px) 100vw, 860px" alt="Une veillée dans un salon à lustre, éclairée à la bougie" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure>
-      <div class="scene-nuit" aria-hidden="true"></div>
-      <button type="button" class="scene-poignee" aria-label="Projecteur : flèches du clavier pour le déplacer"><span></span></button>
+      <span class="cadre-coins" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <p class="cadre-ratio" aria-hidden="true">1,37</p>
     </div>
-    <p class="scene-pied"><span class="scene-aide scene-aide--souris">Déplacez la lumière sur la scène</span><span class="scene-aide scene-aide--doigt">Faites glisser la lumière du doigt</span>
-      <button type="button" class="bouton bouton--contour scene-tout" aria-pressed="false" data-texte-oui="Rééteindre" data-texte-non="Tout éclairer">Tout éclairer</button></p>
   </div>
 </section>
 <section class="sevin theme-papier" id="realisation">
   <div class="conteneur">
+    <div class="sevin-grille">
     <div class="sevin-tete">
-      <div>
-        <p class="sur" lang="br" data-anime>Seviñ · réalisation</p>
-        <h2 data-anime="lignes">Ses propres films</h2>
-      </div>
-      <div>
-        <p data-anime>Il écrit et réalise aussi, en breton d’abord. Trois films, des festivals, et deux projets en écriture.</p>
-        <p data-anime><a href="/realisation" class="lien-fleche" data-libelle="Réalisation">Ses films et ses projets</a></p>
-      </div>
+      <p class="sur" lang="br" data-anime>Seviñ · réalisation</p>
+      <h2 data-anime="lignes">Mes propres films</h2>
+      <p data-anime>J’écris et je réalise aussi, en breton d’abord. Trois films, des festivals, et deux projets en écriture.</p>
+      <p data-anime><a href="/realisation" class="lien-fleche" data-libelle="Réalisation">Mes films et mes projets</a></p>
     </div>
     <ul class="affiches" data-anime="cascade">
       <li class="affiche"><a href="/realisation#ar-mor-atav" class="affiche-lien" data-libelle="Réalisation"><figure class="media affiche-media" style="--cadrage:50% 50%">
@@ -340,11 +381,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
         <span class="affiche-titre">Avel en o blev</span><span class="affiche-genre">Documentaire · 52 min</span><span class="affiche-note">France 3 Bretagne, Tébéo</span></a></li>
     </ul>
+    </div>
     <div class="presse-court">
       <p class="sur" lang="br">Kazetennoù · Tele</p>
       <ul class="presse-liste" data-anime="cascade">
-        <li><strong>France 3 Bretagne</strong> France 3 Bretagne lui consacre une émission de 48 minutes en breton, sous-titrée, le 7 octobre 2017.</li>
-        <li><strong>Films en Bretagne</strong> Films en Bretagne publie son portrait, « rener ar skeudenniñ », le 17 août 2015.</li>
+        <li><strong>France 3 Bretagne</strong> Une émission de 48 minutes en breton, sous-titrée, consacrée à ma vie et à mon travail, le 7 octobre 2017.</li>
+        <li><strong>Films en Bretagne</strong> Mon portrait, « rener ar skeudenniñ », par Nathalie Marcault, le 17 août 2015.</li>
       </ul>
       <p><a href="/metier#presse" class="lien-fleche" data-libelle="Le métier">Presse et télévision</a></p>
     </div>

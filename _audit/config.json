@@ -1,6 +1,24 @@
 {
-  "siteActuel": "royemmanuel.wixsite.com",
-  "pagesTypes": ["/", "/films", "/realisation", "/metier"],
-  "effets": ["exposition", "projecteur", "travelling", "viseur", "bandeau", "exposition-page", "crepuscule", "allumage", "formats"],
-  "grille": { "dispenses": {} }
+ "siteActuel": "royemmanuel.wixsite.com",
+ "pagesTypes": [
+  "/",
+  "/films",
+  "/realisation",
+  "/metier"
+ ],
+ "effets": [
+  "exposition",
+  "cadre",
+  "carte",
+  "travelling",
+  "viseur",
+  "bandeau",
+  "exposition-page",
+  "crepuscule",
+  "allumage",
+  "formats"
+ ],
+ "grille": {
+  "dispenses": {}
+ }
 }

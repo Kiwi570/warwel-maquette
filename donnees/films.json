@@ -8,7 +8,8 @@
   "diffusion": "Kalanna · France Télévisions · Tébéo · TVR · TébéSud · Brezhoweb",
   "role": null,
   "note": "Fiction longue en breton, tournée à Brest pendant l’été 2019",
-  "video": null
+  "video": null,
+  "synopsis": "Une fiction longue en breton, tournée à Brest pendant un été très chaud, avec de nombreuses scènes de nuit en extérieur."
  },
  {
   "annee": 2014,
@@ -29,7 +30,8 @@
   "diffusion": "Sésame Films · WFE (Belgique)",
   "role": "Cadreur et co-scénariste",
   "note": "Sorti en 2013",
-  "video": null
+  "video": null,
+  "synopsis": "Le premier long métrage de François-Xavier Vives, aboutissement de plusieurs années de travail, coécrit avec Emmanuel Roy."
  },
  {
   "annee": 2012,
@@ -41,7 +43,9 @@
   "role": "Chef-opérateur",
   "video": "https://vimeo.com/66495236",
   "image": "lann-vraz-affiche",
-  "note": "Tourné en breton, Panasonic AF101"
+  "note": "Tourné en breton, Panasonic AF101",
+  "synopsis": "Gwenn revient au village de Lann Vraz après cinq ans en Argentine, pour les soixante ans de sa mère, en espérant retrouver Mark, son amour de jeunesse. Tourné en breton, langue de l’équipe comme des comédiens.",
+  "imageFiche": "lann-vraz-megaphone"
  },
  {
   "annee": 2011,
@@ -62,7 +66,8 @@
   "diffusion": "Avalon",
   "role": "Cadreur",
   "note": "Comédie musicale en Super 16, gonflée en 35 mm",
-  "video": null
+  "video": null,
+  "synopsis": "Une comédie musicale aux mises en place précises, réglées sur les chorégraphies, avec quelques mouvements de grue."
  },
  {
   "annee": 2006,
@@ -73,7 +78,8 @@
   "diffusion": "Capello / Kidam",
   "role": "Chef-opérateur",
   "video": "https://vimeo.com/90451271",
-  "note": "Sans éclairage, comédiens plongés dans le réel"
+  "note": "Sans éclairage, comédiens plongés dans le réel",
+  "synopsis": "Une virée dans le quotidien d’un jeune à la dérive, tournée avec très peu de moyens, sans éclairage, les comédiens plongés dans le réel."
  },
  {
   "annee": 2005,
@@ -94,7 +100,8 @@
   "diffusion": "La Smac",
   "role": "Chef-opérateur",
   "video": "https://www.youtube.com/watch?v=C0PPNd1RYM4",
-  "note": "Sur une dune, au soleil et dans le vent"
+  "note": "Sur une dune, au soleil et dans le vent",
+  "synopsis": "Tourné sur une dune, au soleil et dans le vent, en jouant avec les marées pour mêler le présent et le passé."
  },
  {
   "annee": 2003,
@@ -105,7 +112,8 @@
   "diffusion": "Sésame Films",
   "role": "Chef-opérateur et co-scénariste",
   "note": "Super 16 gonflé en 35 mm, vitraux de la cathédrale d’Auch",
-  "video": null
+  "video": null,
+  "synopsis": "Plusieurs séquences tournées autour des vitraux de la cathédrale d’Auch, qui font partie du récit."
  },
  {
   "annee": 2003,
@@ -147,7 +155,8 @@
   "diffusion": "France 3 Bretagne · 13 Productions",
   "role": "Chef-opérateur",
   "video": "https://vimeo.com/498640684",
-  "image": "amoureux-marianne"
+  "image": "amoureux-marianne",
+  "synopsis": "Des hommes exilés trouvent l’amour à Rennes, s’y installent et y fondent une famille."
  },
  {
   "annee": 2020,
@@ -179,7 +188,8 @@
   "role": "Chef-opérateur",
   "video": "https://vimeo.com/ondemand/avousdejuger",
   "image": "avdj1",
-  "note": "Au Parlement de Bretagne, à Rennes"
+  "note": "Au Parlement de Bretagne, à Rennes",
+  "synopsis": "Des citoyens racontent leur expérience de juré d’assises, dans l’ancien Parlement de Bretagne, à Rennes."
  },
  {
   "annee": 2018,
@@ -191,7 +201,8 @@
   "role": "Chef-opérateur",
   "image": "afghanistan-epave",
   "note": "Kaboul et vallée du Panjshir",
-  "video": null
+  "video": null,
+  "synopsis": "Tourné à Kaboul, à l’hôpital français pour les femmes et les enfants, et dans la vallée du Panjshir, sous des mesures de sécurité inhabituelles."
  },
  {
   "annee": 2018,
@@ -232,7 +243,8 @@
   "diffusion": "France 3 Bretagne · Aligal",
   "role": "Chef-opérateur",
   "video": "https://www.youtube.com/watch?v=lI7Bdx9kgTg",
-  "image": "babel5"
+  "image": "babel5",
+  "synopsis": "Le portrait du quartier de Maurepas, à Rennes, et de ses habitants."
  },
  {
   "annee": 2017,
@@ -242,7 +254,8 @@
   "realisation": "Nicolas Jallot",
   "diffusion": "France 2 · Transparences Productions",
   "role": "Chef-opérateur",
-  "video": "https://vimeo.com/232827503"
+  "video": "https://vimeo.com/232827503",
+  "synopsis": "La rencontre de ceux qui ont participé à l’accueil des boat people vietnamiens en France."
  },
  {
   "annee": 2017,
@@ -254,7 +267,8 @@
   "role": "Chef-opérateur",
   "video": "https://vimeo.com/224441680",
   "image": "aviation-biplan",
-  "note": "Prises de vues aériennes avec l’ECPAD"
+  "note": "Prises de vues aériennes avec l’ECPAD",
+  "synopsis": "Les séquences aériennes ont été tournées avec les moyens militaires de l’ECPAD."
  },
  {
   "annee": 2016,
@@ -264,7 +278,8 @@
   "realisation": "Nicolas Jallot",
   "diffusion": "RMC Découverte · MC4",
   "role": "Chef-opérateur",
-  "video": null
+  "video": null,
+  "synopsis": "L’histoire du premier opérateur de guerre, qui filma la Somme, avec des reconstitutions à petit budget."
  },
  {
   "annee": 2016,
@@ -286,7 +301,8 @@
   "role": "Chef-opérateur",
   "video": "https://vimeo.com/139180850",
   "image": "origami-grue",
-  "note": "De Boston à Tokyo"
+  "note": "De Boston à Tokyo",
+  "synopsis": "Le pliage dans la nature et dans la science, de Boston à Tokyo en passant par le Limousin."
  },
  {
   "annee": 2015,
@@ -296,7 +312,8 @@
   "realisation": "Nicolas Jallot",
   "diffusion": "France 5 · MC4",
   "role": "Chef-opérateur",
-  "video": null
+  "video": null,
+  "synopsis": "Les bombardements aériens, leur stratégie et leurs victimes, de Rouen à Hiroshima, avec des rencontres de hibakusha."
  },
  {
   "annee": 2015,
@@ -316,7 +333,8 @@
   "realisation": "Nicolas Jallot",
   "diffusion": "France 5 · Transparences Productions",
   "role": "Chef-opérateur",
-  "video": "https://vimeo.com/164091484"
+  "video": "https://vimeo.com/164091484",
+  "synopsis": "Des Turcs qui affrontent le passé de leur pays, filmés dans l’est de la Turquie."
  },
  {
   "annee": 2014,
@@ -336,7 +354,8 @@
   "realisation": "Antoine Laura",
   "diffusion": "France 3 · Grand Angle",
   "role": "Chef-opérateur",
-  "video": null
+  "video": null,
+  "synopsis": "Le massacre d’Oradour-sur-Glane et le procès d’après-guerre, tourné en Alsace et en Limousin."
  },
  {
   "annee": 2013,
@@ -366,7 +385,8 @@
   "realisation": "Nicolas Jallot",
   "diffusion": "France 5 · MC4",
   "role": "Chef-opérateur",
-  "video": null
+  "video": null,
+  "synopsis": "Les Russes qui ont fui l’URSS de Staline après la guerre ; une enquête du Liechtenstein à l’Argentine."
  },
  {
   "annee": 2011,
@@ -376,7 +396,8 @@
   "realisation": "François-Xavier Vives",
   "diffusion": "ARTE · Caméra Lucida",
   "role": "Chef-opérateur",
-  "video": "https://www.youtube.com/watch?v=n9_VmbFv0RQ"
+  "video": "https://www.youtube.com/watch?v=n9_VmbFv0RQ",
+  "synopsis": "Le réchauffement climatique et les printemps précoces, étudiés par des scientifiques dans les forêts et les montagnes."
  },
  {
   "annee": 2011,
@@ -396,7 +417,8 @@
   "realisation": "François-Xavier Vives",
   "diffusion": "ARTE · Transparences Productions",
   "role": "Chef-opérateur",
-  "video": null
+  "video": null,
+  "synopsis": "Un regard scientifique sur le vin, de la vigne aux pépins de raisin."
  },
  {
   "annee": 2009,
@@ -428,7 +450,8 @@
   "role": "Chef-opérateur",
   "image": "kgb-place-rouge",
   "note": "États-Unis et Russie (Moscou, Perm)",
-  "video": null
+  "video": null,
+  "synopsis": "Nicolas Jallot retrouve aux États-Unis Viktor Orekhov, ancien capitaine du KGB passé du côté des dissidents, et recueille son témoignage. Tourné aux États-Unis et en Russie."
  },
  {
   "annee": 2008,
@@ -450,7 +473,8 @@
   "role": "Chef-opérateur",
   "video": "https://vimeo.com/23544829",
   "image": "plantes-lotus",
-  "note": "France, Grande-Bretagne, Allemagne, Inde, Japon, Australie"
+  "note": "France, Grande-Bretagne, Allemagne, Inde, Japon, Australie",
+  "synopsis": "L’ortie, plante méprisée devenue symbole d’une lutte, et le lotus, de la spiritualité à la technologie : un tournage en France, en Grande-Bretagne, en Allemagne, en Inde, au Japon et en Australie."
  },
  {
   "annee": 2008,
@@ -490,7 +514,8 @@
   "realisation": "Laurent Buchemeyer",
   "diffusion": "KTO · Grand Angle",
   "role": "Chef-opérateur",
-  "video": "https://www.youtube.com/watch?v=GqCV2BHuU5Y"
+  "video": "https://www.youtube.com/watch?v=GqCV2BHuU5Y",
+  "synopsis": "Le père Franck Legros a quitté une carrière de danseur pour devenir prêtre de campagne, sans jamais cesser de danser."
  },
  {
   "annee": 2006,
@@ -520,7 +545,8 @@
   "realisation": "Laurent Buchemeyer",
   "diffusion": "KTO · Grand Angle",
   "role": "Chef-opérateur",
-  "video": "https://www.youtube.com/watch?v=bnI6wWdOeG0"
+  "video": "https://www.youtube.com/watch?v=bnI6wWdOeG0",
+  "synopsis": "Les tombes des cimetières se ressemblent toutes ; certains refusent cette uniformité."
  },
  {
   "annee": 2006,
@@ -779,7 +805,8 @@
   "role": "Images pour la scène",
   "image": "cd-abbaye",
   "note": "Images projetées pendant le concert",
-  "video": null
+  "video": null,
+  "synopsis": "Une relecture d’après Théorème de Pasolini : une famille bourgeoise troublée par un inconnu, Sébastien. Les images sont projetées pendant le concert."
  },
  {
   "annee": null,
@@ -791,7 +818,8 @@
   "role": "Images pour la scène",
   "image": "cd-loge",
   "note": "Relecture d’après Vertigo",
-  "video": null
+  "video": null,
+  "synopsis": "Le diptyque de Berlioz relu à la lumière de Vertigo d’Hitchcock, entre orchestre, chœurs, comédien, danseuses et projections."
  },
  {
   "annee": null,
@@ -802,7 +830,8 @@
   "diffusion": "Grand Angle",
   "role": "Chef-opérateur",
   "video": "https://vimeo.com/168015556",
-  "image": "valrhona-tablette"
+  "image": "valrhona-tablette",
+  "synopsis": "Le portrait d’un chocolat de tradition, tourné en décor naturel autour de l’établi du maître chocolatier."
  },
  {
   "annee": null,
@@ -812,7 +841,8 @@
   "realisation": "Laurent Bardet",
   "diffusion": "Le Miroir",
   "role": "Chef-opérateur",
-  "video": "https://vimeo.com/57737450"
+  "video": "https://vimeo.com/57737450",
+  "synopsis": "Une balade dans la fabrication de la lingerie, avec une petite équipe et une approche très photographique."
  },
  {
   "annee": null,
@@ -823,7 +853,8 @@
   "diffusion": "Grand Angle",
   "role": "Chef-opérateur",
   "image": "colas-camion",
-  "video": null
+  "video": null,
+  "synopsis": "Des portraits croisés d’employés, entre le chantier et leurs passions."
  },
  {
   "annee": null,
@@ -834,7 +865,8 @@
   "diffusion": "Grand Angle",
   "role": "Chef-opérateur",
   "note": "France, Allemagne, Italie",
-  "video": null
+  "video": null,
+  "synopsis": "Un tournage sur les sites de production du groupe, en France, en Allemagne et en Italie."
  },
  {
   "annee": null,
@@ -845,7 +877,8 @@
   "diffusion": "Grand Angle",
   "role": "Chef-opérateur",
   "note": "Une petite fiction",
-  "video": null
+  "video": null,
+  "synopsis": "Une petite fiction où les destins se croisent dans une ville alimentée par le réseau de gaz."
  },
  {
   "annee": null,
@@ -856,7 +889,8 @@
   "diffusion": "Grand Angle",
   "role": "Chef-opérateur",
   "note": "Spot publicitaire",
-  "video": null
+  "video": null,
+  "synopsis": "La présentation d’un petit bolide télécommandé et réversible."
  },
  {
   "annee": 2003,

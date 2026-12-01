@@ -9,14 +9,28 @@ Direction « La lumière » : fond nuit, bandes papier, accent tungstène ; titr
 
 | Page | Ouverture | Sections |
 |---|---|---|
-| Accueil | Une image de fiction qui sort du noir sous un halo (la souris le déplace) | Manifeste · « Lakaat war wel » en plein écran · six films en travelling · chiffres et chaînes · mur des tournages · projecteur à déplacer · ses films · appel final |
-| Films · Filmoù | Grand titre puis bandeau d'images | Films à voir (extraits en ligne) · filmographie complète filtrable (83 films) · clients |
+| Accueil | Une image de fiction qui sort du noir ; la lumière se promène, puis suit la souris ou le doigt | Manifeste (photo d'entretien) · « War wel » en plein écran · six films en travelling · chiffres et chaînes · terrain et carte des tournages · jeu du cadre · mes films · appel final |
+| Films · Filmoù | Grand titre puis bandeau d'images | Films à voir (extraits en ligne) · filmographie par décennie, filtrable, avec saut rapide (83 films) · clients |
 | Réalisation · Seviñ | Écran partagé, les grands fonds de *Me 'zo ganet* | *Ar mor atav* · *Me 'zo ganet e kreiz ar mor* · *Avel en o blev* et coréalisations · en écriture |
 | Le métier · Micher | Plein cadre, la caméra seule au crépuscule | Profession de foi · trois façons de tenir l'image · du 35 mm au numérique · parcours · presse et télévision |
 | Contact · Skrivañ din | Un faisceau de lumière qui s'allume | Coordonnées · formulaire simulé |
 | 404 « Hors champ » | Un plateau vide | — |
 
 Pages du site actuel non reprises en v1 (disponibles en v2) : une page par film (Lann Vraz, Landes, Edouard, Le dissident du KGB, Secrets de plantes, Chantelle…), la page COVID-19 (« Réflexions volatiles »), la page C&D.
+
+## Nouveautés de la v3
+
+- **Une seule voix** : le « je » d'Emmanuel Roy dans tous les textes (manifeste, terrain, réalisation, métier, films, presse). Les titres et descriptions pour les moteurs de recherche restent à la troisième personne.
+- **Filmographie par décennie** (2020, 2010, 2000, 1990, sans date) avec une barre de saut rapide collée sous l'en-tête ; sur téléphone, chaque ligne montre l'année, le titre et la chaîne, le reste se déplie (environ 12 écrans au lieu de 40).
+- **Accueil resserré** : environ 9 écrans sur ordinateur (12 en v2). « War wel » en plein écran démarre presque en grand ; terrain et carte côte à côte ; jeu du cadre et « Mes propres films » sur deux colonnes ; marges de section un peu plus courtes sur tout le site.
+- **Manifeste** : une grande photo d'entretien du *Dissident du KGB* (l'image cadrée sur le moniteur) remplace la petite photo noir et blanc.
+
+## Nouveautés de la v2
+
+- **La lumière se tient** dans l'ouverture de l'accueil (souris, toucher, poignée, clavier, « Tout éclairer »).
+- **Fiches films** avec lecteur d'extraits : 16 films de la filmographie et les 3 films de la page Réalisation. Le lecteur Vimeo (sans suivi) ou YouTube (sans cookie) se charge seulement quand le visiteur clique sur « Lire l'extrait » : à mentionner dans la politique de confidentialité. *À vous de juger* est en vente sur Vimeo (vidéo à la demande) : sa fiche renvoie vers Vimeo sans lecteur intégré. Chaque fiche a son adresse : `/films?fiche=lann-vraz`.
+- **Carte des tournages** (17 lieux tirés des pages du site actuel) et **jeu du cadre** (1,37, 1,66, 1,78, 2,39).
+- Les extraits n'ont pas pu être lus depuis notre environnement : vérifier en ligne que chaque vidéo existe encore.
 
 ## À fournir par le client
 

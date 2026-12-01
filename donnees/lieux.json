@@ -1,77 +1,200 @@
-[
- {
-  "pays": "Afghanistan",
-  "lieu": "Kaboul, vallée du Panjshir",
-  "film": "Afghanistan, l’héritage des French Doctors"
- },
- {
-  "pays": "Russie",
-  "lieu": "Moscou, Perm",
-  "film": "Le Dissident du KGB"
- },
- {
-  "pays": "États-Unis",
-  "lieu": "",
-  "film": "Le Dissident du KGB"
- },
- {
-  "pays": "Géorgie",
-  "lieu": "De Tbilissi à Poti",
-  "film": "Football, arme du KGB"
- },
- {
-  "pays": "Turquie",
-  "lieu": "Est du pays",
-  "film": "Génocide arménien, le spectre de 1915"
- },
- {
-  "pays": "Japon",
-  "lieu": "Tokyo",
-  "film": "Secrets de plantes · Un monde en plis"
- },
- {
-  "pays": "Inde",
-  "lieu": "",
-  "film": "Secrets de plantes"
- },
- {
-  "pays": "Australie",
-  "lieu": "",
-  "film": "Secrets de plantes"
- },
- {
-  "pays": "Allemagne",
-  "lieu": "",
-  "film": "Secrets de plantes · Actéon"
- },
- {
-  "pays": "Grande-Bretagne",
-  "lieu": "",
-  "film": "Secrets de plantes"
- },
- {
-  "pays": "Italie",
-  "lieu": "",
-  "film": "Actéon"
- },
- {
-  "pays": "Portugal",
-  "lieu": "Açores",
-  "film": "Me ’zo ganet e kreiz ar mor"
- },
- {
-  "pays": "Canada",
-  "lieu": "Colombie-Britannique",
-  "film": "Me ’zo ganet e kreiz ar mor"
- },
- {
-  "pays": "Bulgarie, Macédoine, Albanie",
-  "lieu": "",
-  "film": "Conflit au Kosovo"
- },
- {
-  "pays": "France",
-  "lieu": "de la Bretagne au Mont-Blanc, jusqu’à Bourail en Nouvelle-Calédonie",
-  "film": ""
- }
-]
+{
+ "pays": [
+  {
+   "pays": "Afghanistan",
+   "lieu": "Kaboul, vallée du Panjshir",
+   "film": "Afghanistan, l’héritage des French Doctors"
+  },
+  {
+   "pays": "Russie",
+   "lieu": "Moscou, Perm",
+   "film": "Le Dissident du KGB"
+  },
+  {
+   "pays": "États-Unis",
+   "lieu": "",
+   "film": "Le Dissident du KGB"
+  },
+  {
+   "pays": "Géorgie",
+   "lieu": "De Tbilissi à Poti",
+   "film": "Football, arme du KGB"
+  },
+  {
+   "pays": "Turquie",
+   "lieu": "Est du pays",
+   "film": "Génocide arménien, le spectre de 1915"
+  },
+  {
+   "pays": "Japon",
+   "lieu": "Tokyo",
+   "film": "Secrets de plantes · Un monde en plis"
+  },
+  {
+   "pays": "Inde",
+   "lieu": "",
+   "film": "Secrets de plantes"
+  },
+  {
+   "pays": "Australie",
+   "lieu": "",
+   "film": "Secrets de plantes"
+  },
+  {
+   "pays": "Allemagne",
+   "lieu": "",
+   "film": "Secrets de plantes · Actéon"
+  },
+  {
+   "pays": "Grande-Bretagne",
+   "lieu": "",
+   "film": "Secrets de plantes"
+  },
+  {
+   "pays": "Italie",
+   "lieu": "",
+   "film": "Actéon"
+  },
+  {
+   "pays": "Portugal",
+   "lieu": "Açores",
+   "film": "Me ’zo ganet e kreiz ar mor"
+  },
+  {
+   "pays": "Canada",
+   "lieu": "Colombie-Britannique",
+   "film": "Me ’zo ganet e kreiz ar mor"
+  },
+  {
+   "pays": "Bulgarie, Macédoine, Albanie",
+   "lieu": "",
+   "film": "Conflit au Kosovo"
+  },
+  {
+   "pays": "France",
+   "lieu": "de la Bretagne au Mont-Blanc, jusqu’à Bourail en Nouvelle-Calédonie",
+   "film": ""
+  }
+ ],
+ "points": [
+  {
+   "lieu": "Kaboul, vallée du Panjshir",
+   "pays": "Afghanistan",
+   "lat": 34.53,
+   "lon": 69.17,
+   "film": "Afghanistan, l’héritage des French Doctors"
+  },
+  {
+   "lieu": "Moscou, Perm",
+   "pays": "Russie",
+   "lat": 55.75,
+   "lon": 37.62,
+   "film": "Le Dissident du KGB"
+  },
+  {
+   "lieu": "Boston",
+   "pays": "États-Unis",
+   "lat": 42.36,
+   "lon": -71.06,
+   "film": "Un monde en plis · Le Dissident du KGB"
+  },
+  {
+   "lieu": "De Tbilissi à Poti",
+   "pays": "Géorgie",
+   "lat": 41.72,
+   "lon": 44.79,
+   "film": "Football, arme du KGB"
+  },
+  {
+   "lieu": "Est du pays",
+   "pays": "Turquie",
+   "lat": 39.0,
+   "lon": 41.3,
+   "film": "Génocide arménien, le spectre de 1915"
+  },
+  {
+   "lieu": "Tokyo",
+   "pays": "Japon",
+   "lat": 35.68,
+   "lon": 139.69,
+   "film": "Secrets de plantes · Un monde en plis"
+  },
+  {
+   "lieu": "New Delhi",
+   "pays": "Inde",
+   "lat": 28.61,
+   "lon": 77.21,
+   "film": "Secrets de plantes"
+  },
+  {
+   "lieu": "Forêts pluviales",
+   "pays": "Australie",
+   "lat": -17.0,
+   "lon": 145.5,
+   "film": "Secrets de plantes"
+  },
+  {
+   "lieu": "Bonn",
+   "pays": "Allemagne",
+   "lat": 50.73,
+   "lon": 7.1,
+   "film": "Secrets de plantes · Actéon"
+  },
+  {
+   "lieu": "Londres, Kew",
+   "pays": "Grande-Bretagne",
+   "lat": 51.48,
+   "lon": -0.29,
+   "film": "Secrets de plantes"
+  },
+  {
+   "lieu": "Sites de production",
+   "pays": "Italie",
+   "lat": 43.0,
+   "lon": 12.5,
+   "film": "Actéon"
+  },
+  {
+   "lieu": "Açores",
+   "pays": "Portugal",
+   "lat": 37.74,
+   "lon": -25.67,
+   "film": "Me ’zo ganet e kreiz ar mor"
+  },
+  {
+   "lieu": "Colombie-Britannique",
+   "pays": "Canada",
+   "lat": 48.43,
+   "lon": -123.37,
+   "film": "Me ’zo ganet e kreiz ar mor"
+  },
+  {
+   "lieu": "Bulgarie, Macédoine, Albanie",
+   "pays": "Balkans",
+   "lat": 42.0,
+   "lon": 21.43,
+   "film": "Conflit au Kosovo (ARTE, 1999)"
+  },
+  {
+   "lieu": "Bretagne",
+   "pays": "France",
+   "lat": 48.39,
+   "lon": -4.49,
+   "film": "Lann Vraz, Noz, Ar mor atav, Avel en o blev…"
+  },
+  {
+   "lieu": "Massif du Mont-Blanc",
+   "pays": "France",
+   "lat": 45.83,
+   "lon": 6.86,
+   "film": "En immersion dans le massif du Mont-Blanc"
+  },
+  {
+   "lieu": "Bourail, Nouvelle-Calédonie",
+   "pays": "France",
+   "lat": -21.57,
+   "lon": 165.49,
+   "film": "Un jour en fête, la foire de Bourail"
+  }
+ ]
+}
